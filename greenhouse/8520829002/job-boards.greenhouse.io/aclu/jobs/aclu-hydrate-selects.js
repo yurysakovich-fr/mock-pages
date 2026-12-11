@@ -9,6 +9,10 @@
     "application.field_is_required": "This field is required.",
     "application.is_required": "{{ fieldName }} is required.",
     "application.missing_country": "Select a country",
+    "application.enter_location": "Please enter your location",
+    "application.errors.location_service_unavailable":
+      "Our location service is temporarily unavailable. You can submit your application without a location.",
+    "location.locate_me": "Locate me",
     "application.invalid_email": "Please enter a valid email address (example@domain.com).",
     "application.errors.invalid_filetype": "Invalid file format selected.",
     "file_upload.invalid_file_size": "{{ file_size }} MB maximum file size.",
@@ -352,6 +356,11 @@
     return null;
   }
 
+  /** id для "<id>-error": у Location это candidate-location, а имя поля — location. */
+  function errorIdForHidden(hidden) {
+    return (hidden && (hidden.getAttribute("data-aclu-error-id") || hidden.name)) || "";
+  }
+
   function setFieldHelperError(fieldId, message, show, anchorEl) {
     var el = ensureFieldErrorEl(fieldId, anchorEl);
     if (!el) return;
@@ -391,9 +400,10 @@
     }
     var hid = shell.querySelector('input[type="hidden"][name]');
     if (hid && hid.name) {
-      setFieldHelperError(hid.name, "", false, shell);
+      var errId0 = errorIdForHidden(hid);
+      setFieldHelperError(errId0, "", false, shell);
       var ph0 = shell.querySelector(".select__placeholder");
-      if (inp && ph0) comboboxAriaDescribedby(inp, ph0, hid.name, false);
+      if (inp && ph0) comboboxAriaDescribedby(inp, ph0, errId0, false);
     }
   }
 
@@ -527,18 +537,24 @@
           anyInvalid = true;
           if (vis && !firstInvalidFocus) firstInvalidFocus = vis;
           var msg =
-            hidden.name === "country" ? t("application.missing_country") : t("application.field_is_required");
+            hidden.name === "country"
+              ? t("application.missing_country")
+              : hidden.name === "location"
+                ? t("application.enter_location")
+                : t("application.field_is_required");
+          var errId = errorIdForHidden(hidden);
           setComboboxVisualError(shell, true);
-          setFieldHelperError(hidden.name, msg, true, shell);
+          setFieldHelperError(errId, msg, true, shell);
           var ph = shell.querySelector(".select__placeholder");
-          if (vis && ph) comboboxAriaDescribedby(vis, ph, hidden.name, true);
+          if (vis && ph) comboboxAriaDescribedby(vis, ph, errId, true);
         } else {
           setComboboxVisualError(shell, false);
           if (vis) vis.setCustomValidity("");
-          if (hidden && hidden.name) {
-            setFieldHelperError(hidden.name, "", false, shell);
+          if (hidden && hidden.name && !(hidden.name === "location" && !hidden.getAttribute("data-aclu-required"))) {
+            var errId2 = errorIdForHidden(hidden);
+            setFieldHelperError(errId2, "", false, shell);
             var ph2 = shell.querySelector(".select__placeholder");
-            if (vis && ph2) comboboxAriaDescribedby(vis, ph2, hidden.name, false);
+            if (vis && ph2) comboboxAriaDescribedby(vis, ph2, errId2, false);
           }
         }
       });
@@ -972,6 +988,304 @@
     clearComboboxVisualError(shell);
   }
 
+  /**
+   * Location (City), как на job-boards.greenhouse.io: react-select async без стрелки, опции
+   * приходят из того же геокодера Greenhouse (Pelias / geocode.earth proxy), запрос на каждый ввод:
+   *   GET {GH_GEOCODE_BASE}/autocomplete?api_key=…&layers=locality&lang=en&text=…
+   * Подпись опции — уникальные [name, region, country] через ", " ("San Antonio, Texas, United States").
+   * Отправляются поля из location_questions Board API: location, latitude, longitude.
+   */
+  var GH_GEOCODE_BASE = "https://api-geocode-earth-proxy.greenhouse.io/v1";
+  var GH_GEOCODE_KEY = "ge-39f1178289d5d0c5";
+  var LOCATION_INPUT_ID = "candidate-location";
+
+  function geocodeUrl(path, params) {
+    var q = ["api_key=" + encodeURIComponent(GH_GEOCODE_KEY)];
+    Object.keys(params).forEach(function (k) {
+      q.push(encodeURIComponent(k) + "=" + encodeURIComponent(params[k]).replace(/%20/g, "+"));
+    });
+    return GH_GEOCODE_BASE + path + "?" + q.join("&");
+  }
+
+  function featureToLocationOption(f) {
+    var p = (f && f.properties) || {};
+    var parts = [];
+    [p.name, p.region, p.country].forEach(function (s) {
+      s = String(s || "").trim();
+      if (s && parts.indexOf(s) === -1) parts.push(s);
+    });
+    var coords = (f && f.geometry && f.geometry.coordinates) || [];
+    return { label: parts.join(", "), longitude: coords[0], latitude: coords[1] };
+  }
+
+  function fetchGeocode(path, params) {
+    return fetch(geocodeUrl(path, params)).then(function (r) {
+      if (!r.ok) throw new Error("geocode " + r.status);
+      return r.json();
+    }).then(function (data) {
+      return ((data && data.features) || []).map(featureToLocationOption).filter(function (o) {
+        return !!o.label;
+      });
+    });
+  }
+
+  function mountLocationCombobox(shell) {
+    var input = shell.querySelector("#" + LOCATION_INPUT_ID);
+    if (!input) return;
+    var id = LOCATION_INPUT_ID;
+    var rsId = "react-select-" + id;
+    var control = shell.querySelector(".select__control");
+    var valueContainer = shell.querySelector(".select__value-container");
+    var placeholder = shell.querySelector(".select__placeholder");
+    var inputContainer = shell.querySelector(".select__input-container");
+    var requiredInput = shell.querySelector(".remix-css-1a0ro4n-requiredInput");
+    var liveRegion = shell.querySelector('[role="log"]');
+    var fieldWrapper = shell.closest(".field-wrapper");
+    var locateBtn = fieldWrapper && fieldWrapper.querySelector("button.btn--tertiary");
+    var required = input.getAttribute("aria-required") === "true";
+
+    shell.setAttribute("data-aclu-rs-hydrated", "true");
+
+    var single = document.createElement("div");
+    single.className = "select__single-value";
+    single.id = rsId + "-single";
+    single.hidden = true;
+    valueContainer.insertBefore(single, inputContainer);
+
+    var menu = document.createElement("div");
+    menu.className = "select__menu aclu-rs-menu";
+    menu.setAttribute("role", "presentation");
+    menu.hidden = true;
+    var menuList = document.createElement("div");
+    menuList.className = "select__menu-list";
+    menuList.id = rsId + "-listbox";
+    menuList.setAttribute("role", "listbox");
+    menuList.setAttribute("aria-multiselectable", "false");
+    menu.appendChild(menuList);
+    control.parentNode.parentNode.appendChild(menu);
+
+    function hiddenField(name, extra) {
+      var el = document.createElement("input");
+      el.type = "hidden";
+      el.name = name;
+      el.value = "";
+      Object.keys(extra || {}).forEach(function (k) {
+        el.setAttribute(k, extra[k]);
+      });
+      shell.appendChild(el);
+      return el;
+    }
+    var locExtra = { "data-aclu-error-id": id };
+    if (required) locExtra["data-aclu-required"] = "1";
+    var hidLocation = hiddenField("location", locExtra);
+    var hidLatitude = hiddenField("latitude");
+    var hidLongitude = hiddenField("longitude");
+
+    var options = [];
+    var open = false;
+    var hi = -1;
+    var selected = null;
+    var loading = false;
+    var reqSeq = 0;
+
+    function notice(kind, text) {
+      var n = document.createElement("div");
+      n.className = "select__menu-notice select__menu-notice--" + kind;
+      n.textContent = text;
+      menuList.appendChild(n);
+    }
+
+    function render() {
+      menuList.textContent = "";
+      if (loading && !options.length) {
+        notice("loading", "Loading...");
+      } else if (!options.length) {
+        notice("no-options", "No options");
+      } else {
+        options.forEach(function (opt, i) {
+          var row = document.createElement("div");
+          row.className = "select__option";
+          row.id = rsId + "-option-" + i;
+          row.setAttribute("role", "option");
+          row.setAttribute("aria-disabled", "false");
+          row.tabIndex = -1;
+          row.textContent = opt.label;
+          row.addEventListener("mouseenter", function () {
+            hi = i;
+            paintHi();
+          });
+          row.addEventListener("mousedown", function (e) {
+            e.preventDefault();
+            pick(options[i]);
+          });
+          menuList.appendChild(row);
+        });
+      }
+      paintHi();
+    }
+
+    function paintHi() {
+      var rows = menuList.querySelectorAll(".select__option");
+      for (var j = 0; j < rows.length; j++) {
+        rows[j].classList.toggle("select__option--is-focused", j === hi);
+      }
+      if (open && hi >= 0 && rows[hi]) input.setAttribute("aria-activedescendant", rows[hi].id);
+      else input.removeAttribute("aria-activedescendant");
+    }
+
+    function openMenu() {
+      if (open) return;
+      open = true;
+      menu.hidden = false;
+      input.setAttribute("aria-expanded", "true");
+      input.setAttribute("aria-controls", menuList.id);
+      render();
+    }
+
+    function closeMenu() {
+      if (!open) return;
+      open = false;
+      menu.hidden = true;
+      input.setAttribute("aria-expanded", "false");
+      input.removeAttribute("aria-controls");
+      hi = -1;
+      paintHi();
+    }
+
+    function syncValueVisibility() {
+      var typing = !!input.value;
+      single.hidden = !selected || typing;
+      placeholder.hidden = !!selected || typing;
+      inputContainer.setAttribute("data-value", input.value);
+    }
+
+    function search(text) {
+      var seq = ++reqSeq;
+      if (!text.trim()) {
+        loading = false;
+        options = [];
+        render();
+        return;
+      }
+      loading = true;
+      render();
+      fetchGeocode("/autocomplete", { layers: "locality", lang: "en", text: text })
+        .then(function (list) {
+          if (seq !== reqSeq) return;
+          setServiceUnavailable(false);
+          loading = false;
+          options = list;
+          hi = options.length ? 0 : -1;
+          if (open) render();
+        })
+        .catch(function () {
+          if (seq !== reqSeq) return;
+          loading = false;
+          options = [];
+          setServiceUnavailable(true);
+          if (open) render();
+        });
+    }
+
+    function pick(opt) {
+      selected = opt;
+      hidLocation.value = opt.label;
+      hidLatitude.value = opt.latitude != null ? String(opt.latitude) : "";
+      hidLongitude.value = opt.longitude != null ? String(opt.longitude) : "";
+      if (requiredInput) requiredInput.value = opt.label;
+      single.textContent = opt.label;
+      input.value = "";
+      if (liveRegion) liveRegion.textContent = "option " + opt.label + ", selected.";
+      closeMenu();
+      syncValueVisibility();
+      clearComboboxVisualError(shell);
+    }
+
+    /** Как application.errors.location_service_unavailable: поле перестаёт быть обязательным. */
+    function setServiceUnavailable(on) {
+      if (on) hidLocation.removeAttribute("data-aclu-required");
+      else if (required) hidLocation.setAttribute("data-aclu-required", "1");
+      setFieldHelperError(id, on ? t("application.errors.location_service_unavailable") : "", on, shell);
+    }
+
+    input.addEventListener("input", function () {
+      syncValueVisibility();
+      if (!open) openMenu();
+      search(input.value);
+    });
+    input.addEventListener("focus", function () {
+      control.classList.add("select__control--is-focused");
+    });
+    input.addEventListener("blur", function () {
+      setTimeout(function () {
+        if (shell.contains(document.activeElement)) return;
+        control.classList.remove("select__control--is-focused");
+        closeMenu();
+        input.value = "";
+        syncValueVisibility();
+      }, 0);
+    });
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") {
+        e.preventDefault();
+        closeMenu();
+      } else if (e.key === "Tab") {
+        closeMenu();
+      } else if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        e.preventDefault();
+        if (!open) return openMenu();
+        if (!options.length) return;
+        hi = (hi + (e.key === "ArrowDown" ? 1 : -1) + options.length) % options.length;
+        paintHi();
+        var row = document.getElementById(rsId + "-option-" + hi);
+        if (row && row.scrollIntoView) row.scrollIntoView({ block: "nearest" });
+      } else if (e.key === "Enter" && open && hi >= 0 && options[hi]) {
+        e.preventDefault();
+        pick(options[hi]);
+      }
+    });
+    control.addEventListener("mousedown", function (e) {
+      if (e.target === input) return;
+      e.preventDefault();
+      if (open) closeMenu();
+      else openMenu();
+      input.focus();
+    });
+    document.addEventListener(
+      "mousedown",
+      function (e) {
+        if (!shell.contains(e.target)) closeMenu();
+      },
+      true
+    );
+
+    if (locateBtn) {
+      locateBtn.textContent = t("location.locate_me") || "Locate me";
+      locateBtn.addEventListener("click", function (ev) {
+        ev.preventDefault();
+        if (!navigator.geolocation) return;
+        navigator.geolocation.getCurrentPosition(function (pos) {
+          fetchGeocode("/reverse", {
+            "point.lat": pos.coords.latitude,
+            "point.lon": pos.coords.longitude,
+            layers: "locality",
+            lang: "en",
+            size: 1,
+          })
+            .then(function (list) {
+              if (list[0]) pick(list[0]);
+            })
+            .catch(function () {
+              setServiceUnavailable(true);
+            });
+        });
+      });
+    }
+
+    ensureFieldErrorEl(id, shell);
+    syncValueVisibility();
+  }
+
   function findShellByInputId(inputId) {
     var inp = document.getElementById(inputId);
     if (!inp || !inp.classList.contains("select__input")) return null;
@@ -1051,6 +1365,9 @@
             placeholder: t("select.placeholder"),
           });
         }
+
+        var locationShell = findShellByInputId(LOCATION_INPUT_ID);
+        if (locationShell) mountLocationCombobox(locationShell);
 
         collectFields(formData).forEach(function (field) {
           var shell = findShellByInputId(field.name);

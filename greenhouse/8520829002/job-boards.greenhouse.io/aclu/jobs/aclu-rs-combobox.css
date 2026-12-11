@@ -58,3 +58,24 @@
 .select-shell[data-aclu-rs-hydrated] .select__placeholder[hidden] {
   display: none !important;
 }
+
+/* Location (City): single-value как react-select (remix-css-1dimb5e-singleValue). */
+.select-shell[data-aclu-rs-hydrated] .select__single-value {
+  grid-area: 1 / 1 / 2 / 3;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: hsl(0, 0%, 20%);
+  margin-left: 2px;
+  margin-right: 2px;
+  box-sizing: border-box;
+}
+.select-shell[data-aclu-rs-hydrated] .select__single-value[hidden] {
+  display: none !important;
+}
+.select-shell[data-aclu-rs-hydrated] .select__menu-notice {
+  color: hsl(0, 0%, 60%);
+  padding: 8px 12px;
+  text-align: center;
+}

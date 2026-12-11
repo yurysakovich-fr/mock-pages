@@ -1,6 +1,8 @@
 /**
- * Скачивает актуальную страницу вакансии ACLU и сохраняет только questions + eeoc_sections
+ * Скачивает актуальную страницу вакансии ACLU и сохраняет questions + eeoc_sections
  * в каталог рядом с 8520829002.html (для aclu-hydrate-selects.js).
+ * location_questions (Location (City)) берутся из вакансии, а если там их нет — остаются
+ * из текущего aclu-form-fields.json: так их отдаёт Board API (longitude, latitude, location).
  */
 import fs from "fs";
 import path from "path";
@@ -23,6 +25,10 @@ const ctx = JSON.parse(slice.slice(0, end));
 const route = ctx.state.loaderData["routes/$url_token_.jobs_.$job_post_id"];
 const { questions, eeoc_sections } = route.jobPost;
 
-const payload = { questions, eeoc_sections, fetchedAt: new Date().toISOString() };
-fs.writeFileSync(path.join(outDir, "aclu-form-fields.json"), JSON.stringify(payload, null, 2), "utf8");
+const outFile = path.join(outDir, "aclu-form-fields.json");
+const previous = fs.existsSync(outFile) ? JSON.parse(fs.readFileSync(outFile, "utf8")) : {};
+const location_questions = route.jobPost.location_questions ?? previous.location_questions ?? [];
+
+const payload = { questions, eeoc_sections, location_questions, fetchedAt: new Date().toISOString() };
+fs.writeFileSync(outFile, JSON.stringify(payload, null, 2), "utf8");
 console.log("Wrote aclu-form-fields.json", questions?.length, "questions,", eeoc_sections?.length, "eeoc_sections");
