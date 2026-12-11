@@ -13,6 +13,9 @@
     "application.errors.location_service_unavailable":
       "Our location service is temporarily unavailable. You can submit your application without a location.",
     "location.locate_me": "Locate me",
+    "application.invalid_phone.invalid": "Phone number is invalid",
+    "application.invalid_phone.too_short": "Phone number is too short",
+    "application.invalid_phone.too_long": "Phone number is too long",
     "application.invalid_email": "Please enter a valid email address (example@domain.com).",
     "application.errors.invalid_filetype": "Invalid file format selected.",
     "file_upload.invalid_file_size": "{{ file_size }} MB maximum file size.",
@@ -43,6 +46,63 @@
     return String(str).replace(/\{\{\s*([\w.]+)\s*\}\}/g, function (_, k) {
       return vars[k] != null ? String(vars[k]) : "";
     });
+  }
+
+  /**
+   * Телефон как на job-board Greenhouse: intl-tel-input 25.10.0 (с utils / libphonenumber) из их
+   * vendor-бандла job-boards.cdn.greenhouse.io/assets/vendor-kUahuKZC.js, экспорт N (в entry.client: Ht).
+   * entry.client: Ht(input, { autoPlaceholder: "off", strictMode: true }); при выборе страны — setCountry(iso2);
+   * ошибка — ki(getValidationError()), на submit: invalid_phone.<code>, кроме missing_country / unknown.
+   */
+  var GH_VENDOR_URL = "../../../job-boards.cdn.greenhouse.io/assets/vendor-kUahuKZC.js";
+  var ghPhoneIti = null;
+
+  function initGreenhousePhoneInput() {
+    var phone = document.getElementById("phone");
+    if (!phone) return Promise.resolve();
+    return import(GH_VENDOR_URL)
+      .then(function (mod) {
+        ghPhoneIti = mod.N(phone, { autoPlaceholder: "off", strictMode: true });
+        var countryHidden = document.querySelector('input[type="hidden"][name="country"]');
+        if (countryHidden && countryHidden.value) ghPhoneIti.setCountry(countryHidden.value);
+      })
+      .catch(function (e) {
+        console.error("[aclu-hydrate-selects] intl-tel-input не загрузился, проверки телефона нет", e);
+      });
+  }
+
+  function syncGreenhousePhoneCountry(iso2) {
+    if (ghPhoneIti) ghPhoneIti.setCountry(String(iso2 || ""));
+  }
+
+  /** ki в entry.client: код getValidationError() → ключ ошибки. */
+  function greenhousePhoneErrorCode() {
+    if (!ghPhoneIti) return null;
+    if (ghPhoneIti.isValidNumber()) return null;
+    switch (ghPhoneIti.getValidationError()) {
+      case 0:
+        return "invalid";
+      case 1:
+        return "missing_country";
+      case 2:
+        return "too_short";
+      case 3:
+        return "too_long";
+      case 4:
+        return "too_short";
+      default:
+        return "unknown";
+    }
+  }
+
+  /**
+   * Режим для автотестов: ?success_delay_ms=60000 у страницы вакансии — после валидного submit
+   * страница успеха открывается только через столько миллисекунд (по умолчанию сразу).
+   */
+  function successDelayMs() {
+    var raw = new URLSearchParams(window.location.search).get("success_delay_ms");
+    var n = raw == null ? 0 : parseInt(raw, 10);
+    return isFinite(n) && n > 0 ? n : 0;
   }
 
   /** Как Zr в Field (input_file): лимит 100 MB, см. te(De), De=100. */
@@ -580,6 +640,17 @@
             invalid = true;
             msg = t("application.invalid_email");
           }
+        } else if (el.id === "phone" && ghPhoneIti) {
+          var phoneCode = greenhousePhoneErrorCode();
+          if (!String(el.value || "").trim()) {
+            if (el.required) {
+              invalid = true;
+              msg = interpolateTemplate(t("application.is_required"), { fieldName: "Phone" });
+            }
+          } else if (phoneCode && phoneCode !== "missing_country" && phoneCode !== "unknown") {
+            invalid = true;
+            msg = t("application.invalid_phone." + phoneCode);
+          }
         } else if (isAcluGreenhouseFileField(el)) {
           var fv = validateAcluGreenhouseFileField(form, el);
           if (!fv.ok) {
@@ -617,6 +688,14 @@
       }
 
       var successHref = (form.getAttribute("data-aclu-success-href") || "").trim() || "./8520829002-success.html";
+      var delay = successDelayMs();
+      if (delay > 0) {
+        console.log("[aclu-hydrate-selects] success page in " + delay + " ms (success_delay_ms)");
+        setTimeout(function () {
+          window.location.assign(successHref);
+        }, delay);
+        return;
+      }
       window.location.assign(successHref);
     });
   }
@@ -879,6 +958,7 @@
     function pick(opt) {
       selected = opt;
       hidden.value = String(opt.value);
+      if (hidden.name === "country") syncGreenhousePhoneCountry(hidden.value);
       inputContainer.setAttribute("data-value", hidden.value);
       single.textContent = opt.label;
       single.removeAttribute("hidden");
@@ -1381,6 +1461,7 @@
           bindAcluFormValidation(form);
           bindAcluNativeFieldValidation(form);
           bindAcluApplyHeroButtons(form);
+          initGreenhousePhoneInput();
           if (window.location.hash === "#application-form") {
             requestAnimationFrame(function () {
               scrollLikeGreenhouse(form);

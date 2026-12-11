@@ -36,3 +36,8 @@ npm run dev
 
 - `npm run fetch:aclu-fields` — обновить `aclu-form-fields.json` с Greenhouse.
 - `npm run fetch:aclu-cdn-assets` — при необходимости подтянуть CDN-ассеты.
+
+## Режимы для автотестов
+
+- **Проверка телефона как у Greenhouse.** Номер проверяется под выбранную страну библиотекой intl-tel-input 25.10.0 из бандла Greenhouse (`job-boards.cdn.greenhouse.io/assets/vendor-kUahuKZC.js`). Ошибки под полем: `Phone number is invalid`, `Phone number is too short`, `Phone number is too long`, `Phone is required.`
+- **Задержка страницы успеха.** `?success_delay_ms=60000` у страницы вакансии: после успешного Submit страница успеха откроется только через 60 секунд.
