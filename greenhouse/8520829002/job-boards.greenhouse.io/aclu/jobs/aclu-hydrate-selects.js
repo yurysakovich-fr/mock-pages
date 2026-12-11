@@ -688,15 +688,124 @@
       }
 
       var successHref = (form.getAttribute("data-aclu-success-href") || "").trim() || "./8520829002-success.html";
-      var delay = successDelayMs();
-      if (delay > 0) {
-        console.log("[aclu-hydrate-selects] success page in " + delay + " ms (success_delay_ms)");
-        setTimeout(function () {
-          window.location.assign(successHref);
-        }, delay);
+      var goToSuccess = function () {
+        var delay = successDelayMs();
+        if (delay > 0) {
+          console.log("[aclu-hydrate-selects] success page in " + delay + " ms (success_delay_ms)");
+          setTimeout(function () {
+            window.location.assign(successHref);
+          }, delay);
+          return;
+        }
+        window.location.assign(successHref);
+      };
+
+      postApplicationLikeGreenhouse(form).then(function (res) {
+        // Как ns в entry.client: V.ok → location.assign(confirmationPath), иначе ошибка.
+        if (!res || res.ok) {
+          goToSuccess();
+          return;
+        }
+        console.error("[aclu-hydrate-selects] submit POST status " + res.status);
+      });
+    });
+  }
+
+  /**
+   * Сабмит как Oo в entry.client Greenhouse:
+   *   fetch(submitPath, { method: "POST", headers: { "Content-Type": "application/json" },
+   *     body: JSON.stringify({ job_application, "g-recaptcha-enterprise-token", fingerprint }) })
+   * submitPath у job-boards — https://boards.greenhouse.io/<board>/jobs/<id>. Ответ даёт gh-submit-sw.js
+   * (200), поэтому POST уходит только когда service worker мока управляет страницей —
+   * иначе запрос попал бы в настоящий Greenhouse. Без него — сразу страница успеха, как раньше.
+   * @returns {Promise<Response|null>}
+   */
+  var GH_SUBMIT_PATH = "https://boards.greenhouse.io/aclu/jobs/8520829002";
+  var GH_JOB_FINGERPRINT = "a7c5e1f0d93b4e2a8f61c0b5d4e3f2a1b0c9d8e7";
+
+  function collectJobApplication(form) {
+    var app = {};
+    var nodes = form.querySelectorAll("input[name], select[name], textarea[name], input[id], textarea[id]");
+    nodes.forEach(function (el) {
+      var typ = (el.getAttribute("type") || "").toLowerCase();
+      if (typ === "button" || typ === "submit" || typ === "reset") return;
+      if (el.closest(".iti__country-container")) return;
+      if (el.classList && el.classList.contains("select__input")) return;
+      var key = el.name || el.id;
+      if (!key) return;
+      if (typ === "file") {
+        var f = el.files && el.files[0];
+        app[key] = f ? { filename: f.name, content_type: f.type, size: f.size } : null;
         return;
       }
-      window.location.assign(successHref);
+      if (typ === "checkbox") {
+        if (el.checked) app[key] = el.value || "1";
+        return;
+      }
+      if (typ === "radio") {
+        if (el.checked) app[key] = el.value;
+        return;
+      }
+      app[key] = el.id === "phone" && ghPhoneIti ? ghPhoneIti.getNumber() || el.value : el.value;
+    });
+    return app;
+  }
+
+  function submitServiceWorkerReady() {
+    if (!("serviceWorker" in navigator)) return Promise.resolve(false);
+    if (navigator.serviceWorker.controller) return Promise.resolve(true);
+    return new Promise(function (resolve) {
+      var done = false;
+      var finish = function (v) {
+        if (done) return;
+        done = true;
+        resolve(v);
+      };
+      navigator.serviceWorker.addEventListener("controllerchange", function () {
+        finish(!!navigator.serviceWorker.controller);
+      });
+      setTimeout(function () {
+        finish(!!navigator.serviceWorker.controller);
+      }, 3000);
+    });
+  }
+
+  function registerSubmitServiceWorker() {
+    if (!("serviceWorker" in navigator)) return;
+    navigator.serviceWorker.register("./gh-submit-sw.js", { scope: "./" }).catch(function (e) {
+      console.warn("[aclu-hydrate-selects] service worker сабмита не зарегистрирован", e);
+    });
+  }
+
+  function postApplicationLikeGreenhouse(form) {
+    return submitServiceWorkerReady().then(function (ready) {
+      if (!ready) {
+        console.warn("[aclu-hydrate-selects] service worker не активен — POST сабмита не отправлен");
+        return null;
+      }
+      var payload = { job_application: collectJobApplication(form) };
+      var gr = window.grecaptcha && window.grecaptcha.enterprise;
+      var tokenPromise =
+        gr && typeof gr.execute === "function"
+          ? Promise.resolve()
+              .then(function () {
+                return gr.execute("6LfmcbcpAAAAAChNTbhUShzUOAMj_wY9LQIvLFX0", { action: "apply_to_job" });
+              })
+              .catch(function () {
+                return "";
+              })
+          : Promise.resolve("");
+      return tokenPromise.then(function (token) {
+        payload["g-recaptcha-enterprise-token"] = token || "";
+        return fetch(GH_SUBMIT_PATH, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(Object.assign({}, payload, { fingerprint: GH_JOB_FINGERPRINT })),
+        }).catch(function (e) {
+          console.error("[aclu-hydrate-selects] submit POST failed", e);
+          return null;
+        });
+      });
     });
   }
 
@@ -1462,6 +1571,7 @@
           bindAcluNativeFieldValidation(form);
           bindAcluApplyHeroButtons(form);
           initGreenhousePhoneInput();
+          registerSubmitServiceWorker();
           if (window.location.hash === "#application-form") {
             requestAnimationFrame(function () {
               scrollLikeGreenhouse(form);

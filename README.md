@@ -41,3 +41,4 @@ npm run dev
 
 - **Проверка телефона как у Greenhouse.** Номер проверяется под выбранную страну библиотекой intl-tel-input 25.10.0 из бандла Greenhouse (`job-boards.cdn.greenhouse.io/assets/vendor-kUahuKZC.js`). Ошибки под полем: `Phone number is invalid`, `Phone number is too short`, `Phone number is too long`, `Phone is required.`
 - **Задержка страницы успеха.** `?success_delay_ms=60000` у страницы вакансии: после успешного Submit страница успеха откроется только через 60 секунд.
+- **POST сабмита как у Greenhouse.** После успешного Submit форма шлёт `POST https://boards.greenhouse.io/aclu/jobs/8520829002` с JSON `{ job_application, "g-recaptcha-enterprise-token", fingerprint }`, как функция сабмита в `entry.client` Greenhouse. Отвечает service worker мока (`gh-submit-sw.js`): `200`, `{}`. До настоящего Greenhouse запрос не доходит: пока service worker не управляет страницей, POST не отправляется.
