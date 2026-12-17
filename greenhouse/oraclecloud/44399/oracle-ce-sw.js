@@ -172,8 +172,37 @@ function handleGeocoder(url) {
   });
 }
 
+/**
+ * recruitingCEAddressFormats/<CC>: CE's UI asks ?expand=addressFormatDetails and gets the rows inline
+ * (that is the captured fixture). Without expand Oracle answers a shell with a child link, and
+ * …/child/addressFormatDetails answers the rows as `items` — the strategy reads it that way.
+ */
+function handleAddressFormat(url) {
+  var m = /\/recruitingCEAddressFormats\/([A-Z]{2})(\/child\/addressFormatDetails)?\/?$/.exec(url.pathname);
+  if (!m || (!m[2] && /expand=/.test(url.search))) return null;
+  var base = url.origin + url.pathname.replace(/\/child\/addressFormatDetails\/?$/, '').replace(/\/$/, '');
+  var fixtureUrl = new URL(base + '?expand=addressFormatDetails&onlyData=true');
+  return handleGet(fixtureUrl)
+    .then(function (r) {
+      return r.json();
+    })
+    .then(function (format) {
+      var rows = format.addressFormatDetails || [];
+      if (m[2]) return json(200, { items: rows, count: rows.length, hasMore: false, limit: 25, offset: 0 });
+      return json(200, {
+        TerritoryCode: format.TerritoryCode || m[1],
+        links: [
+          { rel: 'self', href: base, name: 'recruitingCEAddressFormats', kind: 'item' },
+          { rel: 'child', href: base + '/child/addressFormatDetails', name: 'addressFormatDetails', kind: 'collection' },
+        ],
+      });
+    });
+}
+
 function handleGet(url) {
   if (/recruitingCECandidateAddressFormats/.test(url.pathname) && /findByElement/.test(url.search)) return handleGeo(url);
+  var addressFormat = handleAddressFormat(url);
+  if (addressFormat) return addressFormat;
   var path = apiPath(url);
   var params = queryParams(url);
   return loadIndex().then(function (index) {
