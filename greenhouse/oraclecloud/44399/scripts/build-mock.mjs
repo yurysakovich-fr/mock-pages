@@ -163,4 +163,37 @@ for (const [url, { status, body }] of Object.entries(bodiesByUrl)) {
 }
 writeFileSync(join(MOCK_DIR, 'api/index.json'), JSON.stringify(index, null, 2));
 
+// --- адрес: пул географии по finder (ZIP/City/County/State) и ответы геокодера Address Line 1 ---
+// SW фильтрует пул сам: Value — префикс GeoElementN, GeoElementK — точное совпадение (как сервер Oracle).
+const addressBodies = JSON.parse(read('address-bodies.json'));
+const geoPool = {};
+const geocoder = [];
+for (const [url, { status, body }] of Object.entries(addressBodies)) {
+  if (status !== 200 || !body) continue;
+  const data = JSON.parse(body);
+  if (url.includes('elocation')) {
+    for (const a of data.addresses || []) if (!geocoder.some((g) => g.fullAddress === a.fullAddress)) geocoder.push(a);
+    continue;
+  }
+  const finder = /finder=(findByElement\d)/.exec(url)[1];
+  const pool = (geoPool[finder] ||= new Map());
+  for (const it of data.items || []) pool.set(it.GeographyId, it);
+}
+writeFileSync(
+  join(MOCK_DIR, 'api/geo-pool.json'),
+  JSON.stringify(Object.fromEntries(Object.entries(geoPool).map(([k, m]) => [k, [...m.values()]]))),
+);
+writeFileSync(join(MOCK_DIR, 'api/geocoder.json'), JSON.stringify({ addresses: geocoder }));
+
+// --- справочники, которые CE грузит при открытии формы (в том же порядке) ---
+const preload = [];
+for (const line of read('requests.txt').split('\n')) {
+  const m = /\[GET\] https:\/\/[^/]+(\/(?:hcmUI\/CandidateExperience\/)?(?:hcmRestApi|ircRestAuthApi)\/\S+)/.exec(line);
+  if (!m || /Drafts|Candidates|VerificationTokens|AddressFormats/.test(m[1])) continue;
+  if (!/recruitingCE(?:Questions|RegulatoryConfigs|SecuredRegulatoryConfigs|Dictionaries)/.test(m[1])) continue;
+  const u = decodeURIComponent(m[1]).replace(/"/g, '%22');
+  if (!preload.includes(u)) preload.push(u);
+}
+writeFileSync(join(MOCK_DIR, 'api/preload.json'), JSON.stringify(preload, null, 2));
+
 console.log(`mock built: ${Object.keys(index).length} API fixtures, variants: ${Object.keys(VARIANTS).map((v) => v || '(base)').join(', ')}`);

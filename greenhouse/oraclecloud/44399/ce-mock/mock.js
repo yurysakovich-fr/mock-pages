@@ -33,6 +33,10 @@
   var STORE = 'ceMock.';
   var REST = '/hcmRestApi/resources/latest/';
   var REQUISITION = '44399';
+  var SITE_NUMBER = 'CX_2';
+  var FLOW_VERSION_ID = 300000030281034;
+  var CANDIDATE_NUMBER = '300000999000777';
+  var QUESTIONS_PATH = 'recruitingCEQuestions?finder=RowFinder;RequisitionNumber=%22' + REQUISITION + '%22&expand=answers&limit=500';
 
   function log() {
     var args = Array.prototype.slice.call(arguments);
@@ -118,12 +122,62 @@
       });
   }
 
+  var ACCESS_CODE = 'MOCK-0000-ACCESS-CODE';
+
+  function restHeaders() {
+    return {
+      'ora-irc-language': 'en',
+      'ora-irc-access-code': sessionStorage.getItem(STORE + 'access_code') || ACCESS_CODE,
+      'content-type': 'application/vnd.oracle.adf.resourceitem+json;charset=utf-8',
+    };
+  }
+
+  function restUrl(path) {
+    return path.indexOf('/') === 0 || /^https?:/.test(path) ? path : REST + path;
+  }
+
   function api(path) {
-    return fetch(path.indexOf('/') === 0 ? path : REST + path, {
-      headers: { 'ora-irc-language': 'en', 'content-type': 'application/vnd.oracle.adf.resourceitem+json;charset=utf-8' },
-    }).then(function (r) {
-      return r.json();
+    return fetch(restUrl(path), { headers: restHeaders() }).then(function (r) {
+      return r.json().catch(function () {
+        return {};
+      });
     });
+  }
+
+  /** POST/PATCH; ответ с полем __status (HTTP-код), чтобы отличить отказ сервера. */
+  function apiWrite(method, path, body) {
+    return fetch(restUrl(path), { method: method, headers: restHeaders(), body: JSON.stringify(body) }).then(function (r) {
+      return r
+        .json()
+        .catch(function () {
+          return {};
+        })
+        .then(function (json) {
+          json = json || {};
+          json.__status = r.status;
+          return json;
+        });
+    });
+  }
+
+  /** Справочники и метаданные, которые CE грузит при открытии формы — в том же порядке (снято с живой формы). */
+  function preloadLikeCe() {
+    return fetch(new URL('ce-mock/api/preload.json', MOCK_ROOT))
+      .then(function (r) {
+        return r.json();
+      })
+      .then(function (urls) {
+        return Promise.all(
+          urls.map(function (u) {
+            var p = api(u);
+            lovCache[u.indexOf(REST) === 0 ? u.slice(REST.length) : u] = p;
+            return p;
+          }),
+        );
+      })
+      .catch(function (e) {
+        console.warn('[oracle-ce-mock] preload failed', e);
+      });
   }
 
   // ---------- render ----------
@@ -296,18 +350,39 @@
       });
       clearRowError(list.closest('.input-row') || list);
       log('pill selected', list.getAttribute('aria-label'), '=', pill.textContent.trim());
+      scheduleDraftSave();
     });
   }
 
   // ---------- cx-select (combobox + listbox) ----------
-  var questionsPromise = null;
-  var regulatoryPromise = {};
+  // Разметка listbox — как у CE: div[role=listbox].cx-select__list#<input id>-listbox,
+  // опции div[role=option].cx-select__list-item#<input id>-listitem-N.
+  // Запросы — как у CE (сняты с живой формы):
+  //   страна, Title, код телефона, вопросы, regulatory — справочники загружены при открытии формы,
+  //     фильтр по набору локальный, запросов нет;
+  //   ZIP / City / County / State — recruitingCECandidateAddressFormats?finder=findByElement5|4|3|2;
+  //     открытие — без Value (с GeoElement* уже выбранных родителей), набор — Value="<текст>";
+  //   выбор ZIP — каскад: CITY (findByElement4 c GeoElement3/2), COUNTY (findByElement3), STATE (findByElement2);
+  //   Address Line 1 — внешний геокодер Oracle elocation.oracle.com/…/gcsearch?q=…;
+  //   выбор страны — recruitingCEAddressFormats/<код>?expand=addressFormatDetails.
+  var GEO = {
+    postalCode: { n: 5, type: 'POSTAL_CODE' },
+    city: { n: 4, type: 'CITY' },
+    region1: { n: 3, type: 'COUNTY' },
+    region2: { n: 2, type: 'STATE' },
+  };
+  var GEOCODER = 'https://elocation.oracle.com/AppIDGC000001/geocoder/resources/gcsearch';
+  var geoPicked = {}; // n → { value, item } выбранного элемента адреса
+  var countryCode = 'US';
+  var lovCache = {};
+
+  function cachedLov(path) {
+    lovCache[path] = lovCache[path] || api(path);
+    return lovCache[path];
+  }
 
   function questionOptions(attributeName) {
-    questionsPromise =
-      questionsPromise ||
-      api('recruitingCEQuestions?finder=RowFinder;RequisitionNumber=%22' + REQUISITION + '%22&expand=answers&limit=500');
-    return questionsPromise.then(function (data) {
+    return cachedLov(QUESTIONS_PATH).then(function (data) {
       var q = (data.items || []).filter(function (it) {
         return String(it.AttributeName) === attributeName;
       })[0];
@@ -324,16 +399,16 @@
     var code = /ORA_[A-Z_]+?(?=-STANDARD$)/.exec(dataQa);
     if (!code) return Promise.resolve([]);
     var block = /VETERAN/.test(code[0]) ? 'ORA_VETERAN' : /DISABILITY/.test(code[0]) ? 'ORA_DISABILITY' : 'ORA_DIVERSITY';
-    regulatoryPromise[block] =
-      regulatoryPromise[block] ||
-      api(
-        'recruitingCERegulatoryConfigs?finder=findAttrByRequistionNumber;RequisitionNumber=%22' +
-          REQUISITION +
-          '%22,AFBlockCode=' +
-          block +
-          '&onlyData=true',
-      );
-    return regulatoryPromise[block].then(function (data) {
+    return cachedLov(
+      (block === 'ORA_DISABILITY'
+        ? '/hcmUI/CandidateExperience/ircRestAuthApi/recruitingCESecuredRegulatoryConfigs'
+        : 'recruitingCERegulatoryConfigs') +
+        '?finder=findAttrByRequistionNumber;RequisitionNumber=%22' +
+        REQUISITION +
+        '%22,AFBlockCode=' +
+        block +
+        '&onlyData=true',
+    ).then(function (data) {
       var attr = (data.items || []).filter(function (it) {
         return it.AttributeCode === code[0];
       })[0];
@@ -351,109 +426,257 @@
     });
   }
 
-  function lovOptions(path, labelKey, valueKey) {
-    return api(path).then(function (data) {
+  function lovOptions(path, labelOf, valueOf) {
+    return cachedLov(path).then(function (data) {
       return (data.items || []).map(function (it) {
-        return { label: it[labelKey], value: String(it[valueKey]) };
+        return { label: labelOf(it), value: String(valueOf(it)), item: it };
       });
     });
   }
 
-  /** Опции комбобокса — из тех же ресурсов, что дергает CE (через service worker мока). */
-  function optionsFor(input) {
-    var container = input.closest('[data-qa]');
-    var dataQa = (container && container.getAttribute('data-qa')) || input.name || '';
-    var term = input.value.trim();
-    if (/^\d{9,}$/.test(dataQa)) return questionOptions(dataQa);
-    if (/^US-STANDARD-/.test(dataQa)) return regulatoryOptions(dataQa);
-    if (input.name === 'title') return lovOptions('recruitingCEDictionaries/1/lov/nameTitles?onlyData=true&limit=500', 'Meaning', 'LookupCode');
-    if (input.name === 'country')
-      return lovOptions(
-        'recruitingCEDictionaries/1/lov/countries?orderBy=TerritoryShortName&onlyData=true&limit=500',
-        'TerritoryShortName',
-        'TerritoryCode',
-      );
-    if (/country-codes/.test(input.id))
-      return api('recruitingCEDictionaries/1/lov/phoneCountryCodes?onlyData=true&limit=500').then(function (data) {
-        return (data.items || []).map(function (it) {
-          var name = it.TerritoryShortName || it.CountryName || it.Name || it.TerritoryCode;
-          var code = it.PhoneCountryCode || it.CountryCode || it.Code;
-          return { label: name + ' (+' + code + ')', value: String(it.TerritoryCode || code) };
+  function geoFinderUrl(geo, value) {
+    var parts = [];
+    if (value) parts.push('Value=%22' + encodeURIComponent(value) + '%22');
+    // Родители, уже выбранные в каскаде (как CE: GeoElement3="…",GeoElement2="…")
+    for (var k = geo.n - 1; k >= 2; k--) {
+      if (geoPicked[k]) parts.push('GeoElement' + k + '=%22' + encodeURIComponent(geoPicked[k].value) + '%22');
+    }
+    parts.push('CountryCode=' + countryCode, 'GeographyType=' + geo.type);
+    return 'recruitingCECandidateAddressFormats?finder=findByElement' + geo.n + ';' + parts.join(',') + '&limit=500&onlyData=true';
+  }
+
+  /** Подпись опции адреса как у CE: ZIP «78205, San Antonio, Bexar, TX», City «San Antonio, Bexar, TX», County «Bexar, TX». */
+  function geoLabel(n, it) {
+    var parts = [it['GeoElement' + n]];
+    for (var k = n - 1; k >= 2; k--) if (it['GeoElement' + k]) parts.push(it['GeoElement' + k]);
+    return parts.join(', ');
+  }
+
+  function geoOptions(name, term) {
+    var geo = GEO[name];
+    return api(geoFinderUrl(geo, term)).then(function (data) {
+      return (data.items || []).map(function (it) {
+        return { label: geoLabel(geo.n, it), value: it['GeoElement' + geo.n], item: it, geoN: geo.n };
+      });
+    });
+  }
+
+  function geocoderOptions(term) {
+    if (!term) return Promise.resolve([]);
+    var url = GEOCODER + '?q=' + encodeURIComponent(term) + '&limit=200&country_filter=' + countryCode + '&hnrank=true';
+    return fetch(url)
+      .then(function (r) {
+        return r.json();
+      })
+      .then(function (data) {
+        return (data.addresses || []).map(function (a) {
+          var line = [a.houseNumber, a.street].filter(Boolean).join(' ');
+          return { label: [line, a.settlement, a.region].filter(Boolean).join(', '), value: line, address: a };
         });
       });
-    // Адрес (addressLine1 / postalCode / city / region*) — в снятом проходе эти автокомплиты не открывались,
-    // ответов Oracle для них нет: отдаём введённый текст одной опцией (запрос всё равно уходит в REST).
-    return api('recruitingCEGeographies?finder=findByWord;SearchTerm=' + encodeURIComponent(term) + ',Field=' + input.name).then(
-      function (data) {
-        var items = (data.items || []).map(function (it) {
-          return { label: it.GeographyName || it.Name, value: String(it.GeographyId || it.GeographyName) };
-        });
-        return items.length || !term ? items : [{ label: term, value: term }];
-      },
-    );
+  }
+
+  /** Опции и признак «фильтр локальный» (справочник загружен целиком) для комбобокса. */
+  function sourceFor(input) {
+    var container = input.closest('[data-qa]');
+    var dataQa = (container && container.getAttribute('data-qa')) || input.name || '';
+    if (/^\d{9,}$/.test(dataQa)) return { local: true, load: questionOptions.bind(null, dataQa) };
+    if (/^US-STANDARD-/.test(dataQa)) return { local: true, load: regulatoryOptions.bind(null, dataQa) };
+    if (input.name === 'title')
+      return {
+        local: true,
+        load: lovOptions.bind(null, 'recruitingCEDictionaries/1/lov/nameTitles?onlyData=true&limit=500', pick('Meaning'), pick('LookupCode')),
+      };
+    if (input.name === 'country')
+      return {
+        local: true,
+        load: lovOptions.bind(
+          null,
+          'recruitingCEDictionaries/1/lov/countries?orderBy=TerritoryShortName&onlyData=true&limit=500',
+          pick('TerritoryShortName'),
+          pick('TerritoryCode'),
+        ),
+      };
+    if (/country-codes/.test(input.id))
+      return {
+        local: true,
+        load: lovOptions.bind(
+          null,
+          'recruitingCEDictionaries/1/lov/phoneCountryCodes?onlyData=true&limit=500',
+          function (it) {
+            return (it.TerritoryShortName || it.CountryName || it.Name || it.TerritoryCode) + ' (+' + (it.PhoneCountryCode || it.CountryCode || it.Code) + ')';
+          },
+          function (it) {
+            return it.TerritoryCode || it.PhoneCountryCode || it.Code;
+          },
+        ),
+      };
+    if (GEO[input.name]) return { local: false, load: geoOptions.bind(null, input.name) };
+    if (input.name === 'addressLine1') return { local: false, load: geocoderOptions };
+    return { local: true, load: function () {
+      return Promise.resolve([]);
+    } };
+  }
+
+  function pick(key) {
+    return function (it) {
+      return it[key];
+    };
   }
 
   var openList = null;
 
+  function listboxIdOf(input) {
+    return input.getAttribute('aria-controls') || input.id + '-listbox';
+  }
+
   function closeListbox() {
     if (!openList) return;
     openList.input.setAttribute('aria-expanded', 'false');
+    openList.input.removeAttribute('aria-activedescendant');
     var toggle = document.getElementById(openList.input.id + '-toggle-button');
     if (toggle) toggle.setAttribute('aria-expanded', 'false');
     openList.el.remove();
     openList = null;
   }
 
+  function highlight(label, term) {
+    var i = term ? label.toLowerCase().indexOf(term.toLowerCase()) : -1;
+    var esc = function (s) {
+      return s.replace(/[&<>"]/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+      });
+    };
+    if (i < 0) return '<span>' + esc(label) + '</span>';
+    return (
+      (i > 0 ? '<span>' + esc(label.slice(0, i)) + '</span>' : '') +
+      '<span class="highlight">' +
+      esc(label.slice(i, i + term.length)) +
+      '</span><span>' +
+      esc(label.slice(i + term.length)) +
+      '</span>'
+    );
+  }
+
+  function renderOptions(input, options, term) {
+    var ul = openList.el;
+    var listId = ul.id;
+    ul.setAttribute('aria-busy', 'false');
+    ul.innerHTML = '';
+    if (!options.length) {
+      ul.innerHTML = '<div class="cx-select__list-item cx-select__list-item--no-results">No results found</div>';
+      return;
+    }
+    options.slice(0, 500).forEach(function (o, i) {
+      var li = document.createElement('div');
+      li.tabIndex = -1;
+      li.setAttribute('role', 'option');
+      li.id = input.id + '-listitem-' + i;
+      li.setAttribute('aria-selected', 'false');
+      li.className = 'cx-select__list-item ';
+      li.innerHTML =
+        '<div class="cx-select__list-item-container"><span class="cx-select__list-item--content">' + highlight(o.label, term) + '</span></div>';
+      li.addEventListener('mousedown', function (e) {
+        e.preventDefault();
+      });
+      li.addEventListener('click', function () {
+        selectOption(input, o);
+      });
+      ul.appendChild(li);
+    });
+    ul.setAttribute('data-list-id', listId);
+  }
+
+  function openListbox(input, fromTyping) {
+    var token = {};
+    if (openList && openList.input !== input) closeListbox();
+    if (!openList) {
+      var ul = document.createElement('div');
+      ul.id = listboxIdOf(input);
+      ul.setAttribute('role', 'listbox');
+      ul.setAttribute('aria-label', input.getAttribute('aria-label') || input.name);
+      ul.setAttribute('aria-busy', 'true');
+      ul.tabIndex = -1;
+      ul.className = 'cx-select__list';
+      (input.closest('.cx-select-container') || input.parentElement).appendChild(ul);
+      openList = { input: input, el: ul };
+      input.setAttribute('aria-expanded', 'true');
+      var toggle = document.getElementById(input.id + '-toggle-button');
+      if (toggle) toggle.setAttribute('aria-expanded', 'true');
+    }
+    openList.token = token;
+    var source = sourceFor(input);
+    var typed = fromTyping ? input.value.trim() : '';
+    // Сервер фильтрует сам (адрес) — шлём набранный текст; справочник — грузим целиком и фильтруем тут.
+    source.load(source.local ? undefined : typed).then(function (options) {
+      if (!openList || openList.token !== token) return;
+      var shown = source.local && typed
+        ? options.filter(function (o) {
+            return o.label.toLowerCase().indexOf(typed.toLowerCase()) !== -1;
+          })
+        : options;
+      renderOptions(input, shown, typed);
+    });
+  }
+
+  function setComboValue(name, value) {
+    var el = document.querySelector('.apply-flow input[name="' + name + '"]');
+    if (!el) return;
+    el.value = value;
+    el.setAttribute('data-mock-value', value);
+    clearRowError(el.closest('.input-row'));
+  }
+
+  /** Выбор ZIP/City — CE дозаполняет родителей и шлёт по запросу на каждый уровень (как на живой форме). */
+  function cascadeFrom(n, item) {
+    geoPicked[n] = { value: item['GeoElement' + n], item: item };
+    var chain = [];
+    for (var k = n - 1; k >= 2; k--) {
+      if (item['GeoElement' + k]) geoPicked[k] = { value: item['GeoElement' + k], item: item };
+    }
+    Object.keys(GEO).forEach(function (name) {
+      var geo = GEO[name];
+      if (geo.n < n && item['GeoElement' + geo.n]) {
+        setComboValue(name, item['GeoElement' + geo.n]);
+        chain.push(api(geoFinderUrl(geo, item['GeoElement' + geo.n])));
+      }
+    });
+    // Ребёнок, не согласованный с новым родителем, сбрасывается.
+    Object.keys(GEO).forEach(function (name) {
+      var geo = GEO[name];
+      if (geo.n > n && geoPicked[geo.n] && geoPicked[geo.n].item['GeoElement' + n] !== item['GeoElement' + n]) {
+        delete geoPicked[geo.n];
+        setComboValue(name, '');
+      }
+    });
+    return Promise.all(chain);
+  }
+
   function selectOption(input, option) {
-    input.value = option.label;
+    input.value = option.geoN ? option.value : option.label;
     input.setAttribute('data-mock-value', option.value);
     input.dispatchEvent(new Event('change', { bubbles: true }));
     clearRowError(input.closest('.input-row'));
     closeListbox();
-    log('cx-select', input.name, '=', option.label);
-  }
-
-  function openListbox(input) {
-    var listId = input.getAttribute('aria-controls') || input.id + '-listbox';
-    var token = {};
-    openList && closeListbox();
-    openList = { input: input, el: document.createElement('ul'), token: token };
-    var ul = openList.el;
-    ul.id = listId;
-    ul.setAttribute('role', 'listbox');
-    ul.className = 'cx-select-list ce-mock-listbox';
-    ul.innerHTML = '<li class="cx-select-list__loading" aria-busy="true">Loading…</li>';
-    var host = input.closest('.cx-select-container') || input.parentElement;
-    host.appendChild(ul);
-    input.setAttribute('aria-expanded', 'true');
-    var toggle = document.getElementById(input.id + '-toggle-button');
-    if (toggle) toggle.setAttribute('aria-expanded', 'true');
-
-    optionsFor(input).then(function (options) {
-      if (!openList || openList.token !== token) return;
-      var term = input.getAttribute('data-mock-value') ? '' : input.value.trim().toLowerCase();
-      var shown = options.filter(function (o) {
-        return !term || o.label.toLowerCase().indexOf(term) !== -1;
-      });
-      ul.innerHTML = '';
-      if (!shown.length) {
-        ul.innerHTML = '<li class="cx-select-list__no-results">No results found</li>';
-        return;
+    log('cx-select', input.name || input.id, '=', input.value);
+    if (option.geoN) {
+      // Как на живой форме: выбор ZIP перезапрашивает город, округ и штат с GeoElement-фильтрами.
+      var item = option.item;
+      if (option.geoN === 5) {
+        cascadeFrom(5, item);
+      } else {
+        cascadeFrom(option.geoN, item);
       }
-      shown.slice(0, 200).forEach(function (o, i) {
-        var li = document.createElement('li');
-        li.setAttribute('role', 'option');
-        li.id = listId + '-option-' + i;
-        li.className = 'cx-select-list-item';
-        li.setAttribute('aria-selected', 'false');
-        li.textContent = o.label;
-        li.addEventListener('mousedown', function (e) {
-          e.preventDefault();
-          selectOption(input, o);
-        });
-        ul.appendChild(li);
-      });
-    });
+    }
+    if (input.name === 'country' && option.value) {
+      countryCode = option.value;
+      api('recruitingCEAddressFormats/' + countryCode + '?expand=addressFormatDetails&onlyData=true');
+    }
+    if (input.name === 'addressLine1' && option.address) {
+      var a = option.address;
+      if (a.postalCode && a.postalCode.trim()) setComboValue('postalCode', a.postalCode.trim());
+    }
+    scheduleDraftSave();
   }
 
   function wireComboboxes() {
@@ -464,26 +687,28 @@
         if (openList && openList.input === input) closeListbox();
         else {
           input.focus();
-          openListbox(input);
+          openListbox(input, false);
         }
         return;
       }
       var combo = e.target.closest && e.target.closest('.cx-select-container input[role="combobox"]');
       if (combo) {
-        openListbox(combo);
+        if (!openList || openList.input !== combo) openListbox(combo, false);
         return;
       }
-      if (!(e.target.closest && e.target.closest('.ce-mock-listbox'))) closeListbox();
+      if (!(e.target.closest && e.target.closest('.cx-select__list'))) closeListbox();
     });
     var timer = null;
     document.addEventListener('input', function (e) {
       if (!e.target.matches('.cx-select-container input[role="combobox"]')) return;
-      e.target.removeAttribute('data-mock-value');
-      clearTimeout(timer);
       var input = e.target;
+      input.removeAttribute('data-mock-value');
+      var geo = GEO[input.name];
+      if (geo) delete geoPicked[geo.n];
+      clearTimeout(timer);
       timer = setTimeout(function () {
-        openListbox(input);
-      }, 250);
+        openListbox(input, true);
+      }, 300);
     });
     document.addEventListener('keydown', function (e) {
       if (!openList || e.target !== openList.input) return;
@@ -496,15 +721,53 @@
         idx = e.key === 'ArrowDown' ? Math.min(items.length - 1, idx + 1) : Math.max(0, idx - 1);
         items.forEach(function (li, i) {
           li.setAttribute('aria-selected', i === idx ? 'true' : 'false');
+          li.classList.toggle('cx-select__list-item--focused', i === idx);
         });
         if (items[idx]) e.target.setAttribute('aria-activedescendant', items[idx].id);
       } else if (e.key === 'Enter' && items[idx]) {
         e.preventDefault();
-        items[idx].dispatchEvent(new MouseEvent('mousedown', { bubbles: true }));
-      } else if (e.key === 'Escape') {
+        items[idx].click();
+      } else if (e.key === 'Escape' || e.key === 'Tab') {
         closeListbox();
       }
     });
+  }
+
+  // ---------- draft (как CE: POST при открытии формы, PATCH при изменениях) ----------
+  var draftId = null;
+  var draftTimer = null;
+
+  function collectAnswers() {
+    var answers = {};
+    document.querySelectorAll('.apply-flow input, .apply-flow textarea').forEach(function (el) {
+      if (!el.name || el.type === 'file' || el.type === 'hidden') return;
+      if ((el.type === 'radio' || el.type === 'checkbox') && !el.checked) return;
+      if (el.value) answers[el.name] = el.getAttribute('data-mock-value') || el.value;
+    });
+    document.querySelectorAll('.apply-flow .cx-select-pills-container').forEach(function (list) {
+      var on = list.querySelector('button[aria-checked="true"]');
+      var qa = list.closest('[data-qa]');
+      if (on && qa) answers[qa.getAttribute('data-qa')] = on.textContent.trim();
+    });
+    return answers;
+  }
+
+  function createDraft() {
+    return apiWrite('POST', 'recruitingCEJobApplicationDrafts', {
+      RequisitionNumber: REQUISITION,
+      SiteNumber: SITE_NUMBER,
+      Content: '{}',
+    }).then(function (res) {
+      draftId = (res && (res.Id || res.APPDraftId)) || null;
+    });
+  }
+
+  function scheduleDraftSave() {
+    clearTimeout(draftTimer);
+    draftTimer = setTimeout(function () {
+      if (!draftId) return;
+      apiWrite('PATCH', 'recruitingCEJobApplicationDrafts/' + draftId, { Content: JSON.stringify(collectAnswers()) });
+    }, 1000);
   }
 
   // ---------- validation ----------
@@ -606,7 +869,41 @@
     }, 8000);
   }
 
-  // ---------- submit ----------
+  // ---------- submit (как CE: JobApplications Action CREATE → CONFIRM → my-profile) ----------
+  function questionnaireResponses() {
+    return cachedLov(QUESTIONS_PATH).then(function (data) {
+      var items = data.items || [];
+      var questions = items.map(function (q) {
+        var attr = String(q.AttributeName);
+        var radio = document.querySelector('.apply-flow input[type="radio"][name^="' + attr + '-"]:checked');
+        var qa = document.querySelector('.apply-flow [data-qa="' + attr + '"]');
+        var pill = qa && qa.querySelector('button[aria-checked="true"]');
+        var combo = qa && qa.querySelector('input[role="combobox"]');
+        var text = qa && qa.querySelector('input[type="text"]:not([role="combobox"]), textarea');
+        var answer = function (label) {
+          var a = (q.answers || []).filter(function (x) {
+            return x.Meaning === label;
+          })[0];
+          return a ? [a.LookupCode] : [];
+        };
+        if (q.UIDisplayType === 'TextBox' || q.UIDisplayType === 'TextArea') {
+          return { questionId: attr, responseType: 'text', responseText: text ? text.value : '' };
+        }
+        var ids = radio ? [Number(radio.value)] : pill ? answer(pill.textContent.trim()) : combo && combo.value ? answer(combo.value) : [];
+        return { questionId: attr, responseType: 'list', responseIds: ids };
+      });
+      var first = items[0] || {};
+      return [
+        {
+          QuestionnaireId: first.QuestionnaireId,
+          QstnrVersionNumber: first.QstnrVersionNumber,
+          Type: 'ORA_IRC_JOB_SPECIFIC',
+          QuestionResponses: JSON.stringify(questions),
+        },
+      ];
+    });
+  }
+
   function submit() {
     var invalid = [];
     sections().forEach(function (s) {
@@ -622,22 +919,41 @@
       showErrorToast('Some required information is missing or invalid. Review your application and fix the errors.');
       return;
     }
-    var optIn = document.querySelector('input[type="radio"][name^="' + OPT_IN_ATTRIBUTE + '-"]:checked');
-    var payload = {
-      RequisitionNumber: REQUISITION,
-      SiteNumber: 'CX_2',
-      Answers: optIn ? [{ AttributeName: OPT_IN_ATTRIBUTE, LookupCode: optIn.value }] : [],
-    };
-    fetch(REST + 'recruitingCEJobApplications', {
-      method: 'POST',
-      headers: { 'content-type': 'application/vnd.oracle.adf.resourceitem+json;charset=utf-8' },
-      body: JSON.stringify(payload),
-    }).then(function (r) {
-      log('submit POST status', r.status);
-      setTimeout(function () {
-        location.assign(siteBase + '/my-profile?mock_submitted=1');
-      }, modes.successDelayMs);
-    });
+    var fullName = document.querySelector('.apply-flow input[name="fullName"]');
+    questionnaireResponses()
+      .then(function (questionnaire) {
+        return apiWrite('POST', 'recruitingCEJobApplications', {
+          CandidateNumber: CANDIDATE_NUMBER,
+          SiteNumber: SITE_NUMBER,
+          RequisitionNumber: REQUISITION,
+          Action: 'CREATE',
+          Name: fullName ? fullName.value : '',
+          PreferredLanguage: 'US',
+          FlowVersionId: FLOW_VERSION_ID,
+          APPDraftId: draftId,
+          preferredLocations: [],
+          questionnaireResponses: questionnaire,
+        });
+      })
+      .then(function (created) {
+        if (created && created.__status >= 400) {
+          log('submit CREATE refused', created);
+          showErrorToast(created.title || created.detail || 'Your application could not be submitted.');
+          return null;
+        }
+        return apiWrite('POST', 'recruitingCEJobApplications', {
+          CandidateNumber: CANDIDATE_NUMBER,
+          RequisitionNumber: REQUISITION,
+          Action: 'CONFIRM',
+        });
+      })
+      .then(function (confirmed) {
+        if (!confirmed) return;
+        log('submit CONFIRM', confirmed.ConfirmedFlag, confirmed.Status);
+        setTimeout(function () {
+          location.assign(siteBase + '/my-profile?mock_submitted=1');
+        }, modes.successDelayMs);
+      });
   }
 
   // ---------- routes ----------
@@ -674,13 +990,18 @@
             return;
           }
           sessionStorage.setItem(STORE + 'email', email.value);
-          fetch(REST + 'recruitingCEVerificationTokens', {
-            method: 'POST',
-            headers: { 'content-type': 'application/vnd.oracle.adf.resourceitem+json;charset=utf-8' },
-            body: JSON.stringify({ Email: email.value, RequisitionNumber: REQUISITION }),
-          }).then(function () {
-            location.assign(sectionUrl(1));
-          });
+          apiWrite('POST', 'recruitingCESourceTrackings', { RequisitionNumber: REQUISITION, SiteNumber: SITE_NUMBER })
+            .then(function () {
+              return apiWrite('POST', 'recruitingCEVerificationTokens', {
+                Email: email.value,
+                RequisitionNumber: REQUISITION,
+                SiteNumber: SITE_NUMBER,
+              });
+            })
+            .then(function (token) {
+              if (token && token.AccessCode) sessionStorage.setItem(STORE + 'access_code', token.AccessCode);
+              location.assign(sectionUrl(1));
+            });
         },
         true,
       );
@@ -703,6 +1024,8 @@
       wireNativeInputs();
       wirePills();
       wireComboboxes();
+      preloadLikeCe().then(createDraft);
+      document.addEventListener('change', scheduleDraftSave);
       document.addEventListener('click', function (e) {
         var btn = e.target.closest && e.target.closest('button, a.apply-flow-navigation-pages__link');
         if (!btn) return;

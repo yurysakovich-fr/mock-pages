@@ -1,13 +1,13 @@
 /* Стили мока поверх снимка Oracle CE: listbox cx-select и скрытые диалоги JET (без JET они бы показались). */
 .oj-dialog { display: none !important; }
 .cx-select-container { position: relative; }
-.ce-mock-listbox {
+.cx-select__list {
   position: absolute; z-index: 1000; left: 0; right: 0; top: 100%;
   max-height: 16rem; overflow: auto; margin: 2px 0 0; padding: 4px 0; list-style: none;
   background: #fff; border: 1px solid #c4ced7; border-radius: 4px; box-shadow: 0 4px 12px rgba(0,0,0,.15);
 }
-.ce-mock-listbox [role="option"] { padding: 6px 12px; cursor: pointer; }
-.ce-mock-listbox [role="option"]:hover, .ce-mock-listbox [role="option"][aria-selected="true"] { background: #eef3f8; }
-.ce-mock-listbox .cx-select-list__no-results, .ce-mock-listbox .cx-select-list__loading { padding: 6px 12px; color: #6b7785; }
+.cx-select__list [role="option"] { padding: 6px 12px; cursor: pointer; }
+.cx-select__list [role="option"]:hover, .cx-select__list [role="option"][aria-selected="true"] { background: #eef3f8; }
+.cx-select__list .cx-select__list-item--no-results { padding: 6px 12px; color: #6b7785; }
 .cx-select-pill-section--selected, .cx-select-pills-container button[aria-checked="true"] { background: #1f4e8c !important; color: #fff !important; }
 .input-row__validation { color: #c74634; margin: 4px 0 0; font-size: .875rem; }

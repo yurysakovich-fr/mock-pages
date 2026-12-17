@@ -125,7 +125,54 @@ function bestFixture(index, path, params) {
   return best;
 }
 
+var poolPromise = null;
+function loadPool(name) {
+  poolPromise = poolPromise || {};
+  poolPromise[name] = poolPromise[name] || fetch(scopeUrl('ce-mock/api/' + name)).then(function (r) {
+    return r.json();
+  });
+  return poolPromise[name];
+}
+
+/** recruitingCECandidateAddressFormats?finder=findByElementN;Value="…",GeoElementK="…",CountryCode=US,GeographyType=… */
+function handleGeo(url) {
+  var finder = /finder=(findByElement(\d));?([^&]*)/.exec(decodeURIComponent(url.search));
+  var n = Number(finder[2]);
+  var args = {};
+  (finder[3] || '').split(',').forEach(function (kv) {
+    var i = kv.indexOf('=');
+    if (i > 0) args[kv.slice(0, i)] = kv.slice(i + 1).replace(/^"|"$/g, '');
+  });
+  return loadPool('geo-pool.json').then(function (pool) {
+    var items = (pool[finder[1]] || []).filter(function (it) {
+      var own = String(it['GeoElement' + n] || '').toLowerCase();
+      if (args.Value && own.indexOf(args.Value.toLowerCase()) !== 0) return false;
+      for (var k = 2; k < n; k++) {
+        var want = args['GeoElement' + k];
+        if (want && String(it['GeoElement' + k] || '').toLowerCase() !== want.toLowerCase()) return false;
+      }
+      return true;
+    });
+    return json(200, { items: items.slice(0, 500), count: Math.min(items.length, 500), hasMore: items.length > 500, limit: 500, offset: 0 });
+  });
+}
+
+/** elocation.oracle.com/…/gcsearch?q=… — геокодер Oracle для Address Line 1. */
+function handleGeocoder(url) {
+  var q = (url.searchParams.get('q') || '').trim().toLowerCase();
+  return loadPool('geocoder.json').then(function (data) {
+    var hits = (data.addresses || []).filter(function (a) {
+      return a.fullAddress.toLowerCase().indexOf(q) === 0;
+    });
+    return new Response(JSON.stringify({ addresses: hits }), {
+      status: 200,
+      headers: { 'content-type': 'application/json;charset=UTF-8', 'access-control-allow-origin': '*', 'x-mock-pages': 'oraclecloud' },
+    });
+  });
+}
+
 function handleGet(url) {
+  if (/recruitingCECandidateAddressFormats/.test(url.pathname) && /findByElement/.test(url.search)) return handleGeo(url);
   var path = apiPath(url);
   var params = queryParams(url);
   return loadIndex().then(function (index) {
@@ -163,8 +210,14 @@ function handleWrite(req, url) {
       return json(201, body);
     }
     if (/recruitingCEJobApplications/.test(path)) {
-      body.SubmissionId = 300000999000001;
-      body.ConfirmedFlag = true;
+      // Как Oracle: CREATE → SubmissionId, CONFIRM → ConfirmedFlag=true / Status.
+      if (body.Action === 'CONFIRM') {
+        body.ConfirmedFlag = true;
+        body.Status = 'ORA_ACTIVE';
+      } else {
+        body.SubmissionId = 300000999000001;
+        body.ConfirmedFlag = false;
+      }
       return json(201, body);
     }
     return json(req.method === 'POST' ? 201 : 200, body);
@@ -174,6 +227,10 @@ function handleWrite(req, url) {
 self.addEventListener('fetch', function (event) {
   var req = event.request;
   var url = new URL(req.url);
+  if (url.hostname === 'elocation.oracle.com' && /gcsearch/.test(url.pathname)) {
+    event.respondWith(handleGeocoder(url));
+    return;
+  }
   if (!API_PATH_RE.test(url.pathname)) return;
   if (req.method === 'GET' || req.method === 'HEAD') {
     event.respondWith(handleGet(url));
