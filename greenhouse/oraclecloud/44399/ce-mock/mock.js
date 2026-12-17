@@ -428,17 +428,15 @@
       var attr = (data.items || []).filter(function (it) {
         return it.AttributeCode === code[0];
       })[0];
-      var options = (attr && attr.Options) || [];
-      if (typeof options === 'string') {
-        try {
-          options = JSON.parse(options);
-        } catch (e) {
-          options = [];
-        }
-      }
-      return options.map(function (o) {
-        return { label: o.Meaning || o.meaning || o.Label || String(o), value: String(o.LookupCode || o.lookupCode || o.Meaning) };
-      });
+      // Oracle: Options = "{CODE=Label||CODE=Label}" (не JSON).
+      var raw = String((attr && attr.Options) || '').replace(/^\{|\}$/g, '');
+      return raw
+        .split('||')
+        .filter(Boolean)
+        .map(function (pair) {
+          var i = pair.indexOf('=');
+          return { label: pair.slice(i + 1).trim(), value: pair.slice(0, i).trim() };
+        });
     });
   }
 

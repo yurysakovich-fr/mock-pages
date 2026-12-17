@@ -44,7 +44,8 @@ function queryParams(url) {
     .split('&')
     .filter(Boolean)
     .map(function (p) {
-      return decodeURIComponent(p);
+      // Ключи фикстур — как в снятых URL (%22 и т.п. не раскодированы); приводим к одной форме.
+      return encodeURI(decodeURIComponent(p)).replace(/%25/g, '%');
     });
 }
 
@@ -66,7 +67,7 @@ function json(status, body, extraHeaders) {
 /** Строка поиска автокомплита: finder …;SearchTerm=…/Name=…, или q=… */
 function searchTermOf(params) {
   for (var i = 0; i < params.length; i++) {
-    var p = params[i];
+    var p = decodeURIComponent(params[i]);
     var m = /(?:SearchTerm|searchTerm|Name|Keyword|Term|SearchString)=([^,;&]+)/.exec(p);
     if (m) return m[1].replace(/^"|"$/g, '').replace(/%/g, '').trim();
     if (p.indexOf('q=') === 0) {
