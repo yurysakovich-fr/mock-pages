@@ -27,8 +27,16 @@ if (!process.argv[2]) {
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const HOST = 'ibtcjb.fa.ocs.oraclecloud.com';
-const SITE_DIR = join(ROOT, HOST, 'hcmUI/CandidateExperience/en/sites/careers');
-const JOB_DIR = join(SITE_DIR, 'job/44399');
+/**
+ * Режимы стенда — отдельные пути, а не query: стратегия дописывает `/apply/email` к URL вакансии,
+ * и query сломал бы адрес. `oraclecloud/44399/<вариант>/ibtcjb…/job/44399`. Пустой ключ — как в снимке.
+ */
+const VARIANTS = {
+  '': {},
+  'ko-14': { ko_index: '14' },
+  'ko-per-load': { ko_index: 'per_load' },
+  'refuse-last-name': { refuse_field: 'lastName' },
+};
 const MOCK_DIR = join(ROOT, 'ce-mock');
 const SECTIONS = [1, 2, 3, 4];
 
@@ -62,7 +70,7 @@ function extractBody(html) {
   return { bodyAttrs, body };
 }
 
-function shellHtml({ title, head, bodyAttrs, route, depth }) {
+function shellHtml({ title, head, bodyAttrs, route, depth, modes }) {
   const root = depth === 0 ? '.' : Array(depth).fill('..').join('/');
   return `<!DOCTYPE html>
 <html lang="en" dir="ltr" class="oj-agent-os-mac oj-agent-browser-chrome">
@@ -75,7 +83,7 @@ ${head.replaceAll('__ROOT__', root)}
 </head>
 <body ${bodyAttrs.replace(/data-route="[^"]*"/, `data-route="${route}"`)}>
 <div id="ce-mock-root"></div>
-<script src="${root}/ce-mock/mock.js" data-mock-root="${root}" data-route="${route}"></script>
+<script src="${root}/ce-mock/mock.js" data-mock-root="${root}" data-route="${route}" data-modes='${JSON.stringify(modes)}'></script>
 </body>
 </html>
 `;
@@ -99,7 +107,8 @@ function apiKey(rawUrl) {
 }
 
 // --- clean generated output (scripts/, ce-mock/mock.js|css and oracle-ce-sw.js are hand-written) ---
-for (const dir of [join(MOCK_DIR, 'api'), join(ROOT, HOST)]) rmSync(dir, { recursive: true, force: true });
+for (const dir of [join(MOCK_DIR, 'api'), join(ROOT, HOST), ...Object.keys(VARIANTS).filter(Boolean).map((v) => join(ROOT, v))])
+  rmSync(dir, { recursive: true, force: true });
 mkdirSync(join(MOCK_DIR, 'api'), { recursive: true });
 
 // --- page bodies ---
@@ -113,28 +122,33 @@ for (const [name, html] of Object.entries(pages)) {
 }
 copyFileSync(join(captureDir, 'ce-custom.css'), join(MOCK_DIR, 'ce-custom.css'));
 
-// --- route shells ---
-writeShell(JOB_DIR, { title: 'Secretary I - Cherokee Federal Careers', head, bodyAttrs: bodies.job.bodyAttrs, route: 'job-details' });
-writeShell(join(JOB_DIR, 'apply/email'), {
-  title: 'Apply - Cherokee Federal Careers',
-  head,
-  bodyAttrs: bodies.email.bodyAttrs,
-  route: 'job-details.email-verification',
-});
-for (const n of SECTIONS) {
-  writeShell(join(JOB_DIR, `apply/section/${n}`), {
-    title: 'Secretary I - Cherokee Federal Careers',
-    head,
-    bodyAttrs: bodies.form.bodyAttrs,
-    route: 'apply-flow',
+// --- route shells, one set per variant ---
+for (const [variant, modes] of Object.entries(VARIANTS)) {
+  const SITE_DIR = join(ROOT, variant, HOST, 'hcmUI/CandidateExperience/en/sites/careers');
+  const JOB_DIR = join(SITE_DIR, 'job/44399');
+  const common = { head, modes };
+  writeShell(JOB_DIR, { ...common, title: 'Secretary I - Cherokee Federal Careers', bodyAttrs: bodies.job.bodyAttrs, route: 'job-details' });
+  writeShell(join(JOB_DIR, 'apply/email'), {
+    ...common,
+    title: 'Apply - Cherokee Federal Careers',
+    bodyAttrs: bodies.email.bodyAttrs,
+    route: 'job-details.email-verification',
+  });
+  for (const n of SECTIONS) {
+    writeShell(join(JOB_DIR, `apply/section/${n}`), {
+      ...common,
+      title: 'Secretary I - Cherokee Federal Careers',
+      bodyAttrs: bodies.form.bodyAttrs,
+      route: 'apply-flow',
+    });
+  }
+  writeShell(join(SITE_DIR, 'my-profile'), {
+    ...common,
+    title: 'My Profile - Cherokee Federal Careers',
+    bodyAttrs: bodies.job.bodyAttrs,
+    route: 'candidate-self-service',
   });
 }
-writeShell(join(SITE_DIR, 'my-profile'), {
-  title: 'My Profile - Cherokee Federal Careers',
-  head,
-  bodyAttrs: bodies.job.bodyAttrs,
-  route: 'candidate-self-service',
-});
 
 // --- API fixtures ---
 const bodiesByUrl = JSON.parse(read('api-bodies.json'));
@@ -149,4 +163,4 @@ for (const [url, { status, body }] of Object.entries(bodiesByUrl)) {
 }
 writeFileSync(join(MOCK_DIR, 'api/index.json'), JSON.stringify(index, null, 2));
 
-console.log(`mock built: ${Object.keys(index).length} API fixtures, ${SECTIONS.length} apply sections → ${relative(process.cwd(), ROOT)}`);
+console.log(`mock built: ${Object.keys(index).length} API fixtures, variants: ${Object.keys(VARIANTS).map((v) => v || '(base)').join(', ')}`);

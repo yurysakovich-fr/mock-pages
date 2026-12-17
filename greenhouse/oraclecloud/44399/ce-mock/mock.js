@@ -16,7 +16,11 @@
  *                         (в снимке -13), и вместе с ним все остальные id/name/for/aria-* с этим счётчиком
  *   ?ko_index=per_load  — счётчик растёт на каждой загрузке формы: 13, 14, 15, …
  *   ?success_delay_ms=N — задержка перехода на my-profile после сабмита
+ *   ?refuse_field=lastName — Submit всегда отклоняет это поле (name контрола) — заявка уходит в Action Required
  *   ?mock_reset=1       — сбросить запомненные режимы и счётчик загрузок
+ *
+ * Те же режимы задаёт путь варианта (oraclecloud/44399/<вариант>/…, см. scripts/build-mock.mjs):
+ * для воркера, который дописывает /apply/email к URL и теряет query.
  */
 (function () {
   'use strict';
@@ -39,6 +43,20 @@
   // ---------- modes ----------
   function readModes() {
     var q = new URLSearchParams(location.search);
+    var fromPath = {};
+    try {
+      fromPath = JSON.parse(SCRIPT.getAttribute('data-modes') || '{}');
+    } catch (e) {
+      fromPath = {};
+    }
+    // Сменился вариант (путь) — режимы прошлого варианта в этой вкладке не наследуются.
+    var variantKey = SCRIPT.getAttribute('data-modes') || '{}';
+    if (sessionStorage.getItem(STORE + 'variant') !== variantKey) {
+      q.set('mock_reset', '1');
+    }
+    Object.keys(fromPath).forEach(function (k) {
+      if (!q.has(k)) q.set(k, fromPath[k]);
+    });
     if (q.get('mock_reset')) {
       Object.keys(sessionStorage)
         .filter(function (k) {
@@ -48,12 +66,14 @@
           sessionStorage.removeItem(k);
         });
     }
-    ['ko_index', 'name_index', 'success_delay_ms'].forEach(function (k) {
+    sessionStorage.setItem(STORE + 'variant', variantKey);
+    ['ko_index', 'name_index', 'success_delay_ms', 'refuse_field'].forEach(function (k) {
       if (q.has(k)) sessionStorage.setItem(STORE + k, q.get(k));
     });
     return {
       koIndex: sessionStorage.getItem(STORE + 'ko_index') || sessionStorage.getItem(STORE + 'name_index'),
       successDelayMs: Number(sessionStorage.getItem(STORE + 'success_delay_ms') || 0),
+      refuseField: sessionStorage.getItem(STORE + 'refuse_field'),
     };
   }
 
@@ -525,6 +545,7 @@
   }
 
   function messageFor(row) {
+    if (isRefusedRow(row) && rowHasValue(row)) return 'The value for the ' + (rowLabel(row) || 'field') + ' field isn\'t valid.';
     if (row.matches('.input-row--radiogroup') || row.querySelector('.cx-select-pills-container')) return 'This info is required.';
     var label = rowLabel(row);
     return label ? 'The ' + label + ' field is required.' : 'This info is required.';
@@ -557,9 +578,13 @@
     });
   }
 
+  function isRefusedRow(row) {
+    return !!modes.refuseField && !!row.querySelector('[name="' + modes.refuseField + '"]');
+  }
+
   function validateSection(section) {
     var invalid = rowsOf(section).filter(function (row) {
-      return isRequiredRow(row) && !rowHasValue(row);
+      return (isRequiredRow(row) && !rowHasValue(row)) || (isRefusedRow(row) && rowHasValue(row));
     });
     rowsOf(section).forEach(clearRowError);
     invalid.forEach(setRowError);

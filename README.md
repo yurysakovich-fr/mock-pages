@@ -72,7 +72,19 @@ npm run dev
   группа по новому `-14` — находится. Без параметра — как в снимке.
 - `?ko_index=per_load` — счётчик растёт на каждой загрузке формы: 13, 14, 15, …
 - `?success_delay_ms=60000` — задержка перехода на `my-profile` после сабмита.
+- `?refuse_field=lastName` — Submit всегда отклоняет это поле, даже заполненное («The value for the Last Name field isn't valid.»):
+  заявка уходит в Action Required, не в успех.
 - `?mock_reset=1` — сбросить запомненные режимы.
+
+Для воркера режимы — пути, а не query: стратегия дописывает `/apply/email` к URL вакансии и потеряла бы query.
+`oraclecloud/44399/<вариант>/ibtcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/44399`:
+
+| Вариант | Что включает |
+| --- | --- |
+| (без варианта) | как в снимке, Opt-In `-13` |
+| `ko-14` | `ko_index=14` |
+| `ko-per-load` | `ko_index=per_load` |
+| `refuse-last-name` | `refuse_field=lastName` |
 
 Пересобрать из новых снимков: `node greenhouse/oraclecloud/44399/scripts/build-mock.mjs <capture-dir>`
 (что лежит в `<capture-dir>` — в шапке скрипта).
