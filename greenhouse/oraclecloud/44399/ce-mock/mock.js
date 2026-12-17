@@ -306,9 +306,11 @@
       back.classList.toggle('apply-flow-pagination__button--disabled', n === 1);
       back.disabled = n === 1;
     }
+    // Как у Oracle (Knockout `if`): на последнем разделе кнопки Next в DOM нет, только Back и Submit.
     var next = document.querySelector('[data-qa="applyFlowPaginationNextButton"]');
     var submit = document.querySelector('.apply-flow-pagination__submit-button');
-    if (next) next.style.display = n < last ? '' : 'none';
+    if (n === last && next) next.remove();
+    if (n < last) ensurePaginationButtons();
     if (submit) submit.style.display = n === last ? '' : 'none';
     document.title = (SECTION_TITLES[n] || 'Apply') + ' - Secretary I - Cherokee Federal Careers';
     window.scrollTo(0, 0);
