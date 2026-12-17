@@ -196,7 +196,7 @@
 
   // ---------- Knockout counter shift ----------
   var KO_ATTRS = ['id', 'name', 'for', 'aria-labelledby', 'aria-describedby', 'aria-controls'];
-  var NOT_KO_PREFIX = /^(?:label-)?dq-option-/;
+  var NOT_KO_PREFIX = /^(?:(?:pre)?section-\d+$|(?:label-)?dq-option-)/;
 
   function resolveKoDelta() {
     if (!modes.koIndex) return 0;
@@ -239,6 +239,22 @@
       });
     });
     log('Knockout counter shifted by', delta, '— attributes changed:', touched);
+  }
+
+  // ---------- вопросы вне сценария ----------
+  // Отличие от Oracle: вопрос про допуск (Security Clearance) на стенде необязательный — у тестовой
+  // персоны нет ответа, и обязательный вопрос останавливал бы прогон до отправки (классификатор
+  // отдаёт его пользователю). Ответ из API тоже RequiredFlag=false (scripts/build-mock.mjs).
+  var NOT_REQUIRED_QUESTIONS = ['300000340433786'];
+
+  function relaxNotUnderTest() {
+    NOT_REQUIRED_QUESTIONS.forEach(function (attr) {
+      var block = document.querySelector('.apply-flow [data-qa="' + attr + '"]');
+      var row = block && block.closest('.input-row');
+      var label = row && row.querySelector('.input-row__label--required');
+      if (label) label.classList.remove('input-row__label--required');
+      if (row) row.removeAttribute('aria-required');
+    });
   }
 
   // ---------- sections ----------
@@ -1011,6 +1027,7 @@
   function bootApplyFlow() {
     return render('form').then(function () {
       shiftKoCounter(resolveKoDelta());
+      relaxNotUnderTest();
       var optIn = document.querySelector('input[type="radio"][name^="' + OPT_IN_ATTRIBUTE + '-"]');
       log('Opt-In radio name on this load:', optIn && optIn.name);
       var email = sessionStorage.getItem(STORE + 'email');

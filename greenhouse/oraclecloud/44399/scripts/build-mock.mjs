@@ -156,6 +156,14 @@ const index = {};
 for (const [url, { status, body }] of Object.entries(bodiesByUrl)) {
   if (status !== 200 || !body) continue;
   const key = apiKey(url);
+  // Вопрос про допуск на стенде необязательный (см. relaxNotUnderTest в ce-mock/mock.js).
+  if (/recruitingCEQuestions/.test(url)) {
+    const data = JSON.parse(body);
+    for (const q of data.items ?? []) if (String(q.AttributeName) === '300000340433786') q.RequiredFlag = false;
+    writeFileSync(join(MOCK_DIR, 'api', createHash('sha1').update(key).digest('hex').slice(0, 16) + '.json'), JSON.stringify(data));
+    index[key] = createHash('sha1').update(key).digest('hex').slice(0, 16) + '.json';
+    continue;
+  }
   const file = createHash('sha1').update(key).digest('hex').slice(0, 16) + '.json';
   // Почта из живого прохода в фикстуры не попадает.
   writeFileSync(join(MOCK_DIR, 'api', file), body.replace(/[a-z0-9._-]+@euploading\.com/gi, 'candidate@example.com'));
