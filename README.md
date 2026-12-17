@@ -82,9 +82,7 @@ npm run dev
 | Вариант | Что включает |
 | --- | --- |
 | (без варианта) | как в снимке, Opt-In `-13` |
-| `ko-14` | `ko_index=14` |
-| `ko-per-load` | `ko_index=per_load` |
-| `refuse-last-name` | `refuse_field=lastName` |
+| `ko-14` | `ko_index=14`, Opt-In `-14` — на нём идут e2e-тесты |
 
 Пересобрать из новых снимков: `node greenhouse/oraclecloud/44399/scripts/build-mock.mjs <capture-dir>`
 (что лежит в `<capture-dir>` — в шапке скрипта).

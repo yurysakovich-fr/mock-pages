@@ -34,8 +34,6 @@ const HOST = 'ibtcjb.fa.ocs.oraclecloud.com';
 const VARIANTS = {
   '': {},
   'ko-14': { ko_index: '14' },
-  'ko-per-load': { ko_index: 'per_load' },
-  'refuse-last-name': { refuse_field: 'lastName' },
 };
 const MOCK_DIR = join(ROOT, 'ce-mock');
 const SECTIONS = [1, 2, 3, 4];
