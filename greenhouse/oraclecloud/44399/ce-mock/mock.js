@@ -1025,6 +1025,11 @@
   }
 
   function bootApplyFlow() {
+    // Как CE: раздел анкеты без начатой сессии (не пройден шаг email) → страница вакансии.
+    if (!sessionStorage.getItem(STORE + 'access_code')) {
+      location.replace(jobBase);
+      return Promise.resolve();
+    }
     return render('form').then(function () {
       shiftKoCounter(resolveKoDelta());
       relaxNotUnderTest();
@@ -1081,7 +1086,24 @@
     return Promise.resolve();
   }
 
+  // Как CE: …/job/<id>/apply без шага → sites/careers/404.
+  function bootApplyRoot() {
+    location.replace(siteBase + '/404');
+    return Promise.resolve();
+  }
+
+  function bootNotFound() {
+    document.getElementById('ce-mock-root').outerHTML =
+      '<div class="not-found" style="max-width:40rem;margin:4rem auto;font-family:sans-serif">' +
+      '<h1>Page not found.</h1><p>The page was moved or is no longer available. Select another page.</p>' +
+      '<a class="button" href="' + siteBase + '">BACK</a></div>';
+    document.body.classList.add('app-loaded');
+    return Promise.resolve();
+  }
+
   var routes = {
+    'apply-root': bootApplyRoot,
+    'not-found': bootNotFound,
     'job-details': bootJobDetails,
     'job-details.email-verification': bootEmail,
     'apply-flow': bootApplyFlow,

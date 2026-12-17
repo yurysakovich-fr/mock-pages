@@ -142,6 +142,8 @@ for (const [variant, modes] of Object.entries(VARIANTS)) {
       route: 'apply-flow',
     });
   }
+  writeShell(join(JOB_DIR, 'apply'), { ...common, title: 'Secretary I - Cherokee Federal Careers', bodyAttrs: bodies.job.bodyAttrs, route: 'apply-root' });
+  writeShell(join(SITE_DIR, '404'), { ...common, title: 'Page not found. - Cherokee Federal Careers', bodyAttrs: bodies.job.bodyAttrs, route: 'not-found' });
   writeShell(join(SITE_DIR, 'my-profile'), {
     ...common,
     title: 'My Profile - Cherokee Federal Careers',
