@@ -105,6 +105,33 @@
     return isFinite(n) && n > 0 ? n : 0;
   }
 
+  /**
+   * Режимы для автотестов (JS-4943): сломанный combobox. Значение — имена полей через запятую
+   * (`country`, `gender`, ... — как `field.name`), `*` — все combobox на форме.
+   *   ?combobox_dead=country          — меню не открывается ни от клика, ни от клавиатуры;
+   *   ?combobox_click_ignored=country — клик не открывает меню, ввод с клавиатуры открывает;
+   *   ?combobox_open_delay_ms=4000&combobox_open_delay_fields=country — меню открывается с задержкой.
+   */
+  function comboboxModeFields(param) {
+    var raw = new URLSearchParams(window.location.search).get(param);
+    if (!raw) return [];
+    return raw.split(",").map(function (x) { return x.trim().toLowerCase(); }).filter(Boolean);
+  }
+
+  function comboboxModeOn(param, name) {
+    var list = comboboxModeFields(param);
+    return list.indexOf("*") !== -1 || list.indexOf(String(name).toLowerCase()) !== -1;
+  }
+
+  function comboboxOpenDelayMs(name) {
+    var raw = new URLSearchParams(window.location.search).get("combobox_open_delay_ms");
+    var n = raw == null ? 0 : parseInt(raw, 10);
+    if (!isFinite(n) || n <= 0) return 0;
+    var fields = comboboxModeFields("combobox_open_delay_fields");
+    if (fields.length && !comboboxModeOn("combobox_open_delay_fields", name)) return 0;
+    return n;
+  }
+
   /** Как Zr в Field (input_file): лимит 100 MB, см. te(De), De=100. */
   var GH_FILE_MAX_MB = 100;
   var GH_FILE_MAX_BYTES = GH_FILE_MAX_MB * 1024 * 1024;
@@ -1045,7 +1072,36 @@
       renderOptions();
     }
 
+    var testDead = comboboxModeOn("combobox_dead", id);
+    var testClickIgnored = comboboxModeOn("combobox_click_ignored", id);
+    var testOpenDelay = comboboxOpenDelayMs(id);
+    /** Источник последнего действия пользователя: "mouse" | "kbd" (для combobox_click_ignored). */
+    var testSource = null;
+    var testOpenTimer = null;
+    // Как в react-select: у закрытого меню нет DOM. В режиме dead меню не появляется никогда.
+    if (testDead && menu.parentNode) menu.parentNode.removeChild(menu);
+    if (testDead || testClickIgnored || testOpenDelay) {
+      console.log("[aclu-hydrate-selects] test mode on " + id + ":" +
+        (testDead ? " dead" : "") + (testClickIgnored ? " click_ignored" : "") +
+        (testOpenDelay ? " open_delay_ms=" + testOpenDelay : ""));
+    }
+
     function openMenu() {
+      if (open) return;
+      if (testDead) return;
+      if (testClickIgnored && testSource !== "kbd") return;
+      if (testOpenDelay) {
+        if (testOpenTimer) return;
+        testOpenTimer = setTimeout(function () {
+          testOpenTimer = null;
+          if (document.activeElement === input) reallyOpenMenu();
+        }, testOpenDelay);
+        return;
+      }
+      reallyOpenMenu();
+    }
+
+    function reallyOpenMenu() {
       if (open) return;
       open = true;
       menu.hidden = false;
@@ -1083,6 +1139,13 @@
     function toggleMenu() {
       if (open) closeMenu();
       else openMenu();
+    }
+
+    if (testDead || testClickIgnored) {
+      shell.addEventListener("mousedown", function () { testSource = "mouse"; }, true);
+      shell.addEventListener("pointerdown", function () { testSource = "mouse"; }, true);
+      input.addEventListener("keydown", function () { testSource = "kbd"; }, true);
+      input.addEventListener("beforeinput", function () { testSource = "kbd"; }, true);
     }
 
     function onDocMouseDown(e) {
