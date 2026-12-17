@@ -91,3 +91,8 @@ npm run dev
 
 Ограничение: URL мока не на `*.fa.*.oraclecloud.com`, поэтому `parseOracleCloudUrl` стратегии его не разбирает
 и browser-less ветки (apply flow по API, browser-less submit) не включаются — работает UI-путь.
+
+**Oracle-стенд — отличия от Oracle, сделанные намеренно:** вопрос «Do you currently have an active
+Security Clearance?» (`300000340433786`) необязательный: у тестовой персоны нет ответа, и прогон
+останавливался бы на нём до отправки. Номера разделов (`section-N`, `presection-N`) при сдвиге
+счётчика не меняются, как и у Oracle.
