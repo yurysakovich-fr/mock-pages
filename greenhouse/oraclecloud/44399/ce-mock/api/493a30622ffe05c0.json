@@ -1,0 +1,1324 @@
+{
+  "items" : [ {
+    "RequisitionNumber" : "44399",
+    "EventNumber" : null,
+    "QuestionnaireId" : 300000360674964,
+    "QstnrVersionNumber" : 1,
+    "RequiredFlag" : true,
+    "AttributeName" : 300000340433786,
+    "MinimumLength" : null,
+    "MaximumLength" : null,
+    "MinimumDate" : null,
+    "MaximumDate" : null,
+    "MinimumSelections" : null,
+    "MaximumSelections" : null,
+    "Prompt" : "Do you currently have an active Security Clearance?",
+    "UIDisplayType" : "SingleChoiceList",
+    "ConditionQuestionId" : null,
+    "ConditionQstnVersionNumber" : null,
+    "ConditionAnswerId" : null,
+    "ConditionDisplay" : null,
+    "Type" : "String",
+    "InstructionsText" : null,
+    "answers" : [ {
+      "Meaning" : "Yes",
+      "LookupCode" : 300000340433787,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674976/child/answers/300000340433787",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674976/child/answers/300000340433787",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674976",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "No",
+      "LookupCode" : 300000340433788,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674976/child/answers/300000340433788",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674976/child/answers/300000340433788",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674976",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    } ],
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674976",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674976",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "child",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674976/child/answers",
+      "name" : "answers",
+      "kind" : "collection"
+    } ]
+  }, {
+    "RequisitionNumber" : "44399",
+    "EventNumber" : null,
+    "QuestionnaireId" : 300000360674964,
+    "QstnrVersionNumber" : 1,
+    "RequiredFlag" : true,
+    "AttributeName" : 300000340433789,
+    "MinimumLength" : null,
+    "MaximumLength" : null,
+    "MinimumDate" : null,
+    "MaximumDate" : null,
+    "MinimumSelections" : null,
+    "MaximumSelections" : null,
+    "Prompt" : "Please select the applicable clearance.",
+    "UIDisplayType" : "SingleChoiceList",
+    "ConditionQuestionId" : 300000340433786,
+    "ConditionQstnVersionNumber" : 1,
+    "ConditionAnswerId" : 300000340433787,
+    "ConditionDisplay" : "Y",
+    "Type" : "String",
+    "InstructionsText" : null,
+    "answers" : [ {
+      "Meaning" : "Department of Energy",
+      "LookupCode" : 300000340433790,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674978/child/answers/300000340433790",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674978/child/answers/300000340433790",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674978",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "Public Trust",
+      "LookupCode" : 300000340433791,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674978/child/answers/300000340433791",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674978/child/answers/300000340433791",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674978",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "Secret",
+      "LookupCode" : 300000340433792,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674978/child/answers/300000340433792",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674978/child/answers/300000340433792",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674978",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "Top Secret",
+      "LookupCode" : 300000340433793,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674978/child/answers/300000340433793",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674978/child/answers/300000340433793",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674978",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "TS/SCI",
+      "LookupCode" : 300000340433794,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674978/child/answers/300000340433794",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674978/child/answers/300000340433794",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674978",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    } ],
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674978",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674978",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "child",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674978/child/answers",
+      "name" : "answers",
+      "kind" : "collection"
+    } ]
+  }, {
+    "RequisitionNumber" : "44399",
+    "EventNumber" : null,
+    "QuestionnaireId" : 300000360674964,
+    "QstnrVersionNumber" : 1,
+    "RequiredFlag" : true,
+    "AttributeName" : 300000340433803,
+    "MinimumLength" : null,
+    "MaximumLength" : null,
+    "MinimumDate" : null,
+    "MaximumDate" : null,
+    "MinimumSelections" : null,
+    "MaximumSelections" : null,
+    "Prompt" : "Please select the applicable caveat.",
+    "UIDisplayType" : "SingleChoiceList",
+    "ConditionQuestionId" : 300000340433789,
+    "ConditionQstnVersionNumber" : 1,
+    "ConditionAnswerId" : 300000340433794,
+    "ConditionDisplay" : "Y",
+    "Type" : "String",
+    "InstructionsText" : null,
+    "answers" : [ {
+      "Meaning" : "SCI",
+      "LookupCode" : 300000340433804,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674969/child/answers/300000340433804",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674969/child/answers/300000340433804",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674969",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "SAP",
+      "LookupCode" : 300000340433805,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674969/child/answers/300000340433805",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674969/child/answers/300000340433805",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674969",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "N/A",
+      "LookupCode" : 300000340433806,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674969/child/answers/300000340433806",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674969/child/answers/300000340433806",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674969",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    } ],
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674969",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674969",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "child",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674969/child/answers",
+      "name" : "answers",
+      "kind" : "collection"
+    } ]
+  }, {
+    "RequisitionNumber" : "44399",
+    "EventNumber" : null,
+    "QuestionnaireId" : 300000360674964,
+    "QstnrVersionNumber" : 1,
+    "RequiredFlag" : true,
+    "AttributeName" : 300000340433799,
+    "MinimumLength" : null,
+    "MaximumLength" : null,
+    "MinimumDate" : null,
+    "MaximumDate" : null,
+    "MinimumSelections" : null,
+    "MaximumSelections" : null,
+    "Prompt" : "Please select the applicable DOE clearance",
+    "UIDisplayType" : "SingleChoiceList",
+    "ConditionQuestionId" : 300000340433789,
+    "ConditionQstnVersionNumber" : 1,
+    "ConditionAnswerId" : 300000340433790,
+    "ConditionDisplay" : "Y",
+    "Type" : "String",
+    "InstructionsText" : null,
+    "answers" : [ {
+      "Meaning" : "Q",
+      "LookupCode" : 300000340433800,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674967/child/answers/300000340433800",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674967/child/answers/300000340433800",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674967",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "L",
+      "LookupCode" : 300000340433801,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674967/child/answers/300000340433801",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674967/child/answers/300000340433801",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674967",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "N/A",
+      "LookupCode" : 300000340433802,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674967/child/answers/300000340433802",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674967/child/answers/300000340433802",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674967",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    } ],
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674967",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674967",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "child",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674967/child/answers",
+      "name" : "answers",
+      "kind" : "collection"
+    } ]
+  }, {
+    "RequisitionNumber" : "44399",
+    "EventNumber" : null,
+    "QuestionnaireId" : 300000360674964,
+    "QstnrVersionNumber" : 1,
+    "RequiredFlag" : true,
+    "AttributeName" : 300000340433795,
+    "MinimumLength" : null,
+    "MaximumLength" : null,
+    "MinimumDate" : null,
+    "MaximumDate" : null,
+    "MinimumSelections" : null,
+    "MaximumSelections" : null,
+    "Prompt" : "Please select the applicable Tier level.",
+    "UIDisplayType" : "SingleChoiceList",
+    "ConditionQuestionId" : 300000340433789,
+    "ConditionQstnVersionNumber" : 1,
+    "ConditionAnswerId" : 300000340433791,
+    "ConditionDisplay" : "Y",
+    "Type" : "String",
+    "InstructionsText" : null,
+    "answers" : [ {
+      "Meaning" : "Tier 1",
+      "LookupCode" : 300000340433796,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674966/child/answers/300000340433796",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674966/child/answers/300000340433796",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674966",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "Tier 2",
+      "LookupCode" : 300000340433797,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674966/child/answers/300000340433797",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674966/child/answers/300000340433797",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674966",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "Tier 4",
+      "LookupCode" : 300000340433798,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674966/child/answers/300000340433798",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674966/child/answers/300000340433798",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674966",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    } ],
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674966",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674966",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "child",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674966/child/answers",
+      "name" : "answers",
+      "kind" : "collection"
+    } ]
+  }, {
+    "RequisitionNumber" : "44399",
+    "EventNumber" : null,
+    "QuestionnaireId" : 300000360674964,
+    "QstnrVersionNumber" : 1,
+    "RequiredFlag" : true,
+    "AttributeName" : 300000031821653,
+    "MinimumLength" : null,
+    "MaximumLength" : null,
+    "MinimumDate" : null,
+    "MaximumDate" : null,
+    "MinimumSelections" : null,
+    "MaximumSelections" : null,
+    "Prompt" : "As a major federal contractor, we are required to solicit resumes to showcase our capability to deliver to ensure future business. However, we respect your right to opt out of this regular practice. To indicate your preference to not have your resume considered for these additional opportunities, please select opt-out below.",
+    "UIDisplayType" : "SingleChoiceRadio",
+    "ConditionQuestionId" : null,
+    "ConditionQstnVersionNumber" : null,
+    "ConditionAnswerId" : null,
+    "ConditionDisplay" : null,
+    "Type" : "String",
+    "InstructionsText" : null,
+    "answers" : [ {
+      "Meaning" : "Opt-In",
+      "LookupCode" : 300000236574556,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674975/child/answers/300000236574556",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674975/child/answers/300000236574556",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674975",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "Opt-Out",
+      "LookupCode" : 300000236574557,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674975/child/answers/300000236574557",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674975/child/answers/300000236574557",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674975",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    } ],
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674975",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674975",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "child",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674975/child/answers",
+      "name" : "answers",
+      "kind" : "collection"
+    } ]
+  }, {
+    "RequisitionNumber" : "44399",
+    "EventNumber" : null,
+    "QuestionnaireId" : 300000360674964,
+    "QstnrVersionNumber" : 1,
+    "RequiredFlag" : true,
+    "AttributeName" : 300000090164234,
+    "MinimumLength" : null,
+    "MaximumLength" : null,
+    "MinimumDate" : null,
+    "MaximumDate" : null,
+    "MinimumSelections" : null,
+    "MaximumSelections" : null,
+    "Prompt" : "Do you now, or will you in the future, require immigration sponsorship or employer training plan (Form I-983) for work authorization (for example, H-1B status, Optional Practical Training (OPT) Visa or STEM OPT Visa)? If yes, please explain.",
+    "UIDisplayType" : "SingleChoiceList",
+    "ConditionQuestionId" : null,
+    "ConditionQstnVersionNumber" : null,
+    "ConditionAnswerId" : null,
+    "ConditionDisplay" : "N",
+    "Type" : "String",
+    "InstructionsText" : null,
+    "answers" : [ {
+      "Meaning" : "Yes",
+      "LookupCode" : 300000236574553,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674977/child/answers/300000236574553",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674977/child/answers/300000236574553",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674977",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "No",
+      "LookupCode" : 300000236574554,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674977/child/answers/300000236574554",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674977/child/answers/300000236574554",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674977",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    } ],
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674977",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674977",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "child",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674977/child/answers",
+      "name" : "answers",
+      "kind" : "collection"
+    } ]
+  }, {
+    "RequisitionNumber" : "44399",
+    "EventNumber" : null,
+    "QuestionnaireId" : 300000360674964,
+    "QstnrVersionNumber" : 1,
+    "RequiredFlag" : true,
+    "AttributeName" : 300000027455232,
+    "MinimumLength" : null,
+    "MaximumLength" : null,
+    "MinimumDate" : null,
+    "MaximumDate" : null,
+    "MinimumSelections" : null,
+    "MaximumSelections" : null,
+    "Prompt" : "Are you legally authorized to work in the US?",
+    "UIDisplayType" : "SingleChoiceList",
+    "ConditionQuestionId" : null,
+    "ConditionQstnVersionNumber" : null,
+    "ConditionAnswerId" : null,
+    "ConditionDisplay" : null,
+    "Type" : "String",
+    "InstructionsText" : null,
+    "answers" : [ {
+      "Meaning" : "Yes",
+      "LookupCode" : 300000236574549,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674968/child/answers/300000236574549",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674968/child/answers/300000236574549",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674968",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "No",
+      "LookupCode" : 300000236574550,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674968/child/answers/300000236574550",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674968/child/answers/300000236574550",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674968",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    } ],
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674968",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674968",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "child",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674968/child/answers",
+      "name" : "answers",
+      "kind" : "collection"
+    } ]
+  }, {
+    "RequisitionNumber" : "44399",
+    "EventNumber" : null,
+    "QuestionnaireId" : 300000360674964,
+    "QstnrVersionNumber" : 1,
+    "RequiredFlag" : true,
+    "AttributeName" : 300000027455326,
+    "MinimumLength" : null,
+    "MaximumLength" : null,
+    "MinimumDate" : null,
+    "MaximumDate" : null,
+    "MinimumSelections" : null,
+    "MaximumSelections" : null,
+    "Prompt" : "Have you previously been employed with Cherokee Nation Businesses, Gold Strike Casino, Cherokee Federal, or any of our entities?",
+    "UIDisplayType" : "SingleChoiceList",
+    "ConditionQuestionId" : null,
+    "ConditionQstnVersionNumber" : null,
+    "ConditionAnswerId" : null,
+    "ConditionDisplay" : null,
+    "Type" : "String",
+    "InstructionsText" : null,
+    "answers" : [ {
+      "Meaning" : "Yes",
+      "LookupCode" : 300000236574545,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674974/child/answers/300000236574545",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674974/child/answers/300000236574545",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674974",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "No",
+      "LookupCode" : 300000236574546,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674974/child/answers/300000236574546",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674974/child/answers/300000236574546",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674974",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    } ],
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674974",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674974",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "child",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674974/child/answers",
+      "name" : "answers",
+      "kind" : "collection"
+    } ]
+  }, {
+    "RequisitionNumber" : "44399",
+    "EventNumber" : null,
+    "QuestionnaireId" : 300000360674964,
+    "QstnrVersionNumber" : 1,
+    "RequiredFlag" : true,
+    "AttributeName" : 300000027455237,
+    "MinimumLength" : null,
+    "MaximumLength" : null,
+    "MinimumDate" : null,
+    "MaximumDate" : null,
+    "MinimumSelections" : null,
+    "MaximumSelections" : null,
+    "Prompt" : "PROTECTED VETERAN STATUS \n\nIf you believe you belong to any of the categories of protected veterans listed below, please indicate by checking the appropriate box. As a Government contractor subject to VEVRAA, we request this information in order to measure the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. A disabled veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service connected disability. A ‘‘recently separated veteran’’ means any veteran during the three-year period beginning on the date of such veteran’s discharge or release from active duty in the U.S. military, ground, naval, or air service. An \"Active wartime or campaign badge veteran\" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war or in a campaign or expedition for which a campaign badge has been authorized, under the laws administered by the Department of Defense. An ‘‘Armed forces service medal veteran’’ means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985. ",
+    "UIDisplayType" : "SingleChoiceList",
+    "ConditionQuestionId" : null,
+    "ConditionQstnVersionNumber" : null,
+    "ConditionAnswerId" : null,
+    "ConditionDisplay" : null,
+    "Type" : "String",
+    "InstructionsText" : null,
+    "answers" : [ {
+      "Meaning" : "I identify as one or more of the classifications of protected veteran listed above.",
+      "LookupCode" : 300000236574541,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674970/child/answers/300000236574541",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674970/child/answers/300000236574541",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674970",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "I do not identify as a protected veteran.",
+      "LookupCode" : 300000236574542,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674970/child/answers/300000236574542",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674970/child/answers/300000236574542",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674970",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    } ],
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674970",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674970",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "child",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674970/child/answers",
+      "name" : "answers",
+      "kind" : "collection"
+    } ]
+  }, {
+    "RequisitionNumber" : "44399",
+    "EventNumber" : null,
+    "QuestionnaireId" : 300000360674964,
+    "QstnrVersionNumber" : 1,
+    "RequiredFlag" : true,
+    "AttributeName" : 300000027448285,
+    "MinimumLength" : null,
+    "MaximumLength" : null,
+    "MinimumDate" : null,
+    "MaximumDate" : null,
+    "MinimumSelections" : null,
+    "MaximumSelections" : null,
+    "Prompt" : "Have you ever worked on a government program for which you were advised that an Organization Conflict of Interest (OCI) restricted your future job assignments?",
+    "UIDisplayType" : "SingleChoiceList",
+    "ConditionQuestionId" : null,
+    "ConditionQstnVersionNumber" : null,
+    "ConditionAnswerId" : null,
+    "ConditionDisplay" : null,
+    "Type" : "String",
+    "InstructionsText" : null,
+    "answers" : [ {
+      "Meaning" : "Yes",
+      "LookupCode" : 300000236574537,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674972/child/answers/300000236574537",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674972/child/answers/300000236574537",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674972",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "No",
+      "LookupCode" : 300000236574538,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674972/child/answers/300000236574538",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674972/child/answers/300000236574538",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674972",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    } ],
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674972",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674972",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "child",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674972/child/answers",
+      "name" : "answers",
+      "kind" : "collection"
+    } ]
+  }, {
+    "RequisitionNumber" : "44399",
+    "EventNumber" : null,
+    "QuestionnaireId" : 300000360674964,
+    "QstnrVersionNumber" : 1,
+    "RequiredFlag" : true,
+    "AttributeName" : 300000027456895,
+    "MinimumLength" : null,
+    "MaximumLength" : null,
+    "MinimumDate" : null,
+    "MaximumDate" : null,
+    "MinimumSelections" : null,
+    "MaximumSelections" : null,
+    "Prompt" : "How did you hear about us? ",
+    "UIDisplayType" : "SingleChoiceList",
+    "ConditionQuestionId" : null,
+    "ConditionQstnVersionNumber" : null,
+    "ConditionAnswerId" : null,
+    "ConditionDisplay" : null,
+    "Type" : "String",
+    "InstructionsText" : null,
+    "answers" : [ {
+      "Meaning" : "Indeed",
+      "LookupCode" : 300000236574521,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574521",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574521",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "LinkedIn",
+      "LookupCode" : 300000236574522,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574522",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574522",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "Clearance Jobs",
+      "LookupCode" : 300000236574523,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574523",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574523",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "State Job Board",
+      "LookupCode" : 300000236574524,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574524",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574524",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "Other Job Board",
+      "LookupCode" : 300000236574525,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574525",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574525",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "Cherokee Federal Website",
+      "LookupCode" : 300000236574526,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574526",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574526",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "Cherokee Nation Career Services",
+      "LookupCode" : 300000236574527,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574527",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574527",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "Employee Referral",
+      "LookupCode" : 300000236574528,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574528",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574528",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "Client Referral",
+      "LookupCode" : 300000236574529,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574529",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574529",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "Friend/Family",
+      "LookupCode" : 300000236574530,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574530",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574530",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "Military / Veteran Resource (e.g. MSEP, TAPS)",
+      "LookupCode" : 300000236574531,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574531",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574531",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "Recruiter initiated contact",
+      "LookupCode" : 300000236574532,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574532",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574532",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "Social Media",
+      "LookupCode" : 300000236574533,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574533",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574533",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "Staffing Agency",
+      "LookupCode" : 300000236574534,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574534",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574534",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    }, {
+      "Meaning" : "Other",
+      "LookupCode" : 300000236574535,
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574535",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers/300000236574535",
+        "name" : "answers",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973",
+        "name" : "recruitingCEQuestions",
+        "kind" : "item"
+      } ]
+    } ],
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "child",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674973/child/answers",
+      "name" : "answers",
+      "kind" : "collection"
+    } ]
+  }, {
+    "RequisitionNumber" : "44399",
+    "EventNumber" : null,
+    "QuestionnaireId" : 300000360674964,
+    "QstnrVersionNumber" : 1,
+    "RequiredFlag" : true,
+    "AttributeName" : 300000027455225,
+    "MinimumLength" : 1,
+    "MaximumLength" : "50",
+    "MinimumDate" : null,
+    "MaximumDate" : null,
+    "MinimumSelections" : null,
+    "MaximumSelections" : null,
+    "Prompt" : " If you were referred to us, please provide the referrer’s full name (first and last). If not applicable, enter “N/A”. ",
+    "UIDisplayType" : "TextBox",
+    "ConditionQuestionId" : 300000027456895,
+    "ConditionQstnVersionNumber" : 4,
+    "ConditionAnswerId" : 300000236574528,
+    "ConditionDisplay" : "Y",
+    "Type" : "String",
+    "InstructionsText" : null,
+    "answers" : [ ],
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674971",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674971",
+      "name" : "recruitingCEQuestions",
+      "kind" : "item"
+    }, {
+      "rel" : "child",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions/300000360674971/child/answers",
+      "name" : "answers",
+      "kind" : "collection"
+    } ]
+  } ],
+  "count" : 13,
+  "hasMore" : false,
+  "limit" : 500,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEQuestions",
+    "name" : "recruitingCEQuestions",
+    "kind" : "collection"
+  } ]
+}

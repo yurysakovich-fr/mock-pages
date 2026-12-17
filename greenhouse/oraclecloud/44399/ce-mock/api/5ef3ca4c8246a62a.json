@@ -1,0 +1,28 @@
+{
+  "items" : [ {
+    "LookupCode" : "DR.",
+    "Meaning" : "Doctor"
+  }, {
+    "LookupCode" : "MISS",
+    "Meaning" : "Miss"
+  }, {
+    "LookupCode" : "MR.",
+    "Meaning" : "Mr."
+  }, {
+    "LookupCode" : "MRS.",
+    "Meaning" : "Mrs."
+  }, {
+    "LookupCode" : "MS.",
+    "Meaning" : "Ms."
+  } ],
+  "count" : 5,
+  "hasMore" : false,
+  "limit" : 500,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEDictionaries/1/lov/nameTitles",
+    "name" : "nameTitles",
+    "kind" : "collection"
+  } ]
+}

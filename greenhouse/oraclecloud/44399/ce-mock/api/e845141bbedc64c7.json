@@ -1,0 +1,13 @@
+{
+  "items" : [ ],
+  "count" : 0,
+  "hasMore" : false,
+  "limit" : 500,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEDictionaries/1/lov/profileContentItems",
+    "name" : "profileContentItems",
+    "kind" : "collection"
+  } ]
+}

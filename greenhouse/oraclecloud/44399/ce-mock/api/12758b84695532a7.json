@@ -1,0 +1,25 @@
+{
+  "items" : [ {
+    "LookupCode" : "25PCT",
+    "Meaning" : "25%"
+  }, {
+    "LookupCode" : "50PCT",
+    "Meaning" : "50%"
+  }, {
+    "LookupCode" : "75PCT",
+    "Meaning" : "75%"
+  }, {
+    "LookupCode" : "100PCT",
+    "Meaning" : "100%"
+  } ],
+  "count" : 4,
+  "hasMore" : false,
+  "limit" : 500,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEDictionaries/1/lov/genericHcmLookups",
+    "name" : "genericHcmLookups",
+    "kind" : "collection"
+  } ]
+}

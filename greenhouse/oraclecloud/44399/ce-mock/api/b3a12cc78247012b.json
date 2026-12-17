@@ -1,0 +1,2513 @@
+{
+  "items" : [ {
+    "ContentItemId" : 300000030227769,
+    "Name" : "A. I. Prince Technical High School",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030226440,
+    "Name" : "A.C Patil College of Engineering and Management Studies (ACPCE)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030215095,
+    "Name" : "A.R.J College of Engineering and Technology",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030234050,
+    "Name" : "A.Schnittke Moscow State Institute of Music (Schnittke MSIM)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030232988,
+    "Name" : "A.T. Still University (ATSU), Arizona School of Health Science (ASHS)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030234667,
+    "Name" : "A.T. Still University (ATSU), Kirksville College of Osteopathic Medicine (KCOM)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030070743,
+    "Name" : "A.T. Still University (ATSU), School of Osteopathic Medicine in Arizona (SOMA)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030231104,
+    "Name" : "A.V.A. - Akademija za vizualne umetnosti",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030238857,
+    "Name" : "AAA School of Advertising",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030074761,
+    "Name" : "Aalborg Handelsskole (AH)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030074611,
+    "Name" : "Aalborg Universitet",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030241978,
+    "Name" : "Aalto University School of Business (Aalto BIZ) Aalto-yliopiston kauppakorkeakoulu",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030211621,
+    "Name" : "Aalto-yliopisto / Aalto University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030219929,
+    "Name" : "Aarhus Business College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030229471,
+    "Name" : "Aarhus School of Business",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030234152,
+    "Name" : "Aarhus Technical College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030222322,
+    "Name" : "Aarhus Universitet",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030243934,
+    "Name" : "Aarhus Universitet - Tandlaegehoejskole",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030224116,
+    "Name" : "Abasaheb Garware College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030237717,
+    "Name" : "Abasyn University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030228594,
+    "Name" : "ABC Hogeschool Dordrecht",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030218602,
+    "Name" : "Abdul Wali Khan University, Mardan",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030074511,
+    "Name" : "ABE International Business College (ABE)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030226499,
+    "Name" : "ABEGG-Stiftung - Riggisberg",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030219946,
+    "Name" : "Aberdare College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030234739,
+    "Name" : "Aberdeen College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030218286,
+    "Name" : "Aberdeen College /",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030217441,
+    "Name" : "Aberystwyth University (Prifysgol Aberystwyth)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030226421,
+    "Name" : "Abia State University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030212460,
+    "Name" : "Abilene Christian University (ACU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030223805,
+    "Name" : "Abingdon and Witney College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030212435,
+    "Name" : "Abington Memorial Hospital Dixon School of Nursing",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030233153,
+    "Name" : "Abkhazian State University (ASU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030221999,
+    "Name" : "Abra State Institute of Science and Technology (ASIST)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030074325,
+    "Name" : "Abraham Baldwin Agricultural College (ABAC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030246319,
+    "Name" : "ABTI-American University of Nigeria (AAUN)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030230134,
+    "Name" : "Abu Dhabi University (ADU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227460,
+    "Name" : "Abubakar Tafawa Balewa University, Bauchi",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030214349,
+    "Name" : "ACA College of Design",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239504,
+    "Name" : "Academia de Arte George Enescu",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030210935,
+    "Name" : "Academia de Arte Vizuale Ioan Andreescu",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030242686,
+    "Name" : "Academia de Bombeiro Militar Dom Pedro II (ABMDPII)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030221623,
+    "Name" : "Academia de Ensino Superior",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030241354,
+    "Name" : "Academia de Muzica Gheorghe Dima (AMGD)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030242560,
+    "Name" : "Academia de Politie Alexandru Ioan Cuza din Bucuresti",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030230371,
+    "Name" : "Academia de politie Stefan cel Mare",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227163,
+    "Name" : "Academia de Stiinte Medicale",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030215242,
+    "Name" : "Academia de Studii Economice (ASE)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030230666,
+    "Name" : "Academia de Studii Economice din Bucuresti (ASE) Bucharest University of Economic Studies",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030244625,
+    "Name" : "Academia de Studii Economice din Moldova (ASE)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030221849,
+    "Name" : "Academia de Studii Social-Politice, Bucharest",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030218601,
+    "Name" : "Academia de Teatru si Film",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030221301,
+    "Name" : "Academia Fortelor Aeriene \"Henri Coanda\" (Brasov)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030222060,
+    "Name" : "Academia Fortelor Terestre \"Nicolae Balcescu\"",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030243583,
+    "Name" : "Academia Militar de Agulhas Negras (AMAN)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030237175,
+    "Name" : "Academia Militar de Venezuela",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239769,
+    "Name" : "Academia Nacional de Aprendizaje (ANDAP Bogot)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030237357,
+    "Name" : "Academia Nacional de Aprendizaje (ANDAP Bucaramanga)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030244391,
+    "Name" : "Academia Nacional de Aprendizaje (ANDAP Cundinamarca)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030218322,
+    "Name" : "Academia Nacional de Aprendizaje (ANDAP Manizales)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030214977,
+    "Name" : "Academia Nacional de Aprendizaje (ANDAP Pereira)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030232726,
+    "Name" : "Academia Nationala de Educatie Fizica si Sport (ANEFS)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030234094,
+    "Name" : "Academia Nationala de Educatie Fizica si Sport, Bucharest",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030212867,
+    "Name" : "Academia Nationala de Informatii",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030229783,
+    "Name" : "Academia Rerum Civilium Vysoka skola politickych",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030214523,
+    "Name" : "Academia Tehnica Militara",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030070681,
+    "Name" : "Academic Center of Law and Business (CLB)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030231904,
+    "Name" : "Academic College of Emek Hayarden",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030224098,
+    "Name" : "Academic College of Tel Aviv-Jaffa",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030216880,
+    "Name" : "Academic International Institute (AMI)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239628,
+    "Name" : "Academic Law Institute (API)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030216270,
+    "Name" : "Academie Amiens",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030218084,
+    "Name" : "Academie Artemis",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030214723,
+    "Name" : "Academie Diedenoort Facility Management, Amersfoort",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030213601,
+    "Name" : "Academie Diedenoort Facility Management, Nijmegen",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227687,
+    "Name" : "Academie Dijon",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239684,
+    "Name" : "Academie Minerva",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030219347,
+    "Name" : "Academie van Bouwkunst, Amsterdam",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030243194,
+    "Name" : "Academie van Bouwkunst, Arnhem",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030244640,
+    "Name" : "Academie van Bouwkunst, Groningen",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030231173,
+    "Name" : "Academie van Bouwkunst, Rotterdam",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030218274,
+    "Name" : "Academie voor Hoger Kunst- en Cultuuronderwijs (AHKCO)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030217781,
+    "Name" : "Academie voor Kunst en Vormgeving / St. Joost",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030220277,
+    "Name" : "Academie voor Wetgeving",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030219562,
+    "Name" : "Academy Canada",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227786,
+    "Name" : "Academy College, Bloomington",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030223231,
+    "Name" : "Academy For Practical Nursing And Health Occupations",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030074807,
+    "Name" : "Academy of Applied Pharmaceutical Sciences (AAPS)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030211090,
+    "Name" : "Academy of Architecture Prabhadevi, Mumbai - 400 025",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030212177,
+    "Name" : "Academy of Art University, San Francisco",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030210278,
+    "Name" : "Academy of Arts and Design, Tsinghua University /",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030242314,
+    "Name" : "Academy of Business College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030246322,
+    "Name" : "Academy of Chinese Culture and Health Sciences (ACCHS)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030218695,
+    "Name" : "Academy of Choral Art, V.S.Popov (ACA) a ..",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030246336,
+    "Name" : "Academy of Court Reporting & Technology",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030221387,
+    "Name" : "Academy of Fine Arts, Zagreb",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239647,
+    "Name" : "Academy of Humanities /",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030221119,
+    "Name" : "Academy of Labour and Social Relations (LSR)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030214043,
+    "Name" : "Academy of Labour and Social Relations of the Federation of Trade-Unions of Ukraine",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030070482,
+    "Name" : "Academy of Learning in Brampton",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030212646,
+    "Name" : "Academy of Management Innovation (AMI)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030223680,
+    "Name" : "Academy of Management TISBI /",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227106,
+    "Name" : "Academy of Management under the President of Kyrgyz Republic (AMPKR)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030234907,
+    "Name" : "Academy of marketing and socially-information technologies (IMSIT) -",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030074525,
+    "Name" : "Academy of Medical Arts and Business",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030217440,
+    "Name" : "Academy of methods and management techniques /",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030212604,
+    "Name" : "Academy of Military Medical Sciences (AMMS)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030243056,
+    "Name" : "Academy of Music - Zagreb University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030229163,
+    "Name" : "Academy of Music and Dance, Plovdiv",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030070412,
+    "Name" : "Academy of Public Administration under the aegis of the President of the Republic of Belarus",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030230556,
+    "Name" : "Academy of Russian Federal Security Service (FSB Academy) ( )",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030225712,
+    "Name" : "Academy of Scientific and Innovative Research (AcSIR)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030235643,
+    "Name" : "Academy of Social and Economic Development (Academy Continent) - ( )",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030212720,
+    "Name" : "Academy of Social Education (ACO)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239302,
+    "Name" : "Academy of Sound Engineering",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030241879,
+    "Name" : "Academy of Tertiary Studies (ATS)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030216594,
+    "Name" : "Academy of the Ministry of Interior, Sofia",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030244368,
+    "Name" : "Academy sphere of social relations /",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030220913,
+    "Name" : "Acadia University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030240900,
+    "Name" : "Accademia Aeronautica Militare",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030070703,
+    "Name" : "Accademia Albertina delle Belle Arti, Torino",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030242838,
+    "Name" : "Accademia di Belle Arti di Brera, Milano",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030218985,
+    "Name" : "Accademia di belle arti di Frosinone",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030242624,
+    "Name" : "Accademia di Belle Arti Pietro Vannucci, Perugia",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030152485,
+    "Name" : "Accademia di Belle Arti, Bologna",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227004,
+    "Name" : "Accademia di Belle Arti, Carrara",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227978,
+    "Name" : "Accademia di Belle Arti, Firenze",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030240680,
+    "Name" : "Accademia di Belle Arti, Lecce",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030214789,
+    "Name" : "Accademia di Belle Arti, Napoli",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030240672,
+    "Name" : "Accademia di Belle Arti, Palermo",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030228991,
+    "Name" : "Accademia di Belle Arti, Ravenna",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030237199,
+    "Name" : "Accademia di Belle Arti, Roma",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030235790,
+    "Name" : "Accademia di Belle Arti, Venezia",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227455,
+    "Name" : "Accademia Filarmonica Romana",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030226322,
+    "Name" : "Accademia Musicale Chigiana",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030213029,
+    "Name" : "Accademia Nazionale di Arte Drammatica",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030243605,
+    "Name" : "Accademia Nazionale di Danza",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030212917,
+    "Name" : "Accadis Hochschule Bad Homburg",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030210686,
+    "Name" : "Access Computer College Campuses Caloocan",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030234309,
+    "Name" : "Accra Polytechnic",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030222147,
+    "Name" : "Accra Training College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030240962,
+    "Name" : "Accrington and Rossendale College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030243958,
+    "Name" : "Achariya Arts and Science College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030243197,
+    "Name" : "Acharya Institutes",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030217386,
+    "Name" : "Acharya NG Ranga Agricultural University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239787,
+    "Name" : "Actuarieel Genootschap & Actuarieel Instituut (AG&AI)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030235774,
+    "Name" : "Adam Smith College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030238643,
+    "Name" : "Adam's Engineering College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030240390,
+    "Name" : "Adamawa State University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030230988,
+    "Name" : "Adams State University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030241746,
+    "Name" : "Adamson University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030226827,
+    "Name" : "Adarsha College of Education, Giddaluur",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030233128,
+    "Name" : "Addis Ababa University (AAU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030238682,
+    "Name" : "Adekunle Ajasin University, Akungba-Akoko (Ondo State University)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030219118,
+    "Name" : "Adelaide Hospitality and Tourism School (AHTS)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030233922,
+    "Name" : "Adelaide Institute of TAFE (AIT)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030212707,
+    "Name" : "Adelaide University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030233641,
+    "Name" : "Adelphi University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030240931,
+    "Name" : "ADEN Business School (ADEN Guatemala)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030216530,
+    "Name" : "ADEN Business School (ADEN Santo Domingo)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030230499,
+    "Name" : "Adhichunchanagiri Institute of Technology",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227177,
+    "Name" : "Adhiparasakthi College of Nursing (APCON)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030224360,
+    "Name" : "Adhyapak Mahavidyalaya Awari Smurti Shikshan Sanstha, Nagpur",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030235545,
+    "Name" : "Adichunchanagiri Institute of Technology (AIT)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030237937,
+    "Name" : "Adilet Law Academy",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030218719,
+    "Name" : "Aditya College of Pharmacy and Science",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030243452,
+    "Name" : "Adler Graduate School",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030216040,
+    "Name" : "Adler School of Professional Psychology",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030218840,
+    "Name" : "Administrative Staff College of India (ASCI)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030237293,
+    "Name" : "Admiral Makarov State Maritime Academy",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239385,
+    "Name" : "Admiral Ushakov Maritime State Academy",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030213164,
+    "Name" : "Adrian College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030074497,
+    "Name" : "Adult and Community Education Center (ACE)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030223281,
+    "Name" : "Adult Multicultural Education Services (AMES)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030230557,
+    "Name" : "Advance Tertiary College (ATC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030074695,
+    "Name" : "Advance Tourism International College (ATIC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030220971,
+    "Name" : "Advanced Welding Techniques, Hamilton",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030234506,
+    "Name" : "Adventist University of Health Sciences (ADU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030223550,
+    "Name" : "Adventist University of the Philippines",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030216700,
+    "Name" : "Advocate Trinity Hospital School of Radiologic Technology, Chicago",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030221791,
+    "Name" : "Adyghe State University (ASU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030220308,
+    "Name" : "AEC Southern Ohio College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030212211,
+    "Name" : "AECC Chiropractic College (Anglo European College of Chiropractic)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030223668,
+    "Name" : "AESE Escola de Direccao e Negocios",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030215441,
+    "Name" : "Afan College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030244867,
+    "Name" : "Afeka, Tel Aviv Academic College of Engineering",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030245127,
+    "Name" : "AFPA, Association nationale pour la formation professionelle des adultes",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030236415,
+    "Name" : "Africa Nazarene University (ANU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030241924,
+    "Name" : "African Methodist Episcopal Zion University (A.M.E. Zion University)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030244556,
+    "Name" : "Afrikaanse Protestantse Akademie (Die APA)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030216500,
+    "Name" : "Aga Khan University (AKU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239873,
+    "Name" : "Aga Khan University (AKU-Kenya)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030237469,
+    "Name" : "Agnes Scott College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239386,
+    "Name" : "Agra University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030236633,
+    "Name" : "Agricultural Cooperative College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030216324,
+    "Name" : "Agricultural University of Athens / Gep aepst",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030215416,
+    "Name" : "Agricultural University of Hebei (AUH)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030222485,
+    "Name" : "Agricultural University, Plovdiv",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227423,
+    "Name" : "Agrocampus Ouest (Agrocampus Rennes)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030223113,
+    "Name" : "Agrocampus Ouest (INHP Angers)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030215447,
+    "Name" : "AgroParisTech (Institut des sciences et industries du vivant et de lenvironnement)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030216908,
+    "Name" : "AGSM, American Graduate School of Management",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030237299,
+    "Name" : "AGSM, Australian Graduate School of Management",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030214879,
+    "Name" : "Agusan del sur College (ADSCO)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030233232,
+    "Name" : "Ahfad University for Women (AUW)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030223209,
+    "Name" : "Ahlia University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030223089,
+    "Name" : "Ahmadu Bello University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030225343,
+    "Name" : "Ahmednagar College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030237927,
+    "Name" : "Ahram Canadian University (ACU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030241863,
+    "Name" : "Ahsanullah University of Science and Technology (AUST)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030242464,
+    "Name" : "Ahvaz Jundishapur University of Medical Sciences (AJUMS)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030234915,
+    "Name" : "AIB College of Business",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030235883,
+    "Name" : "AICAR Business School (Asian Institute of Communication and Research)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030216168,
+    "Name" : "Aichi Bunkyo University /",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030215916,
+    "Name" : "Aichi Gakuin University /",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030242705,
+    "Name" : "Aichi Gakusen University /",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030225505,
+    "Name" : "Aichi Institute of Technology (AIT) /",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227940,
+    "Name" : "Aichi Medical University /",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030244706,
+    "Name" : "Aichi Prefectural University of Fine Arts and Music /",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030237737,
+    "Name" : "Aichi Shukutoku University /",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030226086,
+    "Name" : "Aichi University /",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030223632,
+    "Name" : "Aichi University of Education /",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030231716,
+    "Name" : "AIEP de la Universidad Andrs Bello",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030229029,
+    "Name" : "Aiken Technical College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030238569,
+    "Name" : "Aims Community College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030234475,
+    "Name" : "Ain Shams University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030232438,
+    "Name" : "Air Force Institute of Technology (AFIT)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030231305,
+    "Name" : "Air Transport Training College (ATTC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030226518,
+    "Name" : "Air University (AU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030228413,
+    "Name" : "Air University (AU) United States Air Force",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030210182,
+    "Name" : "Airlangga University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030219026,
+    "Name" : "AISSMS'S Institute of Information Technology, Pune",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030074355,
+    "Name" : "Aisteda University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030212874,
+    "Name" : "Aix-Marseille Universit (AMU) Aix-Marseille University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227415,
+    "Name" : "Ajay Binay Institute of Technology",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030212678,
+    "Name" : "Ajayi Crowther University (ACU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030242503,
+    "Name" : "Ajman University of Science & Technology (AUST)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030152131,
+    "Name" : "Ajou Motor College /",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030214803,
+    "Name" : "Ajou University /",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030218980,
+    "Name" : "AKAD University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030225277,
+    "Name" : "AKAD University Leipzig",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030230483,
+    "Name" : "AKAD University Pinneberg",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030238940,
+    "Name" : "Akadeemia Nord",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227558,
+    "Name" : "Akademi Farmasi Bhumi Husada",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030232330,
+    "Name" : "Akademi Sekretari/LPK Tarakanita",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030229891,
+    "Name" : "Akademi Seni Karawitan, Indonesia (ASKI)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030211915,
+    "Name" : "Akademi Seni Tari Indonesia (ASTI)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030242294,
+    "Name" : "Akademia Ekonomiczna im. Karola Adamieckiego w Katowicach",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030212897,
+    "Name" : "Akademia Finansw w Warszawie",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030074569,
+    "Name" : "Akademia Grniczo-Hutnicza (AGH) / AGH University of Science and Technology",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030070841,
+    "Name" : "Akademia Humanistyczna w Pultusku",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030238462,
+    "Name" : "Akademia im. Jana Dlugosza w Czestochowie",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030070734,
+    "Name" : "Akademia Marynarki Wojennej im. Bohaterw Westerplatte",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030217772,
+    "Name" : "Akademia Medyczna w Bialymstoku",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030237665,
+    "Name" : "Akademia Medyczna w Bydgoszczy",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030242291,
+    "Name" : "Akademia Medyczna w Gdansku",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030228045,
+    "Name" : "Akademia Medyczna w Lublinie",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030225665,
+    "Name" : "Akademia Medyczna w Warszawie",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030213837,
+    "Name" : "Akademia Morska w Gdyni (GMU) Gdynia Maritime University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030152844,
+    "Name" : "Akademia Morska w Szczecinie",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030226016,
+    "Name" : "Akademia Muzyczna im. G. i K. Bacewiczw w Lodzi",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030212578,
+    "Name" : "Akademia Muzyczna im. Karola Szymanowskiego w Katowicach",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030241166,
+    "Name" : "Akademia Muzyczna w Krakowie",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030229671,
+    "Name" : "Akademia Muzyczna w Poznaniu",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030244953,
+    "Name" : "Akademia Muzyczna we Wroclawiu",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030074595,
+    "Name" : "Akademia Obrony Narodowej",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030236102,
+    "Name" : "Akademia Pedagogiczna im. Komisji Edukacji Narodowej w Krakowie",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030244539,
+    "Name" : "Akademia Pedagogiki Specjalnej im. Marii Grzegorzewskiej",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030236134,
+    "Name" : "Akademia Podlaska",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030236688,
+    "Name" : "Akademia Polonijna w Czestochowie",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030240176,
+    "Name" : "Akademia Pomorska w Slupsku",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030218676,
+    "Name" : "Akademia Rolnicza w Szczecinie",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030233870,
+    "Name" : "Akademia Rolniczo-Techniczna w Olsztynie",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030221207,
+    "Name" : "Akademia Swietokrzyska im. Jana Kochanowskiego",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030237701,
+    "Name" : "Akademia Sztuk Pieknych w Krakowie",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030229797,
+    "Name" : "Akademia Techniczno-Humanistyczna w Bielsku-Bialej",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030217530,
+    "Name" : "Akademia Techniczno-Rolnicza w Bydgoszczy",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030214479,
+    "Name" : "Akademia Teologii Katolickiej",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030242121,
+    "Name" : "Akademia Wychowania Fizycznego i Sportu im. Jedrzeja Sniadeckiego w Gdansku",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030219421,
+    "Name" : "Akademia Wychowania Fizycznego Jzefa Pilsudskiego w Warszawie",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030244179,
+    "Name" : "Akademia Wychowania Fizycznego w Katowicach",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030243178,
+    "Name" : "Akademia Wychowania Fizycznego w Krakowie",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227462,
+    "Name" : "Akademia Wychowania Fizycznego w Poznaniu",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227605,
+    "Name" : "Akademia Wychowania Fizycznego we Wroclawiu",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030236436,
+    "Name" : "Akademie der bildenden Knste Wien, Academy of Fine Arts Vienna",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030216454,
+    "Name" : "Akademie der Bildenden Knste, Mnchen",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030237159,
+    "Name" : "Akademie der Bildenden Knste, Nrnberg",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030230983,
+    "Name" : "Akademie der Wirtschaftstreuhnder",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030232196,
+    "Name" : "Akademie des Deutschen Buchhandels",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030214463,
+    "Name" : "Akademie Interne Revision GmbH",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030232702,
+    "Name" : "Akademie STING",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030236284,
+    "Name" : "Akademii Muzycznej im. Fryderyka Chopina",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030234198,
+    "Name" : "Akademii Muzycznej im. S. Moniuszki w Gdansku",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030220466,
+    "Name" : "Akademija dramske umjetnosti (ADU) Academy of Dramatic Arts, University of Zagreb",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030229031,
+    "Name" : "Akademija gledalisee, radio, film, televizijo - U. Ljubljani",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030222725,
+    "Name" : "Akademija za glasbo",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030219050,
+    "Name" : "Akademija za likovno umetnost",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030218930,
+    "Name" : "Akhbar Elyoum Academy",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030241792,
+    "Name" : "Akita University /",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030224592,
+    "Name" : "Aklan Catholic College (ACC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030231389,
+    "Name" : "Aktau State University named after Sh.Yesenov",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030226503,
+    "Name" : "Aktobe State Pedagogical Institute",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030241269,
+    "Name" : "Aktobe State University named after K.Zhubanov",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030229793,
+    "Name" : "Al Ain University of Science & Technology (AU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030152839,
+    "Name" : "Al Akhawayn University in Ifrane (AUI) Universit Al Akhawayn",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030228087,
+    "Name" : "Al al-Bayt University (AABU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030220993,
+    "Name" : "Al Baha University (BU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030219168,
+    "Name" : "Al Buraimi University College (BUC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030226262,
+    "Name" : "Al Fateh University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030229737,
+    "Name" : "Al Ghurair University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030225815,
+    "Name" : "Al Jouf University (JU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030228297,
+    "Name" : "Al Khawarizmi International College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030231113,
+    "Name" : "Al Yamamah University (YU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030242018,
+    "Name" : "Al- Balqa' Applied University (BAU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030238210,
+    "Name" : "Al-Ain University of Science and Technology (AU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030225805,
+    "Name" : "Al-Azhar University, Gaza",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030074887,
+    "Name" : "Al-Baath University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030217291,
+    "Name" : "Al-Farabi College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030235803,
+    "Name" : "Al-Farabi Kazakh National University (Al-Farabi KazNU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030233284,
+    "Name" : "Al-Haj Abdul Hoque Chowdhury Degree College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030217710,
+    "Name" : "Al-Hamd Academy",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030225690,
+    "Name" : "Al-Hamd Islamic University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030240280,
+    "Name" : "Al-Hussein Bin Talal University (AHU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030240100,
+    "Name" : "Al-Isra University (IU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239676,
+    "Name" : "Al-Kafat University (AKU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030243222,
+    "Name" : "Al-Khair University (AJK)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030219610,
+    "Name" : "Al-Maaref University (MU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239902,
+    "Name" : "Al-Madinah International University (MEDIU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030226165,
+    "Name" : "Al-Manar University of Tripoli (MUT)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030229181,
+    "Name" : "Al-Zahra College for Women",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030214765,
+    "Name" : "Al-Zaytoonah University of Jordan (AZUJ)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030236260,
+    "Name" : "Alabama Agricultural and Mechanical University, Alabama A&M University (AAMU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030244255,
+    "Name" : "Alabama Department of Postsecondary Education (DPE)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030230866,
+    "Name" : "Alabama Southern Community College (ASCC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030224884,
+    "Name" : "Alabama State University (ASU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239042,
+    "Name" : "Aladi Aruna College of Nursing",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030228463,
+    "Name" : "Alafak Institute",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030238103,
+    "Name" : "Alagappa Chettiar College of Engineering and Technology (ACCET-Karaikudi)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030217972,
+    "Name" : "Alagappa Institute of Technology (AIT)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239390,
+    "Name" : "Alagappa University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030243388,
+    "Name" : "Alamance Community College (ACC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030225852,
+    "Name" : "Alamo Colleges, Alamo Community College District (ACCD)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030217419,
+    "Name" : "Alanus Hochschule",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030214143,
+    "Name" : "Alanya Hamdullah Emin Pasa Universitesi (Alanya HEP Universitesi)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030216404,
+    "Name" : "Alaska Bible College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030244765,
+    "Name" : "Alaska Pacific University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030229775,
+    "Name" : "ALBA Graduate Business School at the American College of Greece",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030213172,
+    "Name" : "Albany College of Pharmacy and Health Sciences",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030220379,
+    "Name" : "Albany College of Pharmacy and Health Sciences, Colchester",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030246169,
+    "Name" : "Albany Law School",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227872,
+    "Name" : "Albany Medical College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030223746,
+    "Name" : "Albany State University (ASU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030244242,
+    "Name" : "Albany Technical College (ATC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030223401,
+    "Name" : "Albeda College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030217616,
+    "Name" : "Albert College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030152198,
+    "Name" : "Albert Einstein College of Medicine",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030229113,
+    "Name" : "Albert-Ludwigs-Universitt Freiburg / University of Freiburg",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030225755,
+    "Name" : "Alberta College of Art & Design",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030230018,
+    "Name" : "Alberta Vocational College, Bow Valley College (BVC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030246326,
+    "Name" : "Albertus Magnus College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030241201,
+    "Name" : "Albion College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030220995,
+    "Name" : "Albright College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030222613,
+    "Name" : "Albukhary International University (AIU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030070719,
+    "Name" : "Alcorn State University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030235305,
+    "Name" : "Alder Graduate School of Ontario",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030243538,
+    "Name" : "Alderson-Broaddus College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030221003,
+    "Name" : "Aleksandr Xhuvani University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030214567,
+    "Name" : "Aleppo Institute of Music",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030223906,
+    "Name" : "Aletheia University (AU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030232676,
+    "Name" : "Alexander College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030213615,
+    "Name" : "Alexander College Larnaca, Cyprus",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030219589,
+    "Name" : "Alexander TEI of Thessaloniki / Tessa",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030217347,
+    "Name" : "Alexandria Cet",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030219555,
+    "Name" : "Alexandria Technical and Community College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030245027,
+    "Name" : "Alexandria University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030221801,
+    "Name" : "Alfa univerzitet, Alpha University (University Braca Karic)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030217940,
+    "Name" : "Alfaisal University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239425,
+    "Name" : "Alfrd Rnyi Institute of Mathematics",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030221501,
+    "Name" : "Alfred Adler Institute of Boston",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030210268,
+    "Name" : "Alfred Adler Institute of New York",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030210286,
+    "Name" : "Alfred Adler Institute of Northwestern Washington",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030220394,
+    "Name" : "Alfred Adler Institute of Quebec",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030229357,
+    "Name" : "Alfred Adler Institute, San Francisco",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030233598,
+    "Name" : "Alfred University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030221661,
+    "Name" : "Algerian Petroleum Institute (IAP)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030230365,
+    "Name" : "Algoma University (Algoma U)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030244467,
+    "Name" : "Algonquin Careers Academy",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030216498,
+    "Name" : "Algonquin College of Applied Arts and Technology",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030231760,
+    "Name" : "Alhosn University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030213049,
+    "Name" : "Alice Lloyd College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030218083,
+    "Name" : "Alice Salomon Hochschule Berlin (ASH Berlin)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030213201,
+    "Name" : "Aligarh Muslim University (AMU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030212929,
+    "Name" : "Aliter - Escuela Internacional de Negocios",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030220036,
+    "Name" : "All Hallows College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030229109,
+    "Name" : "All India Institute of Management Studies (AIIMAS)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030226277,
+    "Name" : "All India Institute of Medical Sciences (AIIMS)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030232854,
+    "Name" : "All India Institute of Medical Sciences, AIIMS",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030224170,
+    "Name" : "All India Management Association (AIMA)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030237651,
+    "Name" : "All Saints University of Medicine (ASUM)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030219025,
+    "Name" : "All Souls College, University of Oxford",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030240916,
+    "Name" : "All-Russian Institute of Technical Physics (RFNC VNIITF) ",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030237507,
+    "Name" : "All-Russian Research Institute of opportunistic",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030241181,
+    "Name" : "All-Russian State Tax Academy (VGNA)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030226076,
+    "Name" : "Allagappa University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030240992,
+    "Name" : "Allahabad Agricultural Institute",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030225058,
+    "Name" : "Allahabad University (AU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227260,
+    "Name" : "Allama Iqbal Open University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030237195,
+    "Name" : "Allan Hancock College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227578,
+    "Name" : "Allegany College of Maryland",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030241551,
+    "Name" : "Allegany College of Maryland (ACM) (Allegany Community College) (ACC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030220949,
+    "Name" : "Allegheny College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030234747,
+    "Name" : "Allen College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030218503,
+    "Name" : "Allen Community College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030215197,
+    "Name" : "Allen University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030219575,
+    "Name" : "Allensbach Hochschule (WHL) Allensbach University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030222015,
+    "Name" : "Allentown Business School",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030228673,
+    "Name" : "Allentown College of Saint Francis de Sales",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030231815,
+    "Name" : "Allgemeine Gewerbeschule Basel (AGS)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030070454,
+    "Name" : "Alliance Business School (ABS)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030237829,
+    "Name" : "Alliant International University, Fresno",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030230752,
+    "Name" : "Alliant International University, Irvine",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030241652,
+    "Name" : "Alliant International University, Los Angeles",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030225443,
+    "Name" : "Alliant International University, Sacramento",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030223747,
+    "Name" : "Alliant International University, San Diego",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030211334,
+    "Name" : "Alliant International University, San Francisco",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030216364,
+    "Name" : "Allianze University College of Medical Sciences (AUCMS)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030237483,
+    "Name" : "Allied Health Institute (AHI)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030213449,
+    "Name" : "Allied Schools, Allied American University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030223839,
+    "Name" : "Alma College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030235816,
+    "Name" : "Alma graduate school",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030233197,
+    "Name" : "Alma Laboris, Roma",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030216598,
+    "Name" : "Almaarefa College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030215204,
+    "Name" : "AlmaCrest International College (ACIC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030221373,
+    "Name" : "Almamer Wyzsza Szkola Ekonomiczna",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030224706,
+    "Name" : "Almatinsk Institute of Power Engineering and Connection",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030213274,
+    "Name" : "Almaty Animal Husbandry and Veterinary Institute",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030236523,
+    "Name" : "Almaty Institute of Power Engineering and Telecommunication",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030244294,
+    "Name" : "Almaty Institute of Railway Engineers",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030244616,
+    "Name" : "Almaty Kurman-gazy State Conservatory",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030235331,
+    "Name" : "Almaty Medical Institute",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030215614,
+    "Name" : "Almaty State Theatrical and Cinema Institute",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030228150,
+    "Name" : "Almaty Technological University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030212548,
+    "Name" : "Almetyevsk State Petroleum Institute (AGNI)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030210386,
+    "Name" : "Alpen-Adria-Universitt Klagenfurt (UNI Klagenfurt)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030228917,
+    "Name" : "Alpena Community College (ACC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030216994,
+    "Name" : "Alpha Arts and Science College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030217055,
+    "Name" : "ALRA (The Academy of Live and Recorded Arts)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030216298,
+    "Name" : "Altai Academy of Economics and Law (AAEP)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030219747,
+    "Name" : "Altai Economics and Law Institute (AEYUI) -",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030222462,
+    "Name" : "Altai State Agricultural University (ASAU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030225775,
+    "Name" : "Altai State Institute of Culture",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030214943,
+    "Name" : "Altai State Medical University (AGMU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030210926,
+    "Name" : "Altai State of Academy of Arts and Culture (AltGAKI)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030152174,
+    "Name" : "Altai State Pedagogical Academy (AltGPA)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030224134,
+    "Name" : "Altai State Technical University (ASTU) . ..",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239916,
+    "Name" : "Altai State University (ASU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030241079,
+    "Name" : "Altamaha Technical College (ATC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030152341,
+    "Name" : "Alton College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030228670,
+    "Name" : "Altoona School of Commerce",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239507,
+    "Name" : "Alva's College, Moodbidri",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030238393,
+    "Name" : "Alvernia University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030216562,
+    "Name" : "Alverno College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030214221,
+    "Name" : "Alvin Community College (ACC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030215011,
+    "Name" : "AMA Computer Learning Center (ACLC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030218520,
+    "Name" : "AMA Computer University (AMACU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030212914,
+    "Name" : "AMA International University Bahrain",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030070547,
+    "Name" : "Amal B Technological College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030221173,
+    "Name" : "Amal Engineering and Technology College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030234954,
+    "Name" : "Amal Hesegim College Tiberias",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239319,
+    "Name" : "Amal Hesegim Eilat Engineering College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030226192,
+    "Name" : "Amaravati University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030222577,
+    "Name" : "Amarillo College (AC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030226079,
+    "Name" : "Amasya Universitesi",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030239034,
+    "Name" : "Ambassador University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030232884,
+    "Name" : "Amberton University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030223054,
+    "Name" : "Ambrose Alli University",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030232638,
+    "Name" : "Ambrose University College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030152146,
+    "Name" : "AMC Engineering College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030240166,
+    "Name" : "AMC The School of Business",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030238626,
+    "Name" : "AMD Akademie Mode und Design",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030242917,
+    "Name" : "America Bangladesh University (ABU)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030215452,
+    "Name" : "American Academy McAllister Institute of Funeral Service",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030070834,
+    "Name" : "American Academy of Art, Chicago",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030230224,
+    "Name" : "American Academy of Dramatic Arts (AADA Los Angeles)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030244286,
+    "Name" : "American Academy of Dramatic Arts (AADA New York)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030229129,
+    "Name" : "American Academy of English (AAE)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030214119,
+    "Name" : "American Academy of Nutrition - College of Nutrition",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030227793,
+    "Name" : "American Academy of Professional Coders (AAPC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030233561,
+    "Name" : "American Association of Community Colleges (AACC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030218652,
+    "Name" : "American Baptist College",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030220171,
+    "Name" : "American Baptist Seminary of the West",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030074703,
+    "Name" : "American Bible College and Seminary (ABCS)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030234254,
+    "Name" : "American Broadcasting School",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030246476,
+    "Name" : "American Business Academy (ABA)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030074515,
+    "Name" : "American Business School Paris",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030245105,
+    "Name" : "American Career College (ACC)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030222619,
+    "Name" : "American Christian College & Seminary",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030226195,
+    "Name" : "American College Dublin",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030222301,
+    "Name" : "American College of Dubai (ACD)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030243541,
+    "Name" : "American College of Greece (ACG-Deree College)",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  } ],
+  "count" : 500,
+  "hasMore" : true,
+  "limit" : 500,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEDictionaries/1/lov/profileContentItems",
+    "name" : "profileContentItems",
+    "kind" : "collection"
+  } ]
+}

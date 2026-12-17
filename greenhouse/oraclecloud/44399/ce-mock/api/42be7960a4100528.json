@@ -1,0 +1,25 @@
+{
+  "items" : [ {
+    "LookupCode" : "ORA_HRX_DE_G",
+    "Meaning" : "Managing Director"
+  }, {
+    "LookupCode" : "ORA_HRX_DE_I",
+    "Meaning" : "Business Owner"
+  }, {
+    "LookupCode" : "ORA_HRX_DE_P",
+    "Meaning" : "HR Manager"
+  }, {
+    "LookupCode" : "ORA_HRX_DE_S",
+    "Meaning" : "Other"
+  } ],
+  "count" : 4,
+  "hasMore" : false,
+  "limit" : 500,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEDictionaries/1/lov/genericHcmLookups",
+    "name" : "genericHcmLookups",
+    "kind" : "collection"
+  } ]
+}

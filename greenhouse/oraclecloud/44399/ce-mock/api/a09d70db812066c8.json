@@ -1,0 +1,2013 @@
+{
+  "items" : [ {
+    "LocationId" : 300000018381438,
+    "LocationName" : "Aberdeen A (MD)",
+    "LocationCode" : "Aberdeen A (MD)"
+  }, {
+    "LocationId" : 300000018381706,
+    "LocationName" : "Aberdeen Proving Grounds - 6001 C (MD)",
+    "LocationCode" : "Aberdeen Proving Grounds - 6001 C (MD)"
+  }, {
+    "LocationId" : 300000018399024,
+    "LocationName" : "Aberdeen Proving Grounds - 6002 C",
+    "LocationCode" : "Aberdeen Proving Grounds - 6002 C"
+  }, {
+    "LocationId" : 300000018399362,
+    "LocationName" : "Aberdeen Proving Grounds - US DoD (MD)",
+    "LocationCode" : "Aberdeen Proving Grounds - US DoD (MD)"
+  }, {
+    "LocationId" : 300000018401453,
+    "LocationName" : "Abilene - IRC (TX)",
+    "LocationCode" : "Abilene - IRC (TX)"
+  }, {
+    "LocationId" : 300000018399516,
+    "LocationName" : "Aguadilla - US Customs and Border Protection (CRP) (PR)",
+    "LocationCode" : "Aguadilla - US Customs and Border Protection (CRP) (PR)"
+  }, {
+    "LocationId" : 300000018401502,
+    "LocationName" : "Aiken (SC)",
+    "LocationCode" : "Aiken (SC)"
+  }, {
+    "LocationId" : 300000018399378,
+    "LocationName" : "Al Udeid AFB - Qatar",
+    "LocationCode" : "Al Udeid AFB - Qatar"
+  }, {
+    "LocationId" : 300000017747169,
+    "LocationName" : "Alameda - USCG Base (CA)",
+    "LocationCode" : "Alameda - USCG Base (CA)"
+  }, {
+    "LocationId" : 300000018397537,
+    "LocationName" : "Albany - H+H Holiday Inn Express Downtown(NY)",
+    "LocationCode" : "Albany - H+H Holiday Inn Express Downtown(NY)"
+  }, {
+    "LocationId" : 300000018397550,
+    "LocationName" : "Albany - H+H Ramada Plaza Albany (NY)",
+    "LocationCode" : "Albany - H+H Ramada Plaza Albany (NY)"
+  }, {
+    "LocationId" : 300000018397627,
+    "LocationName" : "Albany - H+H SureStay Albany (NY)",
+    "LocationCode" : "Albany - H+H SureStay Albany (NY)"
+  }, {
+    "LocationId" : 300000018381277,
+    "LocationName" : "Albany - MCLB (GA)",
+    "LocationCode" : "Albany - MCLB (GA)"
+  }, {
+    "LocationId" : 300000018397893,
+    "LocationName" : "Albion - HHS (MI)",
+    "LocationCode" : "Albion - HHS (MI)"
+  }, {
+    "LocationId" : 300000018397633,
+    "LocationName" : "Albuquerque - BIA (NM)",
+    "LocationCode" : "Albuquerque - BIA (NM)"
+  }, {
+    "LocationId" : 300000018401978,
+    "LocationName" : "Albuquerque - Kirtland AFB (NM)",
+    "LocationCode" : "Albuquerque - Kirtland AFB (NM)"
+  }, {
+    "LocationId" : 300000018402203,
+    "LocationName" : "Albuquerque - TBSS (NM)",
+    "LocationCode" : "Albuquerque - TBSS (NM)"
+  }, {
+    "LocationId" : 300000018399203,
+    "LocationName" : "Alconbury WIC Overseas - United Kingdom",
+    "LocationCode" : "Alconbury WIC Overseas - United Kingdom"
+  }, {
+    "LocationId" : 300000020205178,
+    "LocationName" : "Alexandra - Army Contracting Command",
+    "LocationCode" : "Alexandra - Army Contracting Command"
+  }, {
+    "LocationId" : 300000018401553,
+    "LocationName" : "Alexandria - DCSA Mill Road - Preting (VA)",
+    "LocationCode" : "Alexandria - DCSA Mill Road - Preting (VA)"
+  }, {
+    "LocationId" : 300000018400989,
+    "LocationName" : "Alexandria - DoS (VA)",
+    "LocationCode" : "Alexandria - DoS (VA)"
+  }, {
+    "LocationId" : 300000020205134,
+    "LocationName" : "Alexandria - INSCOM (VA)",
+    "LocationCode" : "Alexandria - INSCOM (VA)"
+  }, {
+    "LocationId" : 300000018401385,
+    "LocationName" : "Alexandria - Mark Center (VA)",
+    "LocationCode" : "Alexandria - Mark Center (VA)"
+  }, {
+    "LocationId" : 300000018401427,
+    "LocationName" : "Alexandria - Telegraph (VA)",
+    "LocationCode" : "Alexandria - Telegraph (VA)"
+  }, {
+    "LocationId" : 300000018399625,
+    "LocationName" : "Ali Al Salem Air Base - Kuwait",
+    "LocationCode" : "Ali Al Salem Air Base - Kuwait"
+  }, {
+    "LocationId" : 300000017746928,
+    "LocationName" : "Aliso Viejo - US Customs and Border Protection (CRP) (CA)",
+    "LocationCode" : "Aliso Viejo - US Customs and Border Protection (CRP) (CA)"
+  }, {
+    "LocationId" : 300000018401810,
+    "LocationName" : "Amarillo - Catholic Charities of the Texas Panhandle (TX)",
+    "LocationCode" : "Amarillo - Catholic Charities of the Texas Panhandle (TX)"
+  }, {
+    "LocationId" : 300000018397561,
+    "LocationName" : "Amherst - H+H Red Roof Inn (NY)",
+    "LocationCode" : "Amherst - H+H Red Roof Inn (NY)"
+  }, {
+    "LocationId" : 300000215777517,
+    "LocationName" : "Anacostia-Bolling - DHA (DC)",
+    "LocationCode" : "Anacostia-Bolling - DHA (DC)"
+  }, {
+    "LocationId" : 300000018398213,
+    "LocationName" : "Anadarko",
+    "LocationCode" : "Anadarko"
+  }, {
+    "LocationId" : 300000017747225,
+    "LocationName" : "Anchorage - DHA (AK)",
+    "LocationCode" : "Anchorage - DHA (AK)"
+  }, {
+    "LocationId" : 300000017747464,
+    "LocationName" : "Anderson - CAFB (AK)",
+    "LocationCode" : "Anderson - CAFB (AK)"
+  }, {
+    "LocationId" : 300000018381687,
+    "LocationName" : "Andover - DCSA - Preting (MA)",
+    "LocationCode" : "Andover - DCSA - Preting (MA)"
+  }, {
+    "LocationId" : 300000018399262,
+    "LocationName" : "Andover - IRS",
+    "LocationCode" : "Andover - IRS"
+  }, {
+    "LocationId" : 300000018398005,
+    "LocationName" : "Ann Arbor",
+    "LocationCode" : "Ann Arbor"
+  }, {
+    "LocationId" : 300000275178543,
+    "LocationName" : "Anniston Army Depot",
+    "LocationCode" : "Anniston Army Depot"
+  }, {
+    "LocationId" : 300000018401189,
+    "LocationName" : "Annville - Ft Indiantown Gap (PA)",
+    "LocationCode" : "Annville - Ft Indiantown Gap (PA)"
+  }, {
+    "LocationId" : 300000018399171,
+    "LocationName" : "Ansbach WIC Overseas - Germany",
+    "LocationCode" : "Ansbach WIC Overseas - Germany"
+  }, {
+    "LocationId" : 300000018379721,
+    "LocationName" : "Apalachicola - DOI",
+    "LocationCode" : "Apalachicola - DOI"
+  }, {
+    "LocationId" : 300000018397595,
+    "LocationName" : "Ardsley - H+H Ardsley Acres Hotel Court (NY)",
+    "LocationCode" : "Ardsley - H+H Ardsley Acres Hotel Court (NY)"
+  }, {
+    "LocationId" : 300000018401595,
+    "LocationName" : "Arlington - CNB Office (VA)",
+    "LocationCode" : "Arlington - CNB Office (VA)"
+  }, {
+    "LocationId" : 300000017747836,
+    "LocationName" : "Arlington - DEA 600",
+    "LocationCode" : "Arlington - DEA 600"
+  }, {
+    "LocationId" : 300000018399764,
+    "LocationName" : "Arlington - DEA 700",
+    "LocationCode" : "Arlington - DEA 700"
+  }, {
+    "LocationId" : 300000018400968,
+    "LocationName" : "Arlington - DEA H",
+    "LocationCode" : "Arlington - DEA H"
+  }, {
+    "LocationId" : 300000018400130,
+    "LocationName" : "Arlington - DITMAC (VA)",
+    "LocationCode" : "Arlington - DITMAC (VA)"
+  }, {
+    "LocationId" : 300000018401341,
+    "LocationName" : "Arlington - DOS F (VA)",
+    "LocationCode" : "Arlington - DOS F (VA)"
+  }, {
+    "LocationId" : 300000018401637,
+    "LocationName" : "Arlington - DOS SA15 (VA)",
+    "LocationCode" : "Arlington - DOS SA15 (VA)"
+  }, {
+    "LocationId" : 300000018399885,
+    "LocationName" : "Arlington - DOS W (VA)",
+    "LocationCode" : "Arlington - DOS W (VA)"
+  }, {
+    "LocationId" : 300000018400116,
+    "LocationName" : "Arlington - NMHM",
+    "LocationCode" : "Arlington - NMHM"
+  }, {
+    "LocationId" : 300000018400312,
+    "LocationName" : "Arlington - NRMC",
+    "LocationCode" : "Arlington - NRMC"
+  }, {
+    "LocationId" : 300000018399976,
+    "LocationName" : "Arlington - NTC Office (VA)",
+    "LocationCode" : "Arlington - NTC Office (VA)"
+  }, {
+    "LocationId" : 300000017747892,
+    "LocationName" : "Arlington - ONR (VA)",
+    "LocationCode" : "Arlington - ONR (VA)"
+  }, {
+    "LocationId" : 300000018400298,
+    "LocationName" : "Arlington - Preting 1550 (VA)",
+    "LocationCode" : "Arlington - Preting 1550 (VA)"
+  }, {
+    "LocationId" : 300000018400409,
+    "LocationName" : "Arlington - Preting 2733 (VA)",
+    "LocationCode" : "Arlington - Preting 2733 (VA)"
+  }, {
+    "LocationId" : 300000018400179,
+    "LocationName" : "Arlington - Rosslyn - DoS (VA)",
+    "LocationCode" : "Arlington - Rosslyn - DoS (VA)"
+  }, {
+    "LocationId" : 300000018400517,
+    "LocationName" : "Arlington - Rosslyn - SM (VA)",
+    "LocationCode" : "Arlington - Rosslyn - SM (VA)"
+  }, {
+    "LocationId" : 300000018399920,
+    "LocationName" : "Arlington - Selective Service",
+    "LocationCode" : "Arlington - Selective Service"
+  }, {
+    "LocationId" : 300000018399990,
+    "LocationName" : "Arlington - TSA",
+    "LocationCode" : "Arlington - TSA"
+  }, {
+    "LocationId" : 300000017747850,
+    "LocationName" : "Arlington - The Pentagon (VA)",
+    "LocationCode" : "Arlington - The Pentagon (VA)"
+  }, {
+    "LocationId" : 300000275223319,
+    "LocationName" : "Arnold AFB, Tennessee",
+    "LocationCode" : "Arnold AFB, Tennessee"
+  }, {
+    "LocationId" : 300000018400242,
+    "LocationName" : "Ashburn - Customs and Border Protection (VA)",
+    "LocationCode" : "Ashburn - Customs and Border Protection (VA)"
+  }, {
+    "LocationId" : 300000018397877,
+    "LocationName" : "Ashville - NOAA",
+    "LocationCode" : "Ashville - NOAA"
+  }, {
+    "LocationId" : 300000018381314,
+    "LocationName" : "Athens - USDA",
+    "LocationCode" : "Athens - USDA"
+  }, {
+    "LocationId" : 300000018399276,
+    "LocationName" : "Atlanta (GA)",
+    "LocationCode" : "Atlanta (GA)"
+  }, {
+    "LocationId" : 300000018381565,
+    "LocationName" : "Atlanta - CDC (GA)",
+    "LocationCode" : "Atlanta - CDC (GA)"
+  }, {
+    "LocationId" : 300000018381650,
+    "LocationName" : "Atlanta - CDC (GA)",
+    "LocationCode" : "Atlanta - CDC (GA)"
+  }, {
+    "LocationId" : 300000018381233,
+    "LocationName" : "Atlanta - CDC Century (GA)",
+    "LocationCode" : "Atlanta - CDC Century (GA)"
+  }, {
+    "LocationId" : 300000018381476,
+    "LocationName" : "Atlanta - CDC Clifton (GA)",
+    "LocationCode" : "Atlanta - CDC Clifton (GA)"
+  }, {
+    "LocationId" : 300000018381548,
+    "LocationName" : "Atlanta - CFED Corp (GA)",
+    "LocationCode" : "Atlanta - CFED Corp (GA)"
+  }, {
+    "LocationId" : 300000018398929,
+    "LocationName" : "Atlanta - DCSA - Preting (GA)",
+    "LocationCode" : "Atlanta - DCSA - Preting (GA)"
+  }, {
+    "LocationId" : 300000018381760,
+    "LocationName" : "Atlanta - DEA",
+    "LocationCode" : "Atlanta - DEA"
+  }, {
+    "LocationId" : 300000018399237,
+    "LocationName" : "Atlanta - IRS (GA)",
+    "LocationCode" : "Atlanta - IRS (GA)"
+  }, {
+    "LocationId" : 300000018381629,
+    "LocationName" : "Atlanta-Chamblee IRS DUT (GA)",
+    "LocationCode" : "Atlanta-Chamblee IRS DUT (GA)"
+  }, {
+    "LocationId" : 300000018381291,
+    "LocationName" : "Atsugi WIC Overseas - Japan",
+    "LocationCode" : "Atsugi WIC Overseas - Japan"
+  }, {
+    "LocationId" : 300000017747415,
+    "LocationName" : "Aurora - Buckley Air Force Base (CO)",
+    "LocationCode" : "Aurora - Buckley Air Force Base (CO)"
+  }, {
+    "LocationId" : 300000018399789,
+    "LocationName" : "Austin (TX)",
+    "LocationCode" : "Austin (TX)"
+  }, {
+    "LocationId" : 300000018401243,
+    "LocationName" : "Austin - Camp Mabry (TX)",
+    "LocationCode" : "Austin - Camp Mabry (TX)"
+  }, {
+    "LocationId" : 300000018401112,
+    "LocationName" : "Austin - Catholic Charities (TX)",
+    "LocationCode" : "Austin - Catholic Charities (TX)"
+  }, {
+    "LocationId" : 300000018399703,
+    "LocationName" : "Austin - IRSPC (TX)",
+    "LocationCode" : "Austin - IRSPC (TX)"
+  }, {
+    "LocationId" : 300000018381509,
+    "LocationName" : "Aviano WIC Overseas - Italy",
+    "LocationCode" : "Aviano WIC Overseas - Italy"
+  }, {
+    "LocationId" : 300000018397311,
+    "LocationName" : "Avon Park Air Force Range (FL)",
+    "LocationCode" : "Avon Park Air Force Range (FL)"
+  }, {
+    "LocationId" : 300000018397732,
+    "LocationName" : "Babb - Piegan (MT)",
+    "LocationCode" : "Babb - Piegan (MT)"
+  }, {
+    "LocationId" : 300000018381204,
+    "LocationName" : "Baghdad Diplomatic Support Center",
+    "LocationCode" : "Baghdad Diplomatic Support Center"
+  }, {
+    "LocationId" : 300000018381638,
+    "LocationName" : "Baghdad Diplomatic Support Center - Iraq",
+    "LocationCode" : "Baghdad Diplomatic Support Center - Iraq"
+  }, {
+    "LocationId" : 300000018381172,
+    "LocationName" : "Baghdad Embassy Command",
+    "LocationCode" : "Baghdad Embassy Command"
+  }, {
+    "LocationId" : 300000018381378,
+    "LocationName" : "Baltimore - CNB Office (MD)",
+    "LocationCode" : "Baltimore - CNB Office (MD)"
+  }, {
+    "LocationId" : 300000018381855,
+    "LocationName" : "Baltimore - USCG (MD)",
+    "LocationCode" : "Baltimore - USCG (MD)"
+  }, {
+    "LocationId" : 300000018399284,
+    "LocationName" : "Baltimore - USCG (MD)",
+    "LocationCode" : "Baltimore - USCG (MD)"
+  }, {
+    "LocationId" : 300000018399401,
+    "LocationName" : "Baltimore - VA Medical Center (VA)",
+    "LocationCode" : "Baltimore - VA Medical Center (VA)"
+  }, {
+    "LocationId" : 300000215535042,
+    "LocationName" : "Barksdale - DHA (LA)",
+    "LocationCode" : "Barksdale - DHA (LA)"
+  }, {
+    "LocationId" : 300000018381834,
+    "LocationName" : "Barksdale AFB - AFGSC (LA)",
+    "LocationCode" : "Barksdale AFB - AFGSC (LA)"
+  }, {
+    "LocationId" : 300000017747183,
+    "LocationName" : "Barling - Fort Chaffe",
+    "LocationCode" : "Barling - Fort Chaffe"
+  }, {
+    "LocationId" : 300000032559880,
+    "LocationName" : "Barstow - MCLB Barstow Nebo Annex Warehouse 4 (CA)",
+    "LocationCode" : "Barstow - MCLB Barstow Nebo Annex Warehouse 4 (CA)"
+  }, {
+    "LocationId" : 300000018399062,
+    "LocationName" : "Baton Rouge",
+    "LocationCode" : "Baton Rouge"
+  }, {
+    "LocationId" : 300000018381646,
+    "LocationName" : "Baton Rouge - USGS (LA)",
+    "LocationCode" : "Baton Rouge - USGS (LA)"
+  }, {
+    "LocationId" : 300000018399037,
+    "LocationName" : "Baumholder WIC Overseas - Germany",
+    "LocationCode" : "Baumholder WIC Overseas - Germany"
+  }, {
+    "LocationId" : 300000017747576,
+    "LocationName" : "Beale AFB (CA)",
+    "LocationCode" : "Beale AFB (CA)"
+  }, {
+    "LocationId" : 300000119440597,
+    "LocationName" : "Beale AFB (CA)",
+    "LocationCode" : "Beale AFB (CA)"
+  }, {
+    "LocationId" : 300000215535144,
+    "LocationName" : "Beale AFB - DHA (CA)",
+    "LocationCode" : "Beale AFB - DHA (CA)"
+  }, {
+    "LocationId" : 300000018401078,
+    "LocationName" : "Beaufort - MCAS (SC)",
+    "LocationCode" : "Beaufort - MCAS (SC)"
+  }, {
+    "LocationId" : 300000018398353,
+    "LocationName" : "Beavercreek - DCSA - Preting (OH)",
+    "LocationCode" : "Beavercreek - DCSA - Preting (OH)"
+  }, {
+    "LocationId" : 300000018395815,
+    "LocationName" : "Bethesda - Metro Center (MD)",
+    "LocationCode" : "Bethesda - Metro Center (MD)"
+  }, {
+    "LocationId" : 300000018397949,
+    "LocationName" : "Bethesda - NICoE",
+    "LocationCode" : "Bethesda - NICoE"
+  }, {
+    "LocationId" : 300000018399442,
+    "LocationName" : "Bethesda - NIH C (MD)",
+    "LocationCode" : "Bethesda - NIH C (MD)"
+  }, {
+    "LocationId" : 300000018399145,
+    "LocationName" : "Bethesda - NIH S (MD)",
+    "LocationCode" : "Bethesda - NIH S (MD)"
+  }, {
+    "LocationId" : 300000018395752,
+    "LocationName" : "Bethesda - Navy BUMED",
+    "LocationCode" : "Bethesda - Navy BUMED"
+  }, {
+    "LocationId" : 300000018395808,
+    "LocationName" : "Bethesda - Uniformed Services Univ Health Sciences (MD)",
+    "LocationCode" : "Bethesda - Uniformed Services Univ Health Sciences (MD)"
+  }, {
+    "LocationId" : 300000018395670,
+    "LocationName" : "Bethesda - Walter Reed Military MC (MD)",
+    "LocationCode" : "Bethesda - Walter Reed Military MC (MD)"
+  }, {
+    "LocationId" : 300000020289580,
+    "LocationName" : "Biloxi - Keesler AFB (MS)",
+    "LocationCode" : "Biloxi - Keesler AFB (MS)"
+  }, {
+    "LocationId" : 300000017747450,
+    "LocationName" : "Birmingham",
+    "LocationCode" : "Birmingham"
+  }, {
+    "LocationId" : 300000017747632,
+    "LocationName" : "Birmingham - Sumpter Smith ANG",
+    "LocationCode" : "Birmingham - Sumpter Smith ANG"
+  }, {
+    "LocationId" : 300000018400577,
+    "LocationName" : "Blackstone - DoS Fort Barfoot (VA)",
+    "LocationCode" : "Blackstone - DoS Fort Barfoot (VA)"
+  }, {
+    "LocationId" : 300000018399387,
+    "LocationName" : "Bloomington",
+    "LocationCode" : "Bloomington"
+  }, {
+    "LocationId" : 300000018401691,
+    "LocationName" : "Blue Ribbon Downs (OK)",
+    "LocationCode" : "Blue Ribbon Downs (OK)"
+  }, {
+    "LocationId" : 300000018381360,
+    "LocationName" : "Boston - DEA",
+    "LocationCode" : "Boston - DEA"
+  }, {
+    "LocationId" : 300000017747175,
+    "LocationName" : "Boulder (CO)",
+    "LocationCode" : "Boulder (CO)"
+  }, {
+    "LocationId" : 300000018397510,
+    "LocationName" : "Bozeman - FWS",
+    "LocationCode" : "Bozeman - FWS"
+  }, {
+    "LocationId" : 300000269679408,
+    "LocationName" : "Bronx - H+H Alden/GW - (NY)",
+    "LocationCode" : "Bronx - H+H Alden/GW - (NY)"
+  }, {
+    "LocationId" : 300000018397493,
+    "LocationName" : "Bronx - H+H Buckner (NY)",
+    "LocationCode" : "Bronx - H+H Buckner (NY)"
+  }, {
+    "LocationId" : 300000018397793,
+    "LocationName" : "Bronx - H+H El Rancho Motel (NY)",
+    "LocationCode" : "Bronx - H+H El Rancho Motel (NY)"
+  }, {
+    "LocationId" : 300000018402111,
+    "LocationName" : "Brookhaven - IRS (NY)",
+    "LocationCode" : "Brookhaven - IRS (NY)"
+  }, {
+    "LocationId" : 300000018397428,
+    "LocationName" : "Brooklyn - Church of God East Flatbush (NY)",
+    "LocationCode" : "Brooklyn - Church of God East Flatbush (NY)"
+  }, {
+    "LocationId" : 300000018401957,
+    "LocationName" : "Brooklyn - H+H Brooklyn Vybe (NY)",
+    "LocationCode" : "Brooklyn - H+H Brooklyn Vybe (NY)"
+  }, {
+    "LocationId" : 300000018397708,
+    "LocationName" : "Brooklyn - H+H Hall (NY)",
+    "LocationCode" : "Brooklyn - H+H Hall (NY)"
+  }, {
+    "LocationId" : 300000018402194,
+    "LocationName" : "Brooklyn - H+H Holiday Inn Express Brooklyn (NY)",
+    "LocationCode" : "Brooklyn - H+H Holiday Inn Express Brooklyn (NY)"
+  }, {
+    "LocationId" : 300000018397765,
+    "LocationName" : "Brooklyn - H+H Hotel RL (NY)",
+    "LocationCode" : "Brooklyn - H+H Hotel RL (NY)"
+  }, {
+    "LocationId" : 300000018402055,
+    "LocationName" : "Brooklyn - H+H Imperial Hotel (NY)",
+    "LocationCode" : "Brooklyn - H+H Imperial Hotel (NY)"
+  }, {
+    "LocationId" : 300000018402225,
+    "LocationName" : "Brooklyn - H+H Jefferson (NY)",
+    "LocationCode" : "Brooklyn - H+H Jefferson (NY)"
+  }, {
+    "LocationId" : 300000018397606,
+    "LocationName" : "Brooklyn - H+H Ryerson (NY)",
+    "LocationCode" : "Brooklyn - H+H Ryerson (NY)"
+  }, {
+    "LocationId" : 300000018397582,
+    "LocationName" : "Brooklyn - H+H Sleep Inn (NY)",
+    "LocationCode" : "Brooklyn - H+H Sleep Inn (NY)"
+  }, {
+    "LocationId" : 300000018402208,
+    "LocationName" : "Brooklyn - H+H Sleep Inn (NY)",
+    "LocationCode" : "Brooklyn - H+H Sleep Inn (NY)"
+  }, {
+    "LocationId" : 300000018397847,
+    "LocationName" : "Brooklyn - H+H The Galaxy Hotel (NY)",
+    "LocationCode" : "Brooklyn - H+H The Galaxy Hotel (NY)"
+  }, {
+    "LocationId" : 300000018397640,
+    "LocationName" : "Brooklyn - US Attorney",
+    "LocationCode" : "Brooklyn - US Attorney"
+  }, {
+    "LocationId" : 300000018399723,
+    "LocationName" : "Brownsville - DOJ (TX)",
+    "LocationCode" : "Brownsville - DOJ (TX)"
+  }, {
+    "LocationId" : 300000018401684,
+    "LocationName" : "Brownsville - FWS",
+    "LocationCode" : "Brownsville - FWS"
+  }, {
+    "LocationId" : 300000018399598,
+    "LocationName" : "Brownville - US Customs and Border Protection (CRP) (TX)",
+    "LocationCode" : "Brownville - US Customs and Border Protection (CRP) (TX)"
+  }, {
+    "LocationId" : 300000018399248,
+    "LocationName" : "Brunssum WIC Overseas - Netherlands",
+    "LocationCode" : "Brunssum WIC Overseas - Netherlands"
+  }, {
+    "LocationId" : 300000018399477,
+    "LocationName" : "Brunswick FLETC (GA)",
+    "LocationCode" : "Brunswick FLETC (GA)"
+  }, {
+    "LocationId" : 300000018381710,
+    "LocationName" : "Brussels Shape WIC Overseas - Belgium",
+    "LocationCode" : "Brussels Shape WIC Overseas - Belgium"
+  }, {
+    "LocationId" : 300000018397441,
+    "LocationName" : "Buffalo - H+H Best Western Buffalo Airport (NY)",
+    "LocationCode" : "Buffalo - H+H Best Western Buffalo Airport (NY)"
+  }, {
+    "LocationId" : 300000018397570,
+    "LocationName" : "Buffalo - H+H Quality Inn Buffalo Airport (NY)",
+    "LocationCode" : "Buffalo - H+H Quality Inn Buffalo Airport (NY)"
+  }, {
+    "LocationId" : 300000018397529,
+    "LocationName" : "Buffalo - US Customs and Border Patrol (NY)",
+    "LocationCode" : "Buffalo - US Customs and Border Patrol (NY)"
+  }, {
+    "LocationId" : 300000018381238,
+    "LocationName" : "Buzzards Bay - Joint Base Cape Cod - USAF (MA)",
+    "LocationCode" : "Buzzards Bay - Joint Base Cape Cod - USAF (MA)"
+  }, {
+    "LocationId" : 300000017747562,
+    "LocationName" : "CBP - Yuma (AZ)",
+    "LocationCode" : "CBP - Yuma (AZ)"
+  }, {
+    "LocationId" : 300000318879936,
+    "LocationName" : "CMWSC - Iowa City, IA",
+    "LocationCode" : "CMWSC - Iowa City, IA"
+  }, {
+    "LocationId" : 300000018399848,
+    "LocationName" : "CN Catoosa Welcome Center",
+    "LocationCode" : "CN Catoosa Welcome Center"
+  }, {
+    "LocationId" : 300000018399690,
+    "LocationName" : "CN Supreme Court Museum",
+    "LocationCode" : "CN Supreme Court Museum"
+  }, {
+    "LocationId" : 300000018397269,
+    "LocationName" : "CORP - Tampa",
+    "LocationCode" : "CORP - Tampa"
+  }, {
+    "LocationId" : 300000018402090,
+    "LocationName" : "Camden- Team Hope (NJ)",
+    "LocationCode" : "Camden- Team Hope (NJ)"
+  }, {
+    "LocationId" : 300000018381744,
+    "LocationName" : "Camp Courtney WIC Overseas - Japan",
+    "LocationCode" : "Camp Courtney WIC Overseas - Japan"
+  }, {
+    "LocationId" : 300000018381617,
+    "LocationName" : "Camp Foster - Japan",
+    "LocationCode" : "Camp Foster - Japan"
+  }, {
+    "LocationId" : 300000018399272,
+    "LocationName" : "Camp Foster WIC Overseas - Japan",
+    "LocationCode" : "Camp Foster WIC Overseas - Japan"
+  }, {
+    "LocationId" : 300000018381779,
+    "LocationName" : "Camp H.M. Smith - DoD Air Force (HI)",
+    "LocationCode" : "Camp H.M. Smith - DoD Air Force (HI)"
+  }, {
+    "LocationId" : 300000018398956,
+    "LocationName" : "Camp Hansen - Japan",
+    "LocationCode" : "Camp Hansen - Japan"
+  }, {
+    "LocationId" : 300000018399115,
+    "LocationName" : "Camp Humphreys - Korea",
+    "LocationCode" : "Camp Humphreys - Korea"
+  }, {
+    "LocationId" : 300000018381715,
+    "LocationName" : "Camp Humphreys WIC Overseas - Korea",
+    "LocationCode" : "Camp Humphreys WIC Overseas - Korea"
+  }, {
+    "LocationId" : 300000149188002,
+    "LocationName" : "Camp Humphreys, South Korea - TREX",
+    "LocationCode" : "Camp Humphreys, South Korea - TREX"
+  }, {
+    "LocationId" : 300000018381536,
+    "LocationName" : "Camp Iwakuni WIC Overseas - Japan",
+    "LocationCode" : "Camp Iwakuni WIC Overseas - Japan"
+  }, {
+    "LocationId" : 300000018399538,
+    "LocationName" : "Camp Kinser - Japan",
+    "LocationCode" : "Camp Kinser - Japan"
+  }, {
+    "LocationId" : 300000018381351,
+    "LocationName" : "Camp Kinser WIC Overseas - Japan",
+    "LocationCode" : "Camp Kinser WIC Overseas - Japan"
+  }, {
+    "LocationId" : 300000018397479,
+    "LocationName" : "Camp Lejeune (NC)",
+    "LocationCode" : "Camp Lejeune (NC)"
+  }, {
+    "LocationId" : 300000135074594,
+    "LocationName" : "Camp Panzer Kaserne - Germany",
+    "LocationCode" : "Camp Panzer Kaserne - Germany"
+  }, {
+    "LocationId" : 300000020205075,
+    "LocationName" : "Camp Roberts - ARNG",
+    "LocationCode" : "Camp Roberts - ARNG"
+  }, {
+    "LocationId" : 300000020205097,
+    "LocationName" : "Camp Roberts - National Guard Warehouse Supr",
+    "LocationCode" : "Camp Roberts - National Guard Warehouse Supr"
+  }, {
+    "LocationId" : 300000018399468,
+    "LocationName" : "Camp Schwab - Japan",
+    "LocationCode" : "Camp Schwab - Japan"
+  }, {
+    "LocationId" : 300000018381263,
+    "LocationName" : "Camp Zama WIC Overseas - Japan",
+    "LocationCode" : "Camp Zama WIC Overseas - Japan"
+  }, {
+    "LocationId" : 300000018397737,
+    "LocationName" : "Cannon AFB (NM)",
+    "LocationCode" : "Cannon AFB (NM)"
+  }, {
+    "LocationId" : 300000122263682,
+    "LocationName" : "Cannon AFB (NM)",
+    "LocationCode" : "Cannon AFB (NM)"
+  }, {
+    "LocationId" : 300000215534978,
+    "LocationName" : "Cannon AFB - DHA (NM)",
+    "LocationCode" : "Cannon AFB - DHA (NM)"
+  }, {
+    "LocationId" : 300000018397723,
+    "LocationName" : "Cannon AFB A",
+    "LocationCode" : "Cannon AFB A"
+  }, {
+    "LocationId" : 300000018401901,
+    "LocationName" : "Cannon AFB I",
+    "LocationCode" : "Cannon AFB I"
+  }, {
+    "LocationId" : 300000018379763,
+    "LocationName" : "Cape Canaveral Space Force Station (FL)",
+    "LocationCode" : "Cape Canaveral Space Force Station (FL)"
+  }, {
+    "LocationId" : 300000030450213,
+    "LocationName" : "Capital Tower - UAE",
+    "LocationCode" : "Capital Tower - UAE"
+  }, {
+    "LocationId" : 300000018401306,
+    "LocationName" : "Carrizo Springs - HHS (TX)",
+    "LocationCode" : "Carrizo Springs - HHS (TX)"
+  }, {
+    "LocationId" : 300000018402154,
+    "LocationName" : "Carson City NV National Guard Case Mgt",
+    "LocationCode" : "Carson City NV National Guard Case Mgt"
+  }, {
+    "LocationId" : 300000018401789,
+    "LocationName" : "Catholic Charities of Central Texas (TX)",
+    "LocationCode" : "Catholic Charities of Central Texas (TX)"
+  }, {
+    "LocationId" : 300000018398451,
+    "LocationName" : "Catoosa - Hard Rock Hotel & Casino (OK)",
+    "LocationCode" : "Catoosa - Hard Rock Hotel & Casino (OK)"
+  }, {
+    "LocationId" : 300000018398157,
+    "LocationName" : "Catoosa - Lynn Lane Property (OK)",
+    "LocationCode" : "Catoosa - Lynn Lane Property (OK)"
+  }, {
+    "LocationId" : 300000017747569,
+    "LocationName" : "Centennial - DEA",
+    "LocationCode" : "Centennial - DEA"
+  }, {
+    "LocationId" : 300000018381355,
+    "LocationName" : "Chamblee - CDC (GA)",
+    "LocationCode" : "Chamblee - CDC (GA)"
+  }, {
+    "LocationId" : 300000018400535,
+    "LocationName" : "Chantilly",
+    "LocationCode" : "Chantilly"
+  }, {
+    "LocationId" : 300000018400214,
+    "LocationName" : "Chantilly - DIA (VA)",
+    "LocationCode" : "Chantilly - DIA (VA)"
+  }, {
+    "LocationId" : 300000018400395,
+    "LocationName" : "Chantilly - Dulles Expo Center (VA)",
+    "LocationCode" : "Chantilly - Dulles Expo Center (VA)"
+  }, {
+    "LocationId" : 300000018400060,
+    "LocationName" : "Chantilly - SCIF (VA)",
+    "LocationCode" : "Chantilly - SCIF (VA)"
+  }, {
+    "LocationId" : 300000018402140,
+    "LocationName" : "Chaparral - Fort Bliss",
+    "LocationCode" : "Chaparral - Fort Bliss"
+  }, {
+    "LocationId" : 300000018399913,
+    "LocationName" : "Charleston - First Security",
+    "LocationCode" : "Charleston - First Security"
+  }, {
+    "LocationId" : 300000020289483,
+    "LocationName" : "Charleston - NOAA Hollings Marine Lab (SC)",
+    "LocationCode" : "Charleston - NOAA Hollings Marine Lab (SC)"
+  }, {
+    "LocationId" : 300000018401165,
+    "LocationName" : "Charleston - RPM (SC)",
+    "LocationCode" : "Charleston - RPM (SC)"
+  }, {
+    "LocationId" : 300000018400032,
+    "LocationName" : "Charlottesville - CNSP",
+    "LocationCode" : "Charlottesville - CNSP"
+  }, {
+    "LocationId" : 300000018400451,
+    "LocationName" : "Charlottesville - Preting (VA)",
+    "LocationCode" : "Charlottesville - Preting (VA)"
+  }, {
+    "LocationId" : 300000018399780,
+    "LocationName" : "Cherokee Springs Golf Club (OK)",
+    "LocationCode" : "Cherokee Springs Golf Club (OK)"
+  }, {
+    "LocationId" : 300000018401336,
+    "LocationName" : "Cherokee Trails Golf Club (OK)",
+    "LocationCode" : "Cherokee Trails Golf Club (OK)"
+  }, {
+    "LocationId" : 300000018400144,
+    "LocationName" : "Chesapeake (VA)",
+    "LocationCode" : "Chesapeake (VA)"
+  }, {
+    "LocationId" : 300000018400186,
+    "LocationName" : "Chesapeake - Navy NMC",
+    "LocationCode" : "Chesapeake - Navy NMC"
+  }, {
+    "LocationId" : 300000018400376,
+    "LocationName" : "Cheyenne (WY)",
+    "LocationCode" : "Cheyenne (WY)"
+  }, {
+    "LocationId" : 300000018399075,
+    "LocationName" : "Chicago - DEA (IL)",
+    "LocationCode" : "Chicago - DEA (IL)"
+  }, {
+    "LocationId" : 300000018381402,
+    "LocationName" : "Chicago - US Railroad Retirement (IL)",
+    "LocationCode" : "Chicago - US Railroad Retirement (IL)"
+  }, {
+    "LocationId" : 300000018398346,
+    "LocationName" : "Cincinnati - CDC (OH)",
+    "LocationCode" : "Cincinnati - CDC (OH)"
+  }, {
+    "LocationId" : 300000018398177,
+    "LocationName" : "Cincinnati - IRS (OH)",
+    "LocationCode" : "Cincinnati - IRS (OH)"
+  }, {
+    "LocationId" : 300000018398939,
+    "LocationName" : "Clark AFB - Philippines",
+    "LocationCode" : "Clark AFB - Philippines"
+  }, {
+    "LocationId" : 300000018399768,
+    "LocationName" : "Clarksville - DoD",
+    "LocationCode" : "Clarksville - DoD"
+  }, {
+    "LocationId" : 300000018401369,
+    "LocationName" : "Clarksville - ECC - Fort Campbell (TN)",
+    "LocationCode" : "Clarksville - ECC - Fort Campbell (TN)"
+  }, {
+    "LocationId" : 300000018399679,
+    "LocationName" : "Clarksville - RCH A (TN)",
+    "LocationCode" : "Clarksville - RCH A (TN)"
+  }, {
+    "LocationId" : 300000018381596,
+    "LocationName" : "Clay Kaserne Base - Wiesbaden - Germany",
+    "LocationCode" : "Clay Kaserne Base - Wiesbaden - Germany"
+  }, {
+    "LocationId" : 300000018399454,
+    "LocationName" : "Colombia",
+    "LocationCode" : "Colombia"
+  }, {
+    "LocationId" : 300000018379532,
+    "LocationName" : "Colorado Springs - CFED (CO)",
+    "LocationCode" : "Colorado Springs - CFED (CO)"
+  }, {
+    "LocationId" : 300000018396898,
+    "LocationName" : "Colorado Springs - DCSA - Preting (CO)",
+    "LocationCode" : "Colorado Springs - DCSA - Preting (CO)"
+  }, {
+    "LocationId" : 300000017747344,
+    "LocationName" : "Colorado Springs - Ft Carson (CO)",
+    "LocationCode" : "Colorado Springs - Ft Carson (CO)"
+  }, {
+    "LocationId" : 300000018397150,
+    "LocationName" : "Colorado Springs - Peterson AFB (CO)",
+    "LocationCode" : "Colorado Springs - Peterson AFB (CO)"
+  }, {
+    "LocationId" : 300000017747020,
+    "LocationName" : "Colorado Springs - Preting (CO)",
+    "LocationCode" : "Colorado Springs - Preting (CO)"
+  }, {
+    "LocationId" : 300000020205120,
+    "LocationName" : "Colorado Springs - Schriever AFB (CO)",
+    "LocationCode" : "Colorado Springs - Schriever AFB (CO)"
+  }, {
+    "LocationId" : 300000017746946,
+    "LocationName" : "Colorado Springs USAF Academy (CO)",
+    "LocationCode" : "Colorado Springs USAF Academy (CO)"
+  }, {
+    "LocationId" : 300000018398012,
+    "LocationName" : "Columbia",
+    "LocationCode" : "Columbia"
+  }, {
+    "LocationId" : 300000018398082,
+    "LocationName" : "Columbia - CERC USGS (MO)",
+    "LocationCode" : "Columbia - CERC USGS (MO)"
+  }, {
+    "LocationId" : 300000018395676,
+    "LocationName" : "Columbia - INSCOM AFSC ATSS (MD)",
+    "LocationCode" : "Columbia - INSCOM AFSC ATSS (MD)"
+  }, {
+    "LocationId" : 300000018401418,
+    "LocationName" : "Columbia-USGS Water Science Center (SC)",
+    "LocationCode" : "Columbia-USGS Water Science Center (SC)"
+  }, {
+    "LocationId" : 300000018381455,
+    "LocationName" : "Columbus (GA)",
+    "LocationCode" : "Columbus (GA)"
+  }, {
+    "LocationId" : 300000018397574,
+    "LocationName" : "Columbus Air Force Base (MS)",
+    "LocationCode" : "Columbus Air Force Base (MS)"
+  }, {
+    "LocationId" : 300000018402048,
+    "LocationName" : "Concord",
+    "LocationCode" : "Concord"
+  }, {
+    "LocationId" : 300000018401936,
+    "LocationName" : "Concord - NOAA",
+    "LocationCode" : "Concord - NOAA"
+  }, {
+    "LocationId" : 300000018399618,
+    "LocationName" : "Conroe - CBP (TX)",
+    "LocationCode" : "Conroe - CBP (TX)"
+  }, {
+    "LocationId" : 300000017747239,
+    "LocationName" : "Conway - CNCS",
+    "LocationCode" : "Conway - CNCS"
+  }, {
+    "LocationId" : 300000018399648,
+    "LocationName" : "Corpus Christi - US Customs and Border Protection (CRP) (TX)",
+    "LocationCode" : "Corpus Christi - US Customs and Border Protection (CRP) (TX)"
+  }, {
+    "LocationId" : 300000018398982,
+    "LocationName" : "Covington - IRS",
+    "LocationCode" : "Covington - IRS"
+  }, {
+    "LocationId" : 300000018381544,
+    "LocationName" : "Covington - IRS DUT (KY)",
+    "LocationCode" : "Covington - IRS DUT (KY)"
+  }, {
+    "LocationId" : 300000018397505,
+    "LocationName" : "Criterion - Albuquerque (NM)",
+    "LocationCode" : "Criterion - Albuquerque (NM)"
+  }, {
+    "LocationId" : 300000018397461,
+    "LocationName" : "Criterion - Albuquerque (NM)",
+    "LocationCode" : "Criterion - Albuquerque (NM)"
+  }, {
+    "LocationId" : 300000018399683,
+    "LocationName" : "Criterion - Alexandria (VA)",
+    "LocationCode" : "Criterion - Alexandria (VA)"
+  }, {
+    "LocationId" : 300000018400645,
+    "LocationName" : "Criterion - Chantilly (VA)",
+    "LocationCode" : "Criterion - Chantilly (VA)"
+  }, {
+    "LocationId" : 300000018397374,
+    "LocationName" : "Criterion - Colorado Springs (CO)",
+    "LocationCode" : "Criterion - Colorado Springs (CO)"
+  }, {
+    "LocationId" : 300000018397360,
+    "LocationName" : "Criterion - Denver (CO)",
+    "LocationCode" : "Criterion - Denver (CO)"
+  }, {
+    "LocationId" : 300000018400607,
+    "LocationName" : "Criterion - Dulles (VA)",
+    "LocationCode" : "Criterion - Dulles (VA)"
+  }, {
+    "LocationId" : 300000018400621,
+    "LocationName" : "Criterion - Falls Church (VA)",
+    "LocationCode" : "Criterion - Falls Church (VA)"
+  }, {
+    "LocationId" : 300000018395664,
+    "LocationName" : "Criterion - Germantown (MD)",
+    "LocationCode" : "Criterion - Germantown (MD)"
+  }, {
+    "LocationId" : 300000018397388,
+    "LocationName" : "Criterion - Littleton (CO)",
+    "LocationCode" : "Criterion - Littleton (CO)"
+  }, {
+    "LocationId" : 300000018400631,
+    "LocationName" : "Criterion - McLean (VA)",
+    "LocationCode" : "Criterion - McLean (VA)"
+  }, {
+    "LocationId" : 300000018400638,
+    "LocationName" : "Criterion - Norfolk (VA)",
+    "LocationCode" : "Criterion - Norfolk (VA)"
+  }, {
+    "LocationId" : 300000018379627,
+    "LocationName" : "Criterion - Pensacola (FL)",
+    "LocationCode" : "Criterion - Pensacola (FL)"
+  }, {
+    "LocationId" : 300000018400602,
+    "LocationName" : "Criterion - Reston (VA)",
+    "LocationCode" : "Criterion - Reston (VA)"
+  }, {
+    "LocationId" : 300000018398090,
+    "LocationName" : "Criterion - Riverdale (MD)",
+    "LocationCode" : "Criterion - Riverdale (MD)"
+  }, {
+    "LocationId" : 300000018402267,
+    "LocationName" : "Criterion - Saint Louis (MO)",
+    "LocationCode" : "Criterion - Saint Louis (MO)"
+  }, {
+    "LocationId" : 300000017747787,
+    "LocationName" : "Criterion - San Diego (CA)",
+    "LocationCode" : "Criterion - San Diego (CA)"
+  }, {
+    "LocationId" : 300000018400616,
+    "LocationName" : "Criterion - Springfield (VA)",
+    "LocationCode" : "Criterion - Springfield (VA)"
+  }, {
+    "LocationId" : 300000018379593,
+    "LocationName" : "Criterion - Washington (DC)",
+    "LocationCode" : "Criterion - Washington (DC)"
+  }, {
+    "LocationId" : 300000018379614,
+    "LocationName" : "Criterion - Washington (DC)",
+    "LocationCode" : "Criterion - Washington (DC)"
+  }, {
+    "LocationId" : 300000018400595,
+    "LocationName" : "Criterion/Sage Black- Herndon (VA)",
+    "LocationCode" : "Criterion/Sage Black- Herndon (VA)"
+  }, {
+    "LocationId" : 300000018399232,
+    "LocationName" : "Croughton WIC Overseas - United Kingdom",
+    "LocationCode" : "Croughton WIC Overseas - United Kingdom"
+  }, {
+    "LocationId" : 300000018381147,
+    "LocationName" : "Cumberland - Pope Field",
+    "LocationCode" : "Cumberland - Pope Field"
+  }, {
+    "LocationId" : 300000171618455,
+    "LocationName" : "Curtis Bay Guard Yard",
+    "LocationCode" : "Curtis Bay Guard Yard"
+  }, {
+    "LocationId" : 300000017747141,
+    "LocationName" : "Cypress - DCSA - Preting (CA)",
+    "LocationCode" : "Cypress - DCSA - Preting (CA)"
+  }, {
+    "LocationId" : 300000018379731,
+    "LocationName" : "DC - CBP (DC)",
+    "LocationCode" : "DC - CBP (DC)"
+  }, {
+    "LocationId" : 300000018396982,
+    "LocationName" : "DC - DEA K",
+    "LocationCode" : "DC - DEA K"
+  }, {
+    "LocationId" : 300000018396926,
+    "LocationName" : "DC - DHA (DC)",
+    "LocationCode" : "DC - DHA (DC)"
+  }, {
+    "LocationId" : 300000018397038,
+    "LocationName" : "DC - DHS (DC)",
+    "LocationCode" : "DC - DHS (DC)"
+  }, {
+    "LocationId" : 300000018379588,
+    "LocationName" : "DC - DHS- Office of Procurement",
+    "LocationCode" : "DC - DHS- Office of Procurement"
+  }, {
+    "LocationId" : 300000018397108,
+    "LocationName" : "DC - DIA HQ (DC)",
+    "LocationCode" : "DC - DIA HQ (DC)"
+  }, {
+    "LocationId" : 300000018397346,
+    "LocationName" : "DC - DOI (DC)",
+    "LocationCode" : "DC - DOI (DC)"
+  }, {
+    "LocationId" : 300000018397192,
+    "LocationName" : "DC - DOJ 5 (DC)",
+    "LocationCode" : "DC - DOJ 5 (DC)"
+  }, {
+    "LocationId" : 300000018379620,
+    "LocationName" : "DC - DOJ L (DC)",
+    "LocationCode" : "DC - DOJ L (DC)"
+  }, {
+    "LocationId" : 300000018397178,
+    "LocationName" : "DC - DOJ N (DC)",
+    "LocationCode" : "DC - DOJ N (DC)"
+  }, {
+    "LocationId" : 300000018379842,
+    "LocationName" : "DC - DOS C (DC)",
+    "LocationCode" : "DC - DOS C (DC)"
+  }, {
+    "LocationId" : 300000018397206,
+    "LocationName" : "DC - DOS I (DC)",
+    "LocationCode" : "DC - DOS I (DC)"
+  }, {
+    "LocationId" : 300000018379662,
+    "LocationName" : "DC - DOS Murray",
+    "LocationCode" : "DC - DOS Murray"
+  }, {
+    "LocationId" : 300000018397290,
+    "LocationName" : "DC - DOS SA1 (DC)",
+    "LocationCode" : "DC - DOS SA1 (DC)"
+  }, {
+    "LocationId" : 300000018379690,
+    "LocationName" : "DC - DOS/AQM (DC)",
+    "LocationCode" : "DC - DOS/AQM (DC)"
+  }, {
+    "LocationId" : 300000018397136,
+    "LocationName" : "DC - Dept of Treasury (DC)",
+    "LocationCode" : "DC - Dept of Treasury (DC)"
+  }, {
+    "LocationId" : 300000018397325,
+    "LocationName" : "DC - Dept. Of interior Headquarters - PAM Office (DC)",
+    "LocationCode" : "DC - Dept. Of interior Headquarters - PAM Office (DC)"
+  }, {
+    "LocationId" : 300000018379884,
+    "LocationName" : "DC - EOUSA (DC)",
+    "LocationCode" : "DC - EOUSA (DC)"
+  }, {
+    "LocationId" : 300000018379786,
+    "LocationName" : "DC - EPA (DC)",
+    "LocationCode" : "DC - EPA (DC)"
+  }, {
+    "LocationId" : 300000018379807,
+    "LocationName" : "DC - Exec Office US Attorneys",
+    "LocationCode" : "DC - Exec Office US Attorneys"
+  }, {
+    "LocationId" : 300000018379849,
+    "LocationName" : "DC - FBI Offices",
+    "LocationCode" : "DC - FBI Offices"
+  }, {
+    "LocationId" : 300000018397396,
+    "LocationName" : "DC - GOA Headquarters (DC)",
+    "LocationCode" : "DC - GOA Headquarters (DC)"
+  }, {
+    "LocationId" : 300000018397017,
+    "LocationName" : "DC - HHS (DC)",
+    "LocationCode" : "DC - HHS (DC)"
+  }, {
+    "LocationId" : 300000018379650,
+    "LocationName" : "DC - HST (DC)",
+    "LocationCode" : "DC - HST (DC)"
+  }, {
+    "LocationId" : 300000018379707,
+    "LocationName" : "DC - IRS (DC)",
+    "LocationCode" : "DC - IRS (DC)"
+  }, {
+    "LocationId" : 300000018396940,
+    "LocationName" : "DC - Navy Hill",
+    "LocationCode" : "DC - Navy Hill"
+  }, {
+    "LocationId" : 300000018396912,
+    "LocationName" : "DC - Navy Yard",
+    "LocationCode" : "DC - Navy Yard"
+  }, {
+    "LocationId" : 300000018397318,
+    "LocationName" : "DC - Pentagon (DC)",
+    "LocationCode" : "DC - Pentagon (DC)"
+  }, {
+    "LocationId" : 300000018397248,
+    "LocationName" : "DC - Pentagon (VA)",
+    "LocationCode" : "DC - Pentagon (VA)"
+  }, {
+    "LocationId" : 300000018379692,
+    "LocationName" : "DC - Preting MacDill (DC)",
+    "LocationCode" : "DC - Preting MacDill (DC)"
+  }, {
+    "LocationId" : 300000018397353,
+    "LocationName" : "DC - Preting Pennsylvania (DC)",
+    "LocationCode" : "DC - Preting Pennsylvania (DC)"
+  }, {
+    "LocationId" : 300000018379537,
+    "LocationName" : "DC - Rayburn House Office Building (DC)",
+    "LocationCode" : "DC - Rayburn House Office Building (DC)"
+  }, {
+    "LocationId" : 300000018396996,
+    "LocationName" : "DC - Red Cross (DC)",
+    "LocationCode" : "DC - Red Cross (DC)"
+  }, {
+    "LocationId" : 300000018397024,
+    "LocationName" : "DC - SBA",
+    "LocationCode" : "DC - SBA"
+  }, {
+    "LocationId" : 300000018397066,
+    "LocationName" : "DC - TSA",
+    "LocationCode" : "DC - TSA"
+  }, {
+    "LocationId" : 300000018379758,
+    "LocationName" : "DC - US Customs (DC)",
+    "LocationCode" : "DC - US Customs (DC)"
+  }, {
+    "LocationId" : 300000018379574,
+    "LocationName" : "DC - US Treasury FINCEN (DC)",
+    "LocationCode" : "DC - US Treasury FINCEN (DC)"
+  }, {
+    "LocationId" : 300000018379679,
+    "LocationName" : "DC - USDA (DC)",
+    "LocationCode" : "DC - USDA (DC)"
+  }, {
+    "LocationId" : 300000018397080,
+    "LocationName" : "DC - USDA (DC)",
+    "LocationCode" : "DC - USDA (DC)"
+  }, {
+    "LocationId" : 300000018397220,
+    "LocationName" : "DC - USDA 9",
+    "LocationCode" : "DC - USDA 9"
+  }, {
+    "LocationId" : 300000018397262,
+    "LocationName" : "DC - USDA M",
+    "LocationCode" : "DC - USDA M"
+  }, {
+    "LocationId" : 300000018379638,
+    "LocationName" : "DC - United Secret Service HQ - USSS (DC)",
+    "LocationCode" : "DC - United Secret Service HQ - USSS (DC)"
+  }, {
+    "LocationId" : 300000018379735,
+    "LocationName" : "DC- Preting Suitland (DC)",
+    "LocationCode" : "DC- Preting Suitland (DC)"
+  }, {
+    "LocationId" : 300000018397059,
+    "LocationName" : "DC-Preting Truman",
+    "LocationCode" : "DC-Preting Truman"
+  }, {
+    "LocationId" : 300000263520830,
+    "LocationName" : "DIA HQ – CSE",
+    "LocationCode" : "DIA HQ – CSE"
+  }, {
+    "LocationId" : 300000018379549,
+    "LocationName" : "DO NOT USE",
+    "LocationCode" : "DO NOT USE"
+  }, {
+    "LocationId" : 300000156243490,
+    "LocationName" : "DOJ - Wells Fargo Plaza",
+    "LocationCode" : "DOJ - Wells Fargo Plaza"
+  }, {
+    "LocationId" : 300000018381668,
+    "LocationName" : "DOS Bangkok - Thailand (OK)",
+    "LocationCode" : "DOS Bangkok - Thailand (OK)"
+  }, {
+    "LocationId" : 300000018381681,
+    "LocationName" : "Daegu WIC Overseas - Korea",
+    "LocationCode" : "Daegu WIC Overseas - Korea"
+  }, {
+    "LocationId" : 300000018400437,
+    "LocationName" : "Dahlgren (VA)",
+    "LocationCode" : "Dahlgren (VA)"
+  }, {
+    "LocationId" : 300000017747799,
+    "LocationName" : "Dahlgren - Naval Surface Warfare Center Dahlgren Div. (VA)",
+    "LocationCode" : "Dahlgren - Naval Surface Warfare Center Dahlgren Div. (VA)"
+  }, {
+    "LocationId" : 300000018401133,
+    "LocationName" : "Dallas - Catholic Charities (TX)",
+    "LocationCode" : "Dallas - Catholic Charities (TX)"
+  }, {
+    "LocationId" : 300000018399879,
+    "LocationName" : "Dallas - IRC (TX)",
+    "LocationCode" : "Dallas - IRC (TX)"
+  }, {
+    "LocationId" : 300000209064708,
+    "LocationName" : "Dallas - Iron Mountain IRS (TX)",
+    "LocationCode" : "Dallas - Iron Mountain IRS (TX)"
+  }, {
+    "LocationId" : 300000018401498,
+    "LocationName" : "Dallas - RST (TX)",
+    "LocationCode" : "Dallas - RST (TX)"
+  }, {
+    "LocationId" : 300000018401768,
+    "LocationName" : "Dallas - USDOJ/DEA (TX)",
+    "LocationCode" : "Dallas - USDOJ/DEA (TX)"
+  }, {
+    "LocationId" : 300000018379835,
+    "LocationName" : "Davie (FL)",
+    "LocationCode" : "Davie (FL)"
+  }, {
+    "LocationId" : 300000018398521,
+    "LocationName" : "Dayton - NARA K",
+    "LocationCode" : "Dayton - NARA K"
+  }, {
+    "LocationId" : 300000018398325,
+    "LocationName" : "Dayton - NARA S",
+    "LocationCode" : "Dayton - NARA S"
+  }, {
+    "LocationId" : 300000018401475,
+    "LocationName" : "Del Rio - US Customs (TX)",
+    "LocationCode" : "Del Rio - US Customs (TX)"
+  }, {
+    "LocationId" : 300000018379828,
+    "LocationName" : "Denver - USGS",
+    "LocationCode" : "Denver - USGS"
+  }, {
+    "LocationId" : 300000142236040,
+    "LocationName" : "Dept of Defense Center, Monterey Bay (CA)",
+    "LocationCode" : "Dept of Defense Center, Monterey Bay (CA)"
+  }, {
+    "LocationId" : 300000017747534,
+    "LocationName" : "Dinuba",
+    "LocationCode" : "Dinuba"
+  }, {
+    "LocationId" : 300000018379777,
+    "LocationName" : "Doral (FL)",
+    "LocationCode" : "Doral (FL)"
+  }, {
+    "LocationId" : 300000018397115,
+    "LocationName" : "Dover - CRP",
+    "LocationCode" : "Dover - CRP"
+  }, {
+    "LocationId" : 300000215535091,
+    "LocationName" : "Dover - DHA (DE)",
+    "LocationCode" : "Dover - DHA (DE)"
+  }, {
+    "LocationId" : 300000018397199,
+    "LocationName" : "Dover Air Force Base (DE)",
+    "LocationCode" : "Dover Air Force Base (DE)"
+  }, {
+    "LocationId" : 300000018398199,
+    "LocationName" : "Durant - Ardmore AFB WIC Program (OK)",
+    "LocationCode" : "Durant - Ardmore AFB WIC Program (OK)"
+  }, {
+    "LocationId" : 300000215535138,
+    "LocationName" : "Dyess - DHA (TX)",
+    "LocationCode" : "Dyess - DHA (TX)"
+  }, {
+    "LocationId" : 300000018399651,
+    "LocationName" : "Eastover",
+    "LocationCode" : "Eastover"
+  }, {
+    "LocationId" : 300000018399225,
+    "LocationName" : "Edinburgh - Camp Atterbury - TREX (Preting) (IN)",
+    "LocationCode" : "Edinburgh - Camp Atterbury - TREX (Preting) (IN)"
+  }, {
+    "LocationId" : 300000017747197,
+    "LocationName" : "Edwards - Defense Health Agency",
+    "LocationCode" : "Edwards - Defense Health Agency"
+  }, {
+    "LocationId" : 300000215777489,
+    "LocationName" : "Edwards AFB - DHA (CA)",
+    "LocationCode" : "Edwards AFB - DHA (CA)"
+  }, {
+    "LocationId" : 300000017747005,
+    "LocationName" : "Edwards Air Force Base (CA)",
+    "LocationCode" : "Edwards Air Force Base (CA)"
+  }, {
+    "LocationId" : 300000018397087,
+    "LocationName" : "Eglin - CES",
+    "LocationCode" : "Eglin - CES"
+  }, {
+    "LocationId" : 300000018397297,
+    "LocationName" : "Eglin AFB - USAF (FL)",
+    "LocationCode" : "Eglin AFB - USAF (FL)"
+  }, {
+    "LocationId" : 300000018397241,
+    "LocationName" : "Eglin AFB - USDOI-USGUS (FL)",
+    "LocationCode" : "Eglin AFB - USDOI-USGUS (FL)"
+  }, {
+    "LocationId" : 300000018397185,
+    "LocationName" : "Eglin AFB - WRAIR MRSN",
+    "LocationCode" : "Eglin AFB - WRAIR MRSN"
+  }, {
+    "LocationId" : 300000017747646,
+    "LocationName" : "Eielson - AFB (AK)",
+    "LocationCode" : "Eielson - AFB (AK)"
+  }, {
+    "LocationId" : 300000215535171,
+    "LocationName" : "Eielson - DHA (AK)",
+    "LocationCode" : "Eielson - DHA (AK)"
+  }, {
+    "LocationId" : 300000017746940,
+    "LocationName" : "El Centro - US Customs and Border Protection (CRP) (CA)",
+    "LocationCode" : "El Centro - US Customs and Border Protection (CRP) (CA)"
+  }, {
+    "LocationId" : 300000018401176,
+    "LocationName" : "El Paso (TX)",
+    "LocationCode" : "El Paso (TX)"
+  }, {
+    "LocationId" : 300000018400921,
+    "LocationName" : "El Paso - CBP (TX)",
+    "LocationCode" : "El Paso - CBP (TX)"
+  }, {
+    "LocationId" : 300000018400984,
+    "LocationName" : "El Paso - DEA",
+    "LocationCode" : "El Paso - DEA"
+  }, {
+    "LocationId" : 300000018401154,
+    "LocationName" : "El Paso - Ft Bliss (TX)",
+    "LocationCode" : "El Paso - Ft Bliss (TX)"
+  }, {
+    "LocationId" : 300000018399665,
+    "LocationName" : "El Paso - US Customs and Border Protection (CRP) (TX)",
+    "LocationCode" : "El Paso - US Customs and Border Protection (CRP) (TX)"
+  }, {
+    "LocationId" : 300000018399743,
+    "LocationName" : "El Paso DoD",
+    "LocationCode" : "El Paso DoD"
+  }, {
+    "LocationId" : 300000017747744,
+    "LocationName" : "El Segundo",
+    "LocationCode" : "El Segundo"
+  }, {
+    "LocationId" : 300000018379569,
+    "LocationName" : "Elgin AFB - USAF",
+    "LocationCode" : "Elgin AFB - USAF"
+  }, {
+    "LocationId" : 300000018397689,
+    "LocationName" : "Elizabeth City",
+    "LocationCode" : "Elizabeth City"
+  }, {
+    "LocationId" : 300000018395682,
+    "LocationName" : "Elkridge - COD Standards (MD)",
+    "LocationCode" : "Elkridge - COD Standards (MD)"
+  }, {
+    "LocationId" : 300000018381296,
+    "LocationName" : "Ellenwood - USPFO",
+    "LocationCode" : "Ellenwood - USPFO"
+  }, {
+    "LocationId" : 300000215521486,
+    "LocationName" : "Ellsworth - DHA (SD)",
+    "LocationCode" : "Ellsworth - DHA (SD)"
+  }, {
+    "LocationId" : 300000018401847,
+    "LocationName" : "Ellsworth AFB (SD)",
+    "LocationCode" : "Ellsworth AFB (SD)"
+  }, {
+    "LocationId" : 300000017747394,
+    "LocationName" : "Elverta Maintenance Facility (CA)",
+    "LocationCode" : "Elverta Maintenance Facility (CA)"
+  }, {
+    "LocationId" : 300000018399810,
+    "LocationName" : "Euless (TX)",
+    "LocationCode" : "Euless (TX)"
+  }, {
+    "LocationId" : 300000018399589,
+    "LocationName" : "Euless - US Customs and Border Protection (CRP) (TX)",
+    "LocationCode" : "Euless - US Customs and Border Protection (CRP) (TX)"
+  }, {
+    "LocationId" : 300000018400433,
+    "LocationName" : "FE Warren - DHA (WY)",
+    "LocationCode" : "FE Warren - DHA (WY)"
+  }, {
+    "LocationId" : 300000215535011,
+    "LocationName" : "Fairchild - DHA (WA)",
+    "LocationCode" : "Fairchild - DHA (WA)"
+  }, {
+    "LocationId" : 300000018400305,
+    "LocationName" : "Fairchild AFB (WA)",
+    "LocationCode" : "Fairchild AFB (WA)"
+  }, {
+    "LocationId" : 300000018400088,
+    "LocationName" : "Fairfax",
+    "LocationCode" : "Fairfax"
+  }, {
+    "LocationId" : 300000017747864,
+    "LocationName" : "Fairfax - DOJ",
+    "LocationCode" : "Fairfax - DOJ"
+  }, {
+    "LocationId" : 300000018400479,
+    "LocationName" : "Fairfax - EPA",
+    "LocationCode" : "Fairfax - EPA"
+  }, {
+    "LocationId" : 300000018399891,
+    "LocationName" : "Fairfield (PA)",
+    "LocationCode" : "Fairfield (PA)"
+  }, {
+    "LocationId" : 300000018381385,
+    "LocationName" : "Fairview Heights - DCSA - Preting (IL)",
+    "LocationCode" : "Fairview Heights - DCSA - Preting (IL)"
+  }, {
+    "LocationId" : 300000018401929,
+    "LocationName" : "Fallon DHA",
+    "LocationCode" : "Fallon DHA"
+  }, {
+    "LocationId" : 300000018400549,
+    "LocationName" : "Falls Church - DHA L (VA)",
+    "LocationCode" : "Falls Church - DHA L (VA)"
+  }, {
+    "LocationId" : 300000018400521,
+    "LocationName" : "Falls Church - FWS",
+    "LocationCode" : "Falls Church - FWS"
+  }, {
+    "LocationId" : 300000018399934,
+    "LocationName" : "Falls Church - Gatehouse",
+    "LocationCode" : "Falls Church - Gatehouse"
+  }, {
+    "LocationId" : 300000018400354,
+    "LocationName" : "Falls Church - TMA DHA (VA)",
+    "LocationCode" : "Falls Church - TMA DHA (VA)"
+  }, {
+    "LocationId" : 300000018402175,
+    "LocationName" : "Fargo - North Crop Science Laboratories (NCSL)",
+    "LocationCode" : "Fargo - North Crop Science Laboratories (NCSL)"
+  }, {
+    "LocationId" : 300000017747506,
+    "LocationName" : "Fayetteville - USGS (AR)",
+    "LocationCode" : "Fayetteville - USGS (AR)"
+  }, {
+    "LocationId" : 300000018399083,
+    "LocationName" : "Florence - IRS DUT (KY)",
+    "LocationCode" : "Florence - IRS DUT (KY)"
+  }, {
+    "LocationId" : 300000017747878,
+    "LocationName" : "Fort Belvior - INSCOM (VA)",
+    "LocationCode" : "Fort Belvior - INSCOM (VA)"
+  }, {
+    "LocationId" : 300000018400172,
+    "LocationName" : "Fort Belvoir - 18 (VA)",
+    "LocationCode" : "Fort Belvoir - 18 (VA)"
+  }, {
+    "LocationId" : 300000018400368,
+    "LocationName" : "Fort Belvoir - Aerostart SES",
+    "LocationCode" : "Fort Belvoir - Aerostart SES"
+  }, {
+    "LocationId" : 300000018400493,
+    "LocationName" : "Fort Belvoir - DITRA",
+    "LocationCode" : "Fort Belvoir - DITRA"
+  }, {
+    "LocationId" : 300000018399962,
+    "LocationName" : "Fort Belvoir - DLA FFP (VA)",
+    "LocationCode" : "Fort Belvoir - DLA FFP (VA)"
+  }, {
+    "LocationId" : 300000018400270,
+    "LocationName" : "Fort Belvoir - DLB DTRA",
+    "LocationCode" : "Fort Belvoir - DLB DTRA"
+  }, {
+    "LocationId" : 300000018400423,
+    "LocationName" : "Fort Belvoir - Preting 13th (VA)",
+    "LocationCode" : "Fort Belvoir - Preting 13th (VA)"
+  }, {
+    "LocationId" : 300000017747822,
+    "LocationName" : "Fort Belvoir - Preting Flager (VA)",
+    "LocationCode" : "Fort Belvoir - Preting Flager (VA)"
+  }, {
+    "LocationId" : 300000018400004,
+    "LocationName" : "Fort Belvoir - RHCA (VA)",
+    "LocationCode" : "Fort Belvoir - RHCA (VA)"
+  }, {
+    "LocationId" : 300000020205141,
+    "LocationName" : "Fort Benning (GA)",
+    "LocationCode" : "Fort Benning (GA)"
+  }, {
+    "LocationId" : 300000018401622,
+    "LocationName" : "Fort Bliss - US Army (TX)",
+    "LocationCode" : "Fort Bliss - US Army (TX)"
+  }, {
+    "LocationId" : 300000018401327,
+    "LocationName" : "Fort Bliss AFSFC (TX)",
+    "LocationCode" : "Fort Bliss AFSFC (TX)"
+  }, {
+    "LocationId" : 300000020205193,
+    "LocationName" : "Fort Bragg - Class (NC)",
+    "LocationCode" : "Fort Bragg - Class (NC)"
+  }, {
+    "LocationId" : 300000020205047,
+    "LocationName" : "Fort Bragg - Knowesis A (NC)",
+    "LocationCode" : "Fort Bragg - Knowesis A (NC)"
+  }, {
+    "LocationId" : 300000020205148,
+    "LocationName" : "Fort Bragg - Womack Army Medical Center (NC)",
+    "LocationCode" : "Fort Bragg - Womack Army Medical Center (NC)"
+  }, {
+    "LocationId" : 300000018381583,
+    "LocationName" : "Fort Campbell (KY)",
+    "LocationCode" : "Fort Campbell (KY)"
+  }, {
+    "LocationId" : 300000018381813,
+    "LocationName" : "Fort Campbell - ECC (KY)",
+    "LocationCode" : "Fort Campbell - ECC (KY)"
+  }, {
+    "LocationId" : 300000018399103,
+    "LocationName" : "Fort Campbell - NICOE",
+    "LocationCode" : "Fort Campbell - NICOE"
+  }, {
+    "LocationId" : 300000020205156,
+    "LocationName" : "Fort Carson - Co Spgs PAS (CO)",
+    "LocationCode" : "Fort Carson - Co Spgs PAS (CO)"
+  }, {
+    "LocationId" : 300000020205041,
+    "LocationName" : "Fort Carson - Knowesis",
+    "LocationCode" : "Fort Carson - Knowesis"
+  }, {
+    "LocationId" : 300000018379856,
+    "LocationName" : "Fort Collins - FWS (CO)",
+    "LocationCode" : "Fort Collins - FWS (CO)"
+  }, {
+    "LocationId" : 300000018379814,
+    "LocationName" : "Fort Collins - Innovation (CO)",
+    "LocationCode" : "Fort Collins - Innovation (CO)"
+  }, {
+    "LocationId" : 300000018397010,
+    "LocationName" : "Fort Collins - USDA (CO)",
+    "LocationCode" : "Fort Collins - USDA (CO)"
+  }, {
+    "LocationId" : 300000018397094,
+    "LocationName" : "Fort Collins - USGS",
+    "LocationCode" : "Fort Collins - USGS"
+  }, {
+    "LocationId" : 300000018397935,
+    "LocationName" : "Fort Detrick (MD)",
+    "LocationCode" : "Fort Detrick (MD)"
+  }, {
+    "LocationId" : 300000018397977,
+    "LocationName" : "Fort Detrick - USAMRMC (MD)",
+    "LocationCode" : "Fort Detrick - USAMRMC (MD)"
+  }, {
+    "LocationId" : 300000018395745,
+    "LocationName" : "Fort Detrick - USMRMC (MD)",
+    "LocationCode" : "Fort Detrick - USMRMC (MD)"
+  }, {
+    "LocationId" : 300000018398950,
+    "LocationName" : "Fort Eisenhower - US Army (GA)",
+    "LocationCode" : "Fort Eisenhower - US Army (GA)"
+  }, {
+    "LocationId" : 300000018398360,
+    "LocationName" : "Fort Gibson Casino (OK)",
+    "LocationCode" : "Fort Gibson Casino (OK)"
+  }, {
+    "LocationId" : 300000018398437,
+    "LocationName" : "Fort Gibson Smoke Shop (OK)",
+    "LocationCode" : "Fort Gibson Smoke Shop (OK)"
+  }, {
+    "LocationId" : 300000017747211,
+    "LocationName" : "Fort Greely",
+    "LocationCode" : "Fort Greely"
+  }, {
+    "LocationId" : 300000017747730,
+    "LocationName" : "Fort Huachuca - Army Admin (AZ)",
+    "LocationCode" : "Fort Huachuca - Army Admin (AZ)"
+  }, {
+    "LocationId" : 300000017747099,
+    "LocationName" : "Fort Huachuca - MIB (AZ)",
+    "LocationCode" : "Fort Huachuca - MIB (AZ)"
+  }, {
+    "LocationId" : 300000017747429,
+    "LocationName" : "Fort Irwin - MCAS/USMC (CA)",
+    "LocationCode" : "Fort Irwin - MCAS/USMC (CA)"
+  }, {
+    "LocationId" : 300000017747660,
+    "LocationName" : "Fort Irwin Hospital",
+    "LocationCode" : "Fort Irwin Hospital"
+  }, {
+    "LocationId" : 300000017747295,
+    "LocationName" : "Fort Irwin Tippecanoe",
+    "LocationCode" : "Fort Irwin Tippecanoe"
+  }, {
+    "LocationId" : 300000020205089,
+    "LocationName" : "Fort Johnson (LA)",
+    "LocationCode" : "Fort Johnson (LA)"
+  }, {
+    "LocationId" : 300000018381163,
+    "LocationName" : "Fort Knox - INSCOM AFSC ATSS (KY)",
+    "LocationCode" : "Fort Knox - INSCOM AFSC ATSS (KY)"
+  }, {
+    "LocationId" : 300000018399124,
+    "LocationName" : "Fort Knox - USAG",
+    "LocationCode" : "Fort Knox - USAG"
+  }, {
+    "LocationId" : 300000018397227,
+    "LocationName" : "Fort Lauderdale ? DoS",
+    "LocationCode" : "Fort Lauderdale ? DoS"
+  }, {
+    "LocationId" : 300000018395872,
+    "LocationName" : "Fort Leonard Wood",
+    "LocationCode" : "Fort Leonard Wood"
+  }, {
+    "LocationId" : 300000020205112,
+    "LocationName" : "Fort Liberty - Preting (NC)",
+    "LocationCode" : "Fort Liberty - Preting (NC)"
+  }, {
+    "LocationId" : 300000018395717,
+    "LocationName" : "Fort Meade - Preting Chisholm (MD)",
+    "LocationCode" : "Fort Meade - Preting Chisholm (MD)"
+  }, {
+    "LocationId" : 300000018395766,
+    "LocationName" : "Fort Meade - Preting Reece (MD)",
+    "LocationCode" : "Fort Meade - Preting Reece (MD)"
+  }, {
+    "LocationId" : 300000018397956,
+    "LocationName" : "Fort Meade - RHCA (MD)",
+    "LocationCode" : "Fort Meade - RHCA (MD)"
+  }, {
+    "LocationId" : 300000018397991,
+    "LocationName" : "Fort Meade -ICF International (MD)",
+    "LocationCode" : "Fort Meade -ICF International (MD)"
+  }, {
+    "LocationId" : 300000020205104,
+    "LocationName" : "Fort Moore - Preting (GA)",
+    "LocationCode" : "Fort Moore - Preting (GA)"
+  }, {
+    "LocationId" : 300000018399906,
+    "LocationName" : "Fort Myer - RHCA (VA)",
+    "LocationCode" : "Fort Myer - RHCA (VA)"
+  }, {
+    "LocationId" : 300000020205053,
+    "LocationName" : "Fort Novosel - USAARL (AL)",
+    "LocationCode" : "Fort Novosel - USAARL (AL)"
+  }, {
+    "LocationId" : 300000018397846,
+    "LocationName" : "Fort Peck - Western Power (MT)",
+    "LocationCode" : "Fort Peck - Western Power (MT)"
+  }, {
+    "LocationId" : 300000018401726,
+    "LocationName" : "Fort Sam Houston - HCE",
+    "LocationCode" : "Fort Sam Houston - HCE"
+  }, {
+    "LocationId" : 300000018401875,
+    "LocationName" : "Fort Sam Houston - ISR (TX)",
+    "LocationCode" : "Fort Sam Houston - ISR (TX)"
+  }, {
+    "LocationId" : 300000018401220,
+    "LocationName" : "Fort Sam Houston-DHA VMC (TX)",
+    "LocationCode" : "Fort Sam Houston-DHA VMC (TX)"
+  }, {
+    "LocationId" : 300000018381740,
+    "LocationName" : "Fort Shafter (HI)",
+    "LocationCode" : "Fort Shafter (HI)"
+  }, {
+    "LocationId" : 300000018398283,
+    "LocationName" : "Fort Sill - Custodial",
+    "LocationCode" : "Fort Sill - Custodial"
+  }, {
+    "LocationId" : 300000018398423,
+    "LocationName" : "Fort Sill - DES (OK)",
+    "LocationCode" : "Fort Sill - DES (OK)"
+  }, {
+    "LocationId" : 300000018399218,
+    "LocationName" : "Fort Stewart - USArmy (GA)",
+    "LocationCode" : "Fort Stewart - USArmy (GA)"
+  }, {
+    "LocationId" : 300000018399108,
+    "LocationName" : "Fort Stewart - USPFO",
+    "LocationCode" : "Fort Stewart - USPFO"
+  }, {
+    "LocationId" : 300000018401091,
+    "LocationName" : "Fort Worth - Bureau of Engraving and Printing (WCF) (TX)",
+    "LocationCode" : "Fort Worth - Bureau of Engraving and Printing (WCF) (TX)"
+  }, {
+    "LocationId" : 300000018400900,
+    "LocationName" : "Fort Worth - Catholic Charities (TX)",
+    "LocationCode" : "Fort Worth - Catholic Charities (TX)"
+  }, {
+    "LocationId" : 300000018401561,
+    "LocationName" : "Fort Worth - NARA (TX)",
+    "LocationCode" : "Fort Worth - NARA (TX)"
+  }, {
+    "LocationId" : 300000018401285,
+    "LocationName" : "Fort Worth - RST (TX)",
+    "LocationCode" : "Fort Worth - RST (TX)"
+  }, {
+    "LocationId" : 300000018401005,
+    "LocationName" : "Fort Worth - USDOT (TX)",
+    "LocationCode" : "Fort Worth - USDOT (TX)"
+  }, {
+    "LocationId" : 300000018401643,
+    "LocationName" : "Fort Worth - World Relief North Texas (TX)",
+    "LocationCode" : "Fort Worth - World Relief North Texas (TX)"
+  }, {
+    "LocationId" : 300000018401539,
+    "LocationName" : "Forth Worth - Alliance Airport",
+    "LocationCode" : "Forth Worth - Alliance Airport"
+  }, {
+    "LocationId" : 300000018395823,
+    "LocationName" : "Frederick - DHA (MD)",
+    "LocationCode" : "Frederick - DHA (MD)"
+  }, {
+    "LocationId" : 300000018395731,
+    "LocationName" : "Frederick - USAMRIID (MD)",
+    "LocationCode" : "Frederick - USAMRIID (MD)"
+  }, {
+    "LocationId" : 300000017747674,
+    "LocationName" : "Fremont - DCSA - Preting (CA)",
+    "LocationCode" : "Fremont - DCSA - Preting (CA)"
+  }, {
+    "LocationId" : 300000017747772,
+    "LocationName" : "Fresno - IRS",
+    "LocationCode" : "Fresno - IRS"
+  }, {
+    "LocationId" : 300000017746978,
+    "LocationName" : "Fresno - IRS (CA)",
+    "LocationCode" : "Fresno - IRS (CA)"
+  }, {
+    "LocationId" : 300000018400046,
+    "LocationName" : "Front Royal (VA)",
+    "LocationCode" : "Front Royal (VA)"
+  }, {
+    "LocationId" : 300000020205170,
+    "LocationName" : "Ft Cavazos - Army Medical Center (TX)",
+    "LocationCode" : "Ft Cavazos - Army Medical Center (TX)"
+  }, {
+    "LocationId" : 300000020205185,
+    "LocationName" : "Ft Cavazos - WRAIR/MRSN (TX)",
+    "LocationCode" : "Ft Cavazos - WRAIR/MRSN (TX)"
+  }, {
+    "LocationId" : 300000018397751,
+    "LocationName" : "Ft Drum - Guthrie Ambulatory (NY)",
+    "LocationCode" : "Ft Drum - Guthrie Ambulatory (NY)"
+  }, {
+    "LocationId" : 300000018399463,
+    "LocationName" : "Ft Leavenworth - Fort Leavenworth (KS)",
+    "LocationCode" : "Ft Leavenworth - Fort Leavenworth (KS)"
+  }, {
+    "LocationId" : 300000018381625,
+    "LocationName" : "Ft Riley (KS)",
+    "LocationCode" : "Ft Riley (KS)"
+  }, {
+    "LocationId" : 300000149195162,
+    "LocationName" : "Ft. Belvoir - TREX (VA)",
+    "LocationCode" : "Ft. Belvoir - TREX (VA)"
+  }, {
+    "LocationId" : 300000149200346,
+    "LocationName" : "Ft. Bliss - TREX (TX)",
+    "LocationCode" : "Ft. Bliss - TREX (TX)"
+  }, {
+    "LocationId" : 300000149194524,
+    "LocationName" : "Ft. Bragg - TREX (NC)",
+    "LocationCode" : "Ft. Bragg - TREX (NC)"
+  }, {
+    "LocationId" : 300000149200648,
+    "LocationName" : "Ft. Campbell - TREX (KY)",
+    "LocationCode" : "Ft. Campbell - TREX (KY)"
+  }, {
+    "LocationId" : 300000149223323,
+    "LocationName" : "Ft. Carson - TREX (CO)",
+    "LocationCode" : "Ft. Carson - TREX (CO)"
+  }, {
+    "LocationId" : 300000149224709,
+    "LocationName" : "Ft. Drum - TREX (NY)",
+    "LocationCode" : "Ft. Drum - TREX (NY)"
+  }, {
+    "LocationId" : 300000149193022,
+    "LocationName" : "Ft. Gordon - TREX (GA)",
+    "LocationCode" : "Ft. Gordon - TREX (GA)"
+  }, {
+    "LocationId" : 300000149192830,
+    "LocationName" : "Ft. Hood - TREX (TX)",
+    "LocationCode" : "Ft. Hood - TREX (TX)"
+  }, {
+    "LocationId" : 300000149200766,
+    "LocationName" : "Ft. Huachuca - TREX (AZ)",
+    "LocationCode" : "Ft. Huachuca - TREX (AZ)"
+  }, {
+    "LocationId" : 300000149199988,
+    "LocationName" : "Ft. Meade - TREX (MD)",
+    "LocationCode" : "Ft. Meade - TREX (MD)"
+  }, {
+    "LocationId" : 300000149195799,
+    "LocationName" : "Ft. Polk - TREX (LA)",
+    "LocationCode" : "Ft. Polk - TREX (LA)"
+  }, {
+    "LocationId" : 300000149225554,
+    "LocationName" : "Ft. Riley - TREX (KS)",
+    "LocationCode" : "Ft. Riley - TREX (KS)"
+  }, {
+    "LocationId" : 300000149213962,
+    "LocationName" : "Ft. Sam Houston - TREX (TX)",
+    "LocationCode" : "Ft. Sam Houston - TREX (TX)"
+  }, {
+    "LocationId" : 300000149197738,
+    "LocationName" : "Ft. Stewart - TREX (GA)",
+    "LocationCode" : "Ft. Stewart - TREX (GA)"
+  }, {
+    "LocationId" : 300000018379891,
+    "LocationName" : "Gainesville (FL)",
+    "LocationCode" : "Gainesville (FL)"
+  }, {
+    "LocationId" : 300000018398026,
+    "LocationName" : "Gaithersburg (MD)",
+    "LocationCode" : "Gaithersburg (MD)"
+  }, {
+    "LocationId" : 300000018397807,
+    "LocationName" : "Gallup (NM)",
+    "LocationCode" : "Gallup (NM)"
+  }, {
+    "LocationId" : 300000018381374,
+    "LocationName" : "Garmisch U.S. Army Garrison WIC Overseas - Germany",
+    "LocationCode" : "Garmisch U.S. Army Garrison WIC Overseas - Germany"
+  }, {
+    "LocationId" : 300000215534997,
+    "LocationName" : "Goodfellow - DHA (TX)",
+    "LocationCode" : "Goodfellow - DHA (TX)"
+  }, {
+    "LocationId" : 300000018399354,
+    "LocationName" : "Grafenwoehr WIC Overseas - Germany",
+    "LocationCode" : "Grafenwoehr WIC Overseas - Germany"
+  }, {
+    "LocationId" : 300000149187579,
+    "LocationName" : "Grafenwoehr, Germany - TREX",
+    "LocationCode" : "Grafenwoehr, Germany - TREX"
+  }, {
+    "LocationId" : 300000018401922,
+    "LocationName" : "Grand Forks AFB",
+    "LocationCode" : "Grand Forks AFB"
+  }, {
+    "LocationId" : 300000215534985,
+    "LocationName" : "Grand Forks AFB - DHA (ND)",
+    "LocationCode" : "Grand Forks AFB - DHA (ND)"
+  }, {
+    "LocationId" : 300000018397694,
+    "LocationName" : "Greene - USACE",
+    "LocationCode" : "Greene - USACE"
+  }, {
+    "LocationId" : 300000018398262,
+    "LocationName" : "Grove Casino (OK)",
+    "LocationCode" : "Grove Casino (OK)"
+  }, {
+    "LocationId" : 300000018381861,
+    "LocationName" : "Guantanamo Bay WIC Overseas - Cuba",
+    "LocationCode" : "Guantanamo Bay WIC Overseas - Cuba"
+  }, {
+    "LocationId" : 300000018401775,
+    "LocationName" : "Guaynabo (PR)",
+    "LocationCode" : "Guaynabo (PR)"
+  }, {
+    "LocationId" : 300000018401100,
+    "LocationName" : "Guaynabo - FEMA",
+    "LocationCode" : "Guaynabo - FEMA"
+  }, {
+    "LocationId" : 300000018401357,
+    "LocationName" : "Guaynabo - USDOJ/DEA",
+    "LocationCode" : "Guaynabo - USDOJ/DEA"
+  }, {
+    "LocationId" : 300000018401397,
+    "LocationName" : "Guaynabo - USGS",
+    "LocationCode" : "Guaynabo - USGS"
+  }, {
+    "LocationId" : 300000018402062,
+    "LocationName" : "Gulfport (MS)",
+    "LocationCode" : "Gulfport (MS)"
+  }, {
+    "LocationId" : 300000018395710,
+    "LocationName" : "Gunpowder - AFHSB (MD)",
+    "LocationCode" : "Gunpowder - AFHSB (MD)"
+  }, {
+    "LocationId" : 300000018398033,
+    "LocationName" : "Gunpowder - APG",
+    "LocationCode" : "Gunpowder - APG"
+  }, {
+    "LocationId" : 300000018381178,
+    "LocationName" : "Hammond - US Customs and Border Protection (CRP) (LA)",
+    "LocationCode" : "Hammond - US Customs and Border Protection (CRP) (LA)"
+  }, {
+    "LocationId" : 300000018397647,
+    "LocationName" : "Hampstead",
+    "LocationCode" : "Hampstead"
+  }, {
+    "LocationId" : 300000129531124,
+    "LocationName" : "Hampton (VA)",
+    "LocationCode" : "Hampton (VA)"
+  }, {
+    "LocationId" : 300000018400256,
+    "LocationName" : "Hampton - Langley Eustis Joint Base (VA)",
+    "LocationCode" : "Hampton - Langley Eustis Joint Base (VA)"
+  }, {
+    "LocationId" : 300000018400158,
+    "LocationName" : "Hampton - Langley US DOD (VA)",
+    "LocationCode" : "Hampton - Langley US DOD (VA)"
+  }, {
+    "LocationId" : 300000018400074,
+    "LocationName" : "Hampton Civil Engineer Squadron",
+    "LocationCode" : "Hampton Civil Engineer Squadron"
+  }, {
+    "LocationId" : 300000018395865,
+    "LocationName" : "Hanover - DCSA - Preting (MD)",
+    "LocationCode" : "Hanover - DCSA - Preting (MD)"
+  }, {
+    "LocationId" : 300000215535178,
+    "LocationName" : "Hanscom AFB - DHA (MA)",
+    "LocationCode" : "Hanscom AFB - DHA (MA)"
+  }, {
+    "LocationId" : 300000018399634,
+    "LocationName" : "Harlingen - US Customs and Border Protection (TX)",
+    "LocationCode" : "Harlingen - US Customs and Border Protection (TX)"
+  }, {
+    "LocationId" : 300000018399940,
+    "LocationName" : "Harpers Ferry (WV)",
+    "LocationCode" : "Harpers Ferry (WV)"
+  }, {
+    "LocationId" : 300000018395652,
+    "LocationName" : "Harrison- US Customs and Border Protection (CRP) (MI)",
+    "LocationCode" : "Harrison- US Customs and Border Protection (CRP) (MI)"
+  }, {
+    "LocationId" : 300000018400507,
+    "LocationName" : "Harrisonburg - SERCO-PTO",
+    "LocationCode" : "Harrisonburg - SERCO-PTO"
+  }, {
+    "LocationId" : 300000157838412,
+    "LocationName" : "Harry S Truman Building (Main State) - (DC)",
+    "LocationCode" : "Harry S Truman Building (Main State) - (DC)"
+  }, {
+    "LocationId" : 300000018397556,
+    "LocationName" : "Havelock - Marine Corps (NC)",
+    "LocationCode" : "Havelock - Marine Corps (NC)"
+  }, {
+    "LocationId" : 300000018402133,
+    "LocationName" : "Havelock - Navy (NC)",
+    "LocationCode" : "Havelock - Navy (NC)"
+  }, {
+    "LocationId" : 300000018402034,
+    "LocationName" : "Helena - FWS",
+    "LocationCode" : "Helena - FWS"
+  }, {
+    "LocationId" : 300000017747810,
+    "LocationName" : "Herndon - AOC (NPS) (VA)",
+    "LocationCode" : "Herndon - AOC (NPS) (VA)"
+  }, {
+    "LocationId" : 300000018400326,
+    "LocationName" : "Herndon - DCSA - Preting (VA)",
+    "LocationCode" : "Herndon - DCSA - Preting (VA)"
+  }, {
+    "LocationId" : 300000018400228,
+    "LocationName" : "Herndon - DoL",
+    "LocationCode" : "Herndon - DoL"
+  }, {
+    "LocationId" : 300000017747806,
+    "LocationName" : "Highgate Center- US Customs and Border Protection (CRP) (VT)",
+    "LocationCode" : "Highgate Center- US Customs and Border Protection (CRP) (VT)"
+  }, {
+    "LocationId" : 300000215535054,
+    "LocationName" : "Hill AFB - DHA (UT)",
+    "LocationCode" : "Hill AFB - DHA (UT)"
+  }, {
+    "LocationId" : 300000018401885,
+    "LocationName" : "Hill AFB - USAF (UT)",
+    "LocationCode" : "Hill AFB - USAF (UT)"
+  }, {
+    "LocationId" : 300000018397234,
+    "LocationName" : "Historical Conversion Location (OK)",
+    "LocationCode" : "Historical Conversion Location (OK)"
+  }, {
+    "LocationId" : 300000018399383,
+    "LocationName" : "Hohenfels WIC Overseas - Germany",
+    "LocationCode" : "Hohenfels WIC Overseas - Germany"
+  }, {
+    "LocationId" : 300000215535048,
+    "LocationName" : "Holloman - DHA (NM)",
+    "LocationCode" : "Holloman - DHA (NM)"
+  }, {
+    "LocationId" : 300000018401999,
+    "LocationName" : "Holloman Air Force Base (NM)",
+    "LocationCode" : "Holloman Air Force Base (NM)"
+  }, {
+    "LocationId" : 300000018402069,
+    "LocationName" : "Holtsville - IRS DUT (NY)",
+    "LocationCode" : "Holtsville - IRS DUT (NY)"
+  }, {
+    "LocationId" : 300000018397213,
+    "LocationName" : "Homestead (FL)",
+    "LocationCode" : "Homestead (FL)"
+  } ],
+  "count" : 500,
+  "hasMore" : true,
+  "limit" : 500,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEDictionaries/1/lov/profileLocations",
+    "name" : "profileLocations",
+    "kind" : "collection"
+  } ]
+}

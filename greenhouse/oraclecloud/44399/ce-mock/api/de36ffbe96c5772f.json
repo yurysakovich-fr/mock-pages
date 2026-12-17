@@ -1,0 +1,37 @@
+{
+  "items" : [ {
+    "LookupCode" : "A",
+    "Meaning" : "Active"
+  }, {
+    "LookupCode" : "E",
+    "Meaning" : "Expired"
+  }, {
+    "LookupCode" : "ITEM_NOT_FOUND",
+    "Meaning" : "Item Not Found"
+  }, {
+    "LookupCode" : "PENDING_VERIFICATION",
+    "Meaning" : "Pending Verification"
+  }, {
+    "LookupCode" : "R",
+    "Meaning" : "Renewal in Progress"
+  }, {
+    "LookupCode" : "REVOKED",
+    "Meaning" : "Revoked"
+  }, {
+    "LookupCode" : "SUSPENDED",
+    "Meaning" : "Suspended"
+  }, {
+    "LookupCode" : "VALID",
+    "Meaning" : "Valid"
+  } ],
+  "count" : 8,
+  "hasMore" : false,
+  "limit" : 500,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEDictionaries/1/lov/genericHcmLookups",
+    "name" : "genericHcmLookups",
+    "kind" : "collection"
+  } ]
+}

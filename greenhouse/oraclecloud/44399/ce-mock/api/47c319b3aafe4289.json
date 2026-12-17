@@ -1,0 +1,688 @@
+{
+  "items" : [ {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "NatTravelFlag",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : false,
+    "ReadOnlyFlag" : false,
+    "Type" : "STRING",
+    "MaximumLength" : 30,
+    "DisplaySequence" : 1,
+    "Prompt" : "Travel Domestically",
+    "DefaultValue" : null,
+    "Dictionary" : "recruitingCEDictionaries/1/lov/genericHcmLookups?finder=findByLookupType;LookupType=YES_NO",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000000D4E617454726176656C466C6167000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000000D4E617454726176656C466C6167000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "NatTravelFrequency",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "STRING",
+    "MaximumLength" : 30,
+    "DisplaySequence" : 2,
+    "Prompt" : "Domestic Travel Frequency",
+    "DefaultValue" : null,
+    "Dictionary" : "recruitingCEDictionaries/1/lov/genericHcmLookups?finder=findByLookupType;LookupType=HRT_TRAVEL_FREQUENCY",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED000577080000000000000075000000124E617454726176656C4672657175656E6379000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED000577080000000000000075000000124E617454726176656C4672657175656E6379000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "IntlTravelFlag",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "STRING",
+    "MaximumLength" : 30,
+    "DisplaySequence" : 3,
+    "Prompt" : "Travel Internationally",
+    "DefaultValue" : null,
+    "Dictionary" : "recruitingCEDictionaries/1/lov/genericHcmLookups?finder=findByLookupType;LookupType=YES_NO",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000000E496E746C54726176656C466C6167000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000000E496E746C54726176656C466C6167000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "IntlTravelFrequency",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "STRING",
+    "MaximumLength" : 30,
+    "DisplaySequence" : 4,
+    "Prompt" : "International Travel Frequency",
+    "DefaultValue" : null,
+    "Dictionary" : "recruitingCEDictionaries/1/lov/genericHcmLookups?finder=findByLookupType;LookupType=HRT_TRAVEL_FREQUENCY",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED00057708000000000000007500000013496E746C54726176656C4672657175656E6379000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED00057708000000000000007500000013496E746C54726176656C4672657175656E6379000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "RelocateFlag",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : false,
+    "ReadOnlyFlag" : false,
+    "Type" : "STRING",
+    "MaximumLength" : 30,
+    "DisplaySequence" : 5,
+    "Prompt" : "Willing to Relocate",
+    "DefaultValue" : null,
+    "Dictionary" : "recruitingCEDictionaries/1/lov/genericHcmLookups?finder=findByLookupType;LookupType=YES_NO",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000000C52656C6F63617465466C6167000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000000C52656C6F63617465466C6167000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "AllLocationsFlag",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "STRING",
+    "MaximumLength" : 30,
+    "DisplaySequence" : 6,
+    "Prompt" : "All Locations",
+    "DefaultValue" : null,
+    "Dictionary" : "recruitingCEDictionaries/1/lov/genericHcmLookups?finder=findByLookupType;LookupType=YES_NO",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED00057708000000000000007500000010416C6C4C6F636174696F6E73466C6167000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED00057708000000000000007500000010416C6C4C6F636174696F6E73466C6167000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "PreferredLocationId1",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "NUMBER",
+    "MaximumLength" : null,
+    "DisplaySequence" : 7,
+    "Prompt" : "First Preferred Location",
+    "DefaultValue" : null,
+    "Dictionary" : "recruitingCEDictionaries/1/lov/profileLocations",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED000577080000000000000075000000145072656665727265644C6F636174696F6E496431000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED000577080000000000000075000000145072656665727265644C6F636174696F6E496431000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "PreferredLocationId2",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "NUMBER",
+    "MaximumLength" : null,
+    "DisplaySequence" : 8,
+    "Prompt" : "Second Preferred Location",
+    "DefaultValue" : null,
+    "Dictionary" : "recruitingCEDictionaries/1/lov/profileLocations",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED000577080000000000000075000000145072656665727265644C6F636174696F6E496432000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED000577080000000000000075000000145072656665727265644C6F636174696F6E496432000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "PreferredLocationId3",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "NUMBER",
+    "MaximumLength" : null,
+    "DisplaySequence" : 9,
+    "Prompt" : "Third Preferred Location",
+    "DefaultValue" : null,
+    "Dictionary" : "recruitingCEDictionaries/1/lov/profileLocations",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED000577080000000000000075000000145072656665727265644C6F636174696F6E496433000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED000577080000000000000075000000145072656665727265644C6F636174696F6E496433000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "PreferredLocationId4",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "NUMBER",
+    "MaximumLength" : null,
+    "DisplaySequence" : 10,
+    "Prompt" : "Fourth Preferred Location",
+    "DefaultValue" : null,
+    "Dictionary" : "recruitingCEDictionaries/1/lov/profileLocations",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED000577080000000000000075000000145072656665727265644C6F636174696F6E496434000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED000577080000000000000075000000145072656665727265644C6F636174696F6E496434000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "ExcludedLocationId1",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "NUMBER",
+    "MaximumLength" : null,
+    "DisplaySequence" : 11,
+    "Prompt" : "First Excluded Location",
+    "DefaultValue" : null,
+    "Dictionary" : "recruitingCEDictionaries/1/lov/profileLocations",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED000577080000000000000075000000134578636C756465644C6F636174696F6E496431000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED000577080000000000000075000000134578636C756465644C6F636174696F6E496431000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "ExcludedLocationId2",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "NUMBER",
+    "MaximumLength" : null,
+    "DisplaySequence" : 12,
+    "Prompt" : "Second Excluded Location",
+    "DefaultValue" : null,
+    "Dictionary" : "recruitingCEDictionaries/1/lov/profileLocations",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED000577080000000000000075000000134578636C756465644C6F636174696F6E496432000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED000577080000000000000075000000134578636C756465644C6F636174696F6E496432000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "ExcludedLocationId3",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "NUMBER",
+    "MaximumLength" : null,
+    "DisplaySequence" : 13,
+    "Prompt" : "Third Excluded Location",
+    "DefaultValue" : null,
+    "Dictionary" : "recruitingCEDictionaries/1/lov/profileLocations",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED000577080000000000000075000000134578636C756465644C6F636174696F6E496433000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED000577080000000000000075000000134578636C756465644C6F636174696F6E496433000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "ExcludedLocationId4",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "NUMBER",
+    "MaximumLength" : null,
+    "DisplaySequence" : 14,
+    "Prompt" : "Fourth Excluded Location",
+    "DefaultValue" : null,
+    "Dictionary" : "recruitingCEDictionaries/1/lov/profileLocations",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED000577080000000000000075000000134578636C756465644C6F636174696F6E496434000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED000577080000000000000075000000134578636C756465644C6F636174696F6E496434000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "RelocateDuration",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "NUMBER",
+    "MaximumLength" : null,
+    "DisplaySequence" : 23,
+    "Prompt" : "Length of Willing to Relocate",
+    "DefaultValue" : null,
+    "Dictionary" : null,
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000001052656C6F636174654475726174696F6E000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000001052656C6F636174654475726174696F6E000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "RelocationReason",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "STRING",
+    "MaximumLength" : 240,
+    "DisplaySequence" : 24,
+    "Prompt" : "Relocation Reason",
+    "DefaultValue" : null,
+    "Dictionary" : null,
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000001052656C6F636174696F6E526561736F6E000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000001052656C6F636174696F6E526561736F6E000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "Comments",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "CLOB",
+    "MaximumLength" : null,
+    "DisplaySequence" : 25,
+    "Prompt" : "Comments",
+    "DefaultValue" : null,
+    "Dictionary" : null,
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED00057708000000000000007500000008436F6D6D656E7473000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED00057708000000000000007500000008436F6D6D656E7473000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "TempAssignFlag",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "STRING",
+    "MaximumLength" : 30,
+    "DisplaySequence" : 26,
+    "Prompt" : "Consider Temporary Assignment",
+    "DefaultValue" : null,
+    "Dictionary" : "recruitingCEDictionaries/1/lov/genericHcmLookups?finder=findByLookupType;LookupType=YES_NO",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000000E54656D7041737369676E466C6167000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000000E54656D7041737369676E466C6167000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "PartAssignFlag",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "STRING",
+    "MaximumLength" : 30,
+    "DisplaySequence" : 27,
+    "Prompt" : "Consider Part Time Work",
+    "DefaultValue" : null,
+    "Dictionary" : "recruitingCEDictionaries/1/lov/genericHcmLookups?finder=findByLookupType;LookupType=YES_NO",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000000E5061727441737369676E466C6167000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000000E5061727441737369676E466C6167000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "FlexibleWorkFlag",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "STRING",
+    "MaximumLength" : 30,
+    "DisplaySequence" : 28,
+    "Prompt" : "Work a Flexible Schedule",
+    "DefaultValue" : null,
+    "Dictionary" : "recruitingCEDictionaries/1/lov/genericHcmLookups?finder=findByLookupType;LookupType=YES_NO",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED00057708000000000000007500000010466C657869626C65576F726B466C6167000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED00057708000000000000007500000010466C657869626C65576F726B466C6167000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "MinimumPay",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : false,
+    "ReadOnlyFlag" : false,
+    "Type" : "NUMBER",
+    "MaximumLength" : null,
+    "DisplaySequence" : 29,
+    "Prompt" : "Minimum Pay",
+    "DefaultValue" : null,
+    "Dictionary" : null,
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000000A4D696E696D756D506179000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000000A4D696E696D756D506179000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "CurrencyCode",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "STRING",
+    "MaximumLength" : 30,
+    "DisplaySequence" : 30,
+    "Prompt" : "Currency Code",
+    "DefaultValue" : "USD",
+    "Dictionary" : "recruitingCEDictionaries/1/lov/profileCurrencies",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000000C43757272656E6379436F6465000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000000C43757272656E6379436F6465000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "PayFrequency",
+    "KeyFlag" : false,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "STRING",
+    "MaximumLength" : 30,
+    "DisplaySequence" : 31,
+    "Prompt" : "Pay Frequency",
+    "DefaultValue" : "Y",
+    "Dictionary" : "recruitingCEDictionaries/1/lov/genericHcmLookups?finder=findByLookupType;LookupType=HRT_PAY_FREQUENCY",
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000000C5061794672657175656E6379000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000000C5061794672657175656E6379000000014E",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "SectionId",
+    "KeyFlag" : true,
+    "RequiredFlag" : true,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "NUMBER",
+    "MaximumLength" : null,
+    "DisplaySequence" : -1,
+    "Prompt" : "SectionId",
+    "DefaultValue" : "300000030352029",
+    "Dictionary" : null,
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000000953656374696F6E49640000000159",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED0005770800000000000000750000000953656374696F6E49640000000159",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "SectionId" : 300000030352029,
+    "ContentTypeId" : 117,
+    "AttributeName" : "WorkPreferenceId",
+    "KeyFlag" : true,
+    "RequiredFlag" : false,
+    "UIHiddenFlag" : true,
+    "ReadOnlyFlag" : true,
+    "Type" : "NUMBER",
+    "MaximumLength" : null,
+    "DisplaySequence" : -1,
+    "Prompt" : "WorkPreferenceId",
+    "DefaultValue" : null,
+    "Dictionary" : null,
+    "FlowVersionId" : "300000030281034",
+    "ContentValueSetId" : null,
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED00057708000000000000007500000010576F726B507265666572656E636549640000000159",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata/00040000000EACED00057708000110D9333DE29D0000000EACED00057708000000000000007500000010576F726B507265666572656E636549640000000159",
+      "name" : "recruitingCECandidateProfileBlocksMetadata",
+      "kind" : "item"
+    } ]
+  } ],
+  "count" : 25,
+  "hasMore" : false,
+  "limit" : 499,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCECandidateProfileBlocksMetadata",
+    "name" : "recruitingCECandidateProfileBlocksMetadata",
+    "kind" : "collection"
+  } ]
+}

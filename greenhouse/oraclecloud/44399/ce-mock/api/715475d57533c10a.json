@@ -1,0 +1,177 @@
+{
+  "items" : [ {
+    "PrimaryKey" : 300000360674949,
+    "FlowId" : 300000030280977,
+    "FlowCode" : "CNB_JOB_APP",
+    "FlowTypeCode" : "ORA_EXTERNAL",
+    "FlowVersionId" : 300000030281034,
+    "FlowName" : "CFED - Standard Application",
+    "FlowVersionName" : "CNB Job Application Flow 6",
+    "SingleClickApplyFlag" : false,
+    "LegalEnabledFlag" : true,
+    "EsignEnabledFlag" : true,
+    "OptinEnabledFlag" : true,
+    "QuickApplyEnabledFlag" : false,
+    "LegalDescriptionVersionId" : null,
+    "EsignDescriptionVersionId" : null,
+    "OptinDescriptionVersionId" : null,
+    "EventNumber" : null,
+    "LegalDescriptionStr" : "",
+    "EsignDescriptionStr" : "",
+    "OptinDescriptionStr" : "",
+    "RequisitionNumber" : null,
+    "ProfileVersion" : "V2",
+    "sections" : [ {
+      "SectionSequence" : 1,
+      "SectionName" : "Personal Info",
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949/child/sections/00030000000EACED00057708000110D9333CCD960000000EACED00057708000110D9333CCD96000000025553",
+        "name" : "sections",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949/child/sections/00030000000EACED00057708000110D9333CCD960000000EACED00057708000110D9333CCD96000000025553",
+        "name" : "sections",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949",
+        "name" : "recruitingCEApplyFlows",
+        "kind" : "item"
+      }, {
+        "rel" : "child",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949/child/sections/00030000000EACED00057708000110D9333CCD960000000EACED00057708000110D9333CCD96000000025553/child/pages",
+        "name" : "pages",
+        "kind" : "collection"
+      } ]
+    }, {
+      "SectionSequence" : 2,
+      "SectionName" : "Education and Experience",
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949/child/sections/00030000000EACED00057708000110D9333CCD970000000EACED00057708000110D9333CCD97000000025553",
+        "name" : "sections",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949/child/sections/00030000000EACED00057708000110D9333CCD970000000EACED00057708000110D9333CCD97000000025553",
+        "name" : "sections",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949",
+        "name" : "recruitingCEApplyFlows",
+        "kind" : "item"
+      }, {
+        "rel" : "child",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949/child/sections/00030000000EACED00057708000110D9333CCD970000000EACED00057708000110D9333CCD97000000025553/child/pages",
+        "name" : "pages",
+        "kind" : "collection"
+      } ]
+    }, {
+      "SectionSequence" : 3,
+      "SectionName" : "Job Application Questions",
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949/child/sections/00030000000EACED00057708000110D9333CCD980000000EACED00057708000110D9333CCD98000000025553",
+        "name" : "sections",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949/child/sections/00030000000EACED00057708000110D9333CCD980000000EACED00057708000110D9333CCD98000000025553",
+        "name" : "sections",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949",
+        "name" : "recruitingCEApplyFlows",
+        "kind" : "item"
+      }, {
+        "rel" : "child",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949/child/sections/00030000000EACED00057708000110D9333CCD980000000EACED00057708000110D9333CCD98000000025553/child/pages",
+        "name" : "pages",
+        "kind" : "collection"
+      } ]
+    }, {
+      "SectionSequence" : 4,
+      "SectionName" : "More About You",
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949/child/sections/00030000000EACED00057708000110D9333CCD990000000EACED00057708000110D9333CCD99000000025553",
+        "name" : "sections",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949/child/sections/00030000000EACED00057708000110D9333CCD990000000EACED00057708000110D9333CCD99000000025553",
+        "name" : "sections",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949",
+        "name" : "recruitingCEApplyFlows",
+        "kind" : "item"
+      }, {
+        "rel" : "child",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949/child/sections/00030000000EACED00057708000110D9333CCD990000000EACED00057708000110D9333CCD99000000025553/child/pages",
+        "name" : "pages",
+        "kind" : "collection"
+      } ]
+    }, {
+      "SectionSequence" : 5,
+      "SectionName" : "Summary",
+      "links" : [ {
+        "rel" : "self",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949/child/sections/00030000000EACED00057708000110D9333CCD9A0000000EACED00057708000110D9333CCD9A000000025553",
+        "name" : "sections",
+        "kind" : "item"
+      }, {
+        "rel" : "canonical",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949/child/sections/00030000000EACED00057708000110D9333CCD9A0000000EACED00057708000110D9333CCD9A000000025553",
+        "name" : "sections",
+        "kind" : "item"
+      }, {
+        "rel" : "parent",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949",
+        "name" : "recruitingCEApplyFlows",
+        "kind" : "item"
+      }, {
+        "rel" : "child",
+        "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949/child/sections/00030000000EACED00057708000110D9333CCD9A0000000EACED00057708000110D9333CCD9A000000025553/child/pages",
+        "name" : "pages",
+        "kind" : "collection"
+      } ]
+    } ],
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949",
+      "name" : "recruitingCEApplyFlows",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949",
+      "name" : "recruitingCEApplyFlows",
+      "kind" : "item"
+    }, {
+      "rel" : "child",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949/child/requisitionFlexFields",
+      "name" : "requisitionFlexFields",
+      "kind" : "collection"
+    }, {
+      "rel" : "child",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows/300000360674949/child/sections",
+      "name" : "sections",
+      "kind" : "collection"
+    } ]
+  } ],
+  "count" : 1,
+  "hasMore" : false,
+  "limit" : 25,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows",
+    "name" : "recruitingCEApplyFlows",
+    "kind" : "collection"
+  } ]
+}

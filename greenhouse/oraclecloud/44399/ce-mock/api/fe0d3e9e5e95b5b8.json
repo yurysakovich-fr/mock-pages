@@ -1,0 +1,1017 @@
+{
+  "items" : [ {
+    "TerritoryCode" : "MS",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Montserrat"
+  }, {
+    "TerritoryCode" : "MP",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Northern Mariana Islands"
+  }, {
+    "TerritoryCode" : "PR",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Puerto Rico"
+  }, {
+    "TerritoryCode" : "KN",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Saint Kitts and Nevis"
+  }, {
+    "TerritoryCode" : "LC",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Saint Lucia"
+  }, {
+    "TerritoryCode" : "VC",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Saint Vincent and the Grenadines"
+  }, {
+    "TerritoryCode" : "TT",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Trinidad and Tobago"
+  }, {
+    "TerritoryCode" : "TC",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Turks and Caicos Islands"
+  }, {
+    "TerritoryCode" : "US",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "United States"
+  }, {
+    "TerritoryCode" : "UM",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "United States Minor Outlying Islands"
+  }, {
+    "TerritoryCode" : "VG",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Virgin Islands, British"
+  }, {
+    "TerritoryCode" : "VI",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Virgin Islands, U.S."
+  }, {
+    "TerritoryCode" : "AS",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "American Samoa"
+  }, {
+    "TerritoryCode" : "AI",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Anguilla"
+  }, {
+    "TerritoryCode" : "AG",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Antigua and Barbuda"
+  }, {
+    "TerritoryCode" : "BS",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Bahamas"
+  }, {
+    "TerritoryCode" : "BB",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Barbados"
+  }, {
+    "TerritoryCode" : "BM",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Bermuda"
+  }, {
+    "TerritoryCode" : "CA",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Canada"
+  }, {
+    "TerritoryCode" : "KY",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Cayman Islands"
+  }, {
+    "TerritoryCode" : "DM",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Dominica"
+  }, {
+    "TerritoryCode" : "DO",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Dominican Republic"
+  }, {
+    "TerritoryCode" : "GD",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Grenada"
+  }, {
+    "TerritoryCode" : "GU",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Guam"
+  }, {
+    "TerritoryCode" : "JM",
+    "PhoneCountryCode" : "1",
+    "TerritoryShortName" : "Jamaica"
+  }, {
+    "TerritoryCode" : "EG",
+    "PhoneCountryCode" : "20",
+    "TerritoryShortName" : "Egypt"
+  }, {
+    "TerritoryCode" : "SS",
+    "PhoneCountryCode" : "211",
+    "TerritoryShortName" : "South Sudan"
+  }, {
+    "TerritoryCode" : "MA",
+    "PhoneCountryCode" : "212",
+    "TerritoryShortName" : "Morocco"
+  }, {
+    "TerritoryCode" : "EH",
+    "PhoneCountryCode" : "212",
+    "TerritoryShortName" : "Western Sahara"
+  }, {
+    "TerritoryCode" : "DZ",
+    "PhoneCountryCode" : "213",
+    "TerritoryShortName" : "Algeria"
+  }, {
+    "TerritoryCode" : "TN",
+    "PhoneCountryCode" : "216",
+    "TerritoryShortName" : "Tunisia"
+  }, {
+    "TerritoryCode" : "LY",
+    "PhoneCountryCode" : "218",
+    "TerritoryShortName" : "Libya"
+  }, {
+    "TerritoryCode" : "GM",
+    "PhoneCountryCode" : "220",
+    "TerritoryShortName" : "Gambia"
+  }, {
+    "TerritoryCode" : "SN",
+    "PhoneCountryCode" : "221",
+    "TerritoryShortName" : "Senegal"
+  }, {
+    "TerritoryCode" : "MR",
+    "PhoneCountryCode" : "222",
+    "TerritoryShortName" : "Mauritania"
+  }, {
+    "TerritoryCode" : "ML",
+    "PhoneCountryCode" : "223",
+    "TerritoryShortName" : "Mali"
+  }, {
+    "TerritoryCode" : "GN",
+    "PhoneCountryCode" : "224",
+    "TerritoryShortName" : "Guinea"
+  }, {
+    "TerritoryCode" : "CI",
+    "PhoneCountryCode" : "225",
+    "TerritoryShortName" : "Cote d'Ivoire"
+  }, {
+    "TerritoryCode" : "BF",
+    "PhoneCountryCode" : "226",
+    "TerritoryShortName" : "Burkina Faso"
+  }, {
+    "TerritoryCode" : "NE",
+    "PhoneCountryCode" : "227",
+    "TerritoryShortName" : "Niger"
+  }, {
+    "TerritoryCode" : "TG",
+    "PhoneCountryCode" : "228",
+    "TerritoryShortName" : "Togo"
+  }, {
+    "TerritoryCode" : "BJ",
+    "PhoneCountryCode" : "229",
+    "TerritoryShortName" : "Benin"
+  }, {
+    "TerritoryCode" : "MU",
+    "PhoneCountryCode" : "230",
+    "TerritoryShortName" : "Mauritius"
+  }, {
+    "TerritoryCode" : "LR",
+    "PhoneCountryCode" : "231",
+    "TerritoryShortName" : "Liberia"
+  }, {
+    "TerritoryCode" : "SL",
+    "PhoneCountryCode" : "232",
+    "TerritoryShortName" : "Sierra Leone"
+  }, {
+    "TerritoryCode" : "GH",
+    "PhoneCountryCode" : "233",
+    "TerritoryShortName" : "Ghana"
+  }, {
+    "TerritoryCode" : "NG",
+    "PhoneCountryCode" : "234",
+    "TerritoryShortName" : "Nigeria"
+  }, {
+    "TerritoryCode" : "TD",
+    "PhoneCountryCode" : "235",
+    "TerritoryShortName" : "Chad"
+  }, {
+    "TerritoryCode" : "CF",
+    "PhoneCountryCode" : "236",
+    "TerritoryShortName" : "Central African Republic"
+  }, {
+    "TerritoryCode" : "CM",
+    "PhoneCountryCode" : "237",
+    "TerritoryShortName" : "Cameroon"
+  }, {
+    "TerritoryCode" : "CV",
+    "PhoneCountryCode" : "238",
+    "TerritoryShortName" : "Cabo Verde"
+  }, {
+    "TerritoryCode" : "ST",
+    "PhoneCountryCode" : "239",
+    "TerritoryShortName" : "Sao Tome and Principe"
+  }, {
+    "TerritoryCode" : "GQ",
+    "PhoneCountryCode" : "240",
+    "TerritoryShortName" : "Equatorial Guinea"
+  }, {
+    "TerritoryCode" : "GA",
+    "PhoneCountryCode" : "241",
+    "TerritoryShortName" : "Gabon"
+  }, {
+    "TerritoryCode" : "CG",
+    "PhoneCountryCode" : "242",
+    "TerritoryShortName" : "Congo-Brazzaville"
+  }, {
+    "TerritoryCode" : "CD",
+    "PhoneCountryCode" : "243",
+    "TerritoryShortName" : "DR Congo-Kinshasa"
+  }, {
+    "TerritoryCode" : "AO",
+    "PhoneCountryCode" : "244",
+    "TerritoryShortName" : "Angola"
+  }, {
+    "TerritoryCode" : "GW",
+    "PhoneCountryCode" : "245",
+    "TerritoryShortName" : "Guinea-Bissau"
+  }, {
+    "TerritoryCode" : "IO",
+    "PhoneCountryCode" : "246",
+    "TerritoryShortName" : "British Indian Ocean Territory"
+  }, {
+    "TerritoryCode" : "SC",
+    "PhoneCountryCode" : "248",
+    "TerritoryShortName" : "Seychelles"
+  }, {
+    "TerritoryCode" : "SD",
+    "PhoneCountryCode" : "249",
+    "TerritoryShortName" : "Sudan"
+  }, {
+    "TerritoryCode" : "RW",
+    "PhoneCountryCode" : "250",
+    "TerritoryShortName" : "Rwanda"
+  }, {
+    "TerritoryCode" : "ET",
+    "PhoneCountryCode" : "251",
+    "TerritoryShortName" : "Ethiopia"
+  }, {
+    "TerritoryCode" : "SO",
+    "PhoneCountryCode" : "252",
+    "TerritoryShortName" : "Somalia"
+  }, {
+    "TerritoryCode" : "DJ",
+    "PhoneCountryCode" : "253",
+    "TerritoryShortName" : "Djibouti"
+  }, {
+    "TerritoryCode" : "KE",
+    "PhoneCountryCode" : "254",
+    "TerritoryShortName" : "Kenya"
+  }, {
+    "TerritoryCode" : "TZ",
+    "PhoneCountryCode" : "255",
+    "TerritoryShortName" : "Tanzania, United Republic of"
+  }, {
+    "TerritoryCode" : "UG",
+    "PhoneCountryCode" : "256",
+    "TerritoryShortName" : "Uganda"
+  }, {
+    "TerritoryCode" : "BI",
+    "PhoneCountryCode" : "257",
+    "TerritoryShortName" : "Burundi"
+  }, {
+    "TerritoryCode" : "MZ",
+    "PhoneCountryCode" : "258",
+    "TerritoryShortName" : "Mozambique"
+  }, {
+    "TerritoryCode" : "ZM",
+    "PhoneCountryCode" : "260",
+    "TerritoryShortName" : "Zambia"
+  }, {
+    "TerritoryCode" : "MG",
+    "PhoneCountryCode" : "261",
+    "TerritoryShortName" : "Madagascar"
+  }, {
+    "TerritoryCode" : "RE",
+    "PhoneCountryCode" : "262",
+    "TerritoryShortName" : "Reunion"
+  }, {
+    "TerritoryCode" : "YT",
+    "PhoneCountryCode" : "262",
+    "TerritoryShortName" : "Mayotte"
+  }, {
+    "TerritoryCode" : "TF",
+    "PhoneCountryCode" : "262",
+    "TerritoryShortName" : "French Southern Territories"
+  }, {
+    "TerritoryCode" : "ZW",
+    "PhoneCountryCode" : "263",
+    "TerritoryShortName" : "Zimbabwe"
+  }, {
+    "TerritoryCode" : "NA",
+    "PhoneCountryCode" : "264",
+    "TerritoryShortName" : "Namibia"
+  }, {
+    "TerritoryCode" : "MW",
+    "PhoneCountryCode" : "265",
+    "TerritoryShortName" : "Malawi"
+  }, {
+    "TerritoryCode" : "LS",
+    "PhoneCountryCode" : "266",
+    "TerritoryShortName" : "Lesotho"
+  }, {
+    "TerritoryCode" : "BW",
+    "PhoneCountryCode" : "267",
+    "TerritoryShortName" : "Botswana"
+  }, {
+    "TerritoryCode" : "SZ",
+    "PhoneCountryCode" : "268",
+    "TerritoryShortName" : "Eswatini"
+  }, {
+    "TerritoryCode" : "KM",
+    "PhoneCountryCode" : "269",
+    "TerritoryShortName" : "Comoros"
+  }, {
+    "TerritoryCode" : "ZA",
+    "PhoneCountryCode" : "27",
+    "TerritoryShortName" : "South Africa"
+  }, {
+    "TerritoryCode" : "SH",
+    "PhoneCountryCode" : "290",
+    "TerritoryShortName" : "Saint Helena, Ascension and Tristan da Cunha"
+  }, {
+    "TerritoryCode" : "ER",
+    "PhoneCountryCode" : "291",
+    "TerritoryShortName" : "Eritrea"
+  }, {
+    "TerritoryCode" : "AW",
+    "PhoneCountryCode" : "297",
+    "TerritoryShortName" : "Aruba"
+  }, {
+    "TerritoryCode" : "FO",
+    "PhoneCountryCode" : "298",
+    "TerritoryShortName" : "Faroe Islands"
+  }, {
+    "TerritoryCode" : "GL",
+    "PhoneCountryCode" : "299",
+    "TerritoryShortName" : "Greenland"
+  }, {
+    "TerritoryCode" : "GR",
+    "PhoneCountryCode" : "30",
+    "TerritoryShortName" : "Greece"
+  }, {
+    "TerritoryCode" : "NL",
+    "PhoneCountryCode" : "31",
+    "TerritoryShortName" : "Netherlands"
+  }, {
+    "TerritoryCode" : "BE",
+    "PhoneCountryCode" : "32",
+    "TerritoryShortName" : "Belgium"
+  }, {
+    "TerritoryCode" : "FR",
+    "PhoneCountryCode" : "33",
+    "TerritoryShortName" : "France"
+  }, {
+    "TerritoryCode" : "ES",
+    "PhoneCountryCode" : "34",
+    "TerritoryShortName" : "Spain"
+  }, {
+    "TerritoryCode" : "GI",
+    "PhoneCountryCode" : "350",
+    "TerritoryShortName" : "Gibraltar"
+  }, {
+    "TerritoryCode" : "PT",
+    "PhoneCountryCode" : "351",
+    "TerritoryShortName" : "Portugal"
+  }, {
+    "TerritoryCode" : "LU",
+    "PhoneCountryCode" : "352",
+    "TerritoryShortName" : "Luxembourg"
+  }, {
+    "TerritoryCode" : "IE",
+    "PhoneCountryCode" : "353",
+    "TerritoryShortName" : "Ireland"
+  }, {
+    "TerritoryCode" : "IS",
+    "PhoneCountryCode" : "354",
+    "TerritoryShortName" : "Iceland"
+  }, {
+    "TerritoryCode" : "AL",
+    "PhoneCountryCode" : "355",
+    "TerritoryShortName" : "Albania"
+  }, {
+    "TerritoryCode" : "MT",
+    "PhoneCountryCode" : "356",
+    "TerritoryShortName" : "Malta"
+  }, {
+    "TerritoryCode" : "CY",
+    "PhoneCountryCode" : "357",
+    "TerritoryShortName" : "Cyprus"
+  }, {
+    "TerritoryCode" : "FI",
+    "PhoneCountryCode" : "358",
+    "TerritoryShortName" : "Finland"
+  }, {
+    "TerritoryCode" : "AX",
+    "PhoneCountryCode" : "358",
+    "TerritoryShortName" : "Aland Islands"
+  }, {
+    "TerritoryCode" : "BG",
+    "PhoneCountryCode" : "359",
+    "TerritoryShortName" : "Bulgaria"
+  }, {
+    "TerritoryCode" : "HU",
+    "PhoneCountryCode" : "36",
+    "TerritoryShortName" : "Hungary"
+  }, {
+    "TerritoryCode" : "LT",
+    "PhoneCountryCode" : "370",
+    "TerritoryShortName" : "Lithuania"
+  }, {
+    "TerritoryCode" : "LV",
+    "PhoneCountryCode" : "371",
+    "TerritoryShortName" : "Latvia"
+  }, {
+    "TerritoryCode" : "EE",
+    "PhoneCountryCode" : "372",
+    "TerritoryShortName" : "Estonia"
+  }, {
+    "TerritoryCode" : "MD",
+    "PhoneCountryCode" : "373",
+    "TerritoryShortName" : "Moldova"
+  }, {
+    "TerritoryCode" : "AM",
+    "PhoneCountryCode" : "374",
+    "TerritoryShortName" : "Armenia"
+  }, {
+    "TerritoryCode" : "BY",
+    "PhoneCountryCode" : "375",
+    "TerritoryShortName" : "Belarus"
+  }, {
+    "TerritoryCode" : "AD",
+    "PhoneCountryCode" : "376",
+    "TerritoryShortName" : "Andorra"
+  }, {
+    "TerritoryCode" : "MC",
+    "PhoneCountryCode" : "377",
+    "TerritoryShortName" : "Monaco"
+  }, {
+    "TerritoryCode" : "SM",
+    "PhoneCountryCode" : "378",
+    "TerritoryShortName" : "San Marino"
+  }, {
+    "TerritoryCode" : "UA",
+    "PhoneCountryCode" : "380",
+    "TerritoryShortName" : "Ukraine"
+  }, {
+    "TerritoryCode" : "RS",
+    "PhoneCountryCode" : "381",
+    "TerritoryShortName" : "Serbia"
+  }, {
+    "TerritoryCode" : "ME",
+    "PhoneCountryCode" : "382",
+    "TerritoryShortName" : "Montenegro"
+  }, {
+    "TerritoryCode" : "XK",
+    "PhoneCountryCode" : "383",
+    "TerritoryShortName" : "Kosovo"
+  }, {
+    "TerritoryCode" : "HR",
+    "PhoneCountryCode" : "385",
+    "TerritoryShortName" : "Croatia"
+  }, {
+    "TerritoryCode" : "SI",
+    "PhoneCountryCode" : "386",
+    "TerritoryShortName" : "Slovenia"
+  }, {
+    "TerritoryCode" : "BA",
+    "PhoneCountryCode" : "387",
+    "TerritoryShortName" : "Bosnia and Herzegovina"
+  }, {
+    "TerritoryCode" : "MK",
+    "PhoneCountryCode" : "389",
+    "TerritoryShortName" : "North Macedonia"
+  }, {
+    "TerritoryCode" : "IT",
+    "PhoneCountryCode" : "39",
+    "TerritoryShortName" : "Italy"
+  }, {
+    "TerritoryCode" : "VA",
+    "PhoneCountryCode" : "39",
+    "TerritoryShortName" : "Holy See (Vatican City State)"
+  }, {
+    "TerritoryCode" : "RO",
+    "PhoneCountryCode" : "40",
+    "TerritoryShortName" : "Romania"
+  }, {
+    "TerritoryCode" : "CH",
+    "PhoneCountryCode" : "41",
+    "TerritoryShortName" : "Switzerland"
+  }, {
+    "TerritoryCode" : "CZ",
+    "PhoneCountryCode" : "420",
+    "TerritoryShortName" : "Czech Republic"
+  }, {
+    "TerritoryCode" : "SK",
+    "PhoneCountryCode" : "421",
+    "TerritoryShortName" : "Slovakia"
+  }, {
+    "TerritoryCode" : "LI",
+    "PhoneCountryCode" : "423",
+    "TerritoryShortName" : "Liechtenstein"
+  }, {
+    "TerritoryCode" : "AT",
+    "PhoneCountryCode" : "43",
+    "TerritoryShortName" : "Austria"
+  }, {
+    "TerritoryCode" : "GB",
+    "PhoneCountryCode" : "44",
+    "TerritoryShortName" : "United Kingdom"
+  }, {
+    "TerritoryCode" : "IM",
+    "PhoneCountryCode" : "44",
+    "TerritoryShortName" : "Isle of Man"
+  }, {
+    "TerritoryCode" : "GG",
+    "PhoneCountryCode" : "44",
+    "TerritoryShortName" : "Guernsey"
+  }, {
+    "TerritoryCode" : "JE",
+    "PhoneCountryCode" : "44",
+    "TerritoryShortName" : "Jersey"
+  }, {
+    "TerritoryCode" : "DK",
+    "PhoneCountryCode" : "45",
+    "TerritoryShortName" : "Denmark"
+  }, {
+    "TerritoryCode" : "SE",
+    "PhoneCountryCode" : "46",
+    "TerritoryShortName" : "Sweden"
+  }, {
+    "TerritoryCode" : "BV",
+    "PhoneCountryCode" : "47",
+    "TerritoryShortName" : "Bouvet Island"
+  }, {
+    "TerritoryCode" : "NO",
+    "PhoneCountryCode" : "47",
+    "TerritoryShortName" : "Norway"
+  }, {
+    "TerritoryCode" : "SJ",
+    "PhoneCountryCode" : "47",
+    "TerritoryShortName" : "Svalbard and Jan Mayen"
+  }, {
+    "TerritoryCode" : "PL",
+    "PhoneCountryCode" : "48",
+    "TerritoryShortName" : "Poland"
+  }, {
+    "TerritoryCode" : "DE",
+    "PhoneCountryCode" : "49",
+    "TerritoryShortName" : "Germany"
+  }, {
+    "TerritoryCode" : "FK",
+    "PhoneCountryCode" : "500",
+    "TerritoryShortName" : "Falkland Islands (Malvinas)"
+  }, {
+    "TerritoryCode" : "GS",
+    "PhoneCountryCode" : "500",
+    "TerritoryShortName" : "South Georgia and the South Sandwich Islands"
+  }, {
+    "TerritoryCode" : "BZ",
+    "PhoneCountryCode" : "501",
+    "TerritoryShortName" : "Belize"
+  }, {
+    "TerritoryCode" : "GT",
+    "PhoneCountryCode" : "502",
+    "TerritoryShortName" : "Guatemala"
+  }, {
+    "TerritoryCode" : "SV",
+    "PhoneCountryCode" : "503",
+    "TerritoryShortName" : "El Salvador"
+  }, {
+    "TerritoryCode" : "HN",
+    "PhoneCountryCode" : "504",
+    "TerritoryShortName" : "Honduras"
+  }, {
+    "TerritoryCode" : "NI",
+    "PhoneCountryCode" : "505",
+    "TerritoryShortName" : "Nicaragua"
+  }, {
+    "TerritoryCode" : "CR",
+    "PhoneCountryCode" : "506",
+    "TerritoryShortName" : "Costa Rica"
+  }, {
+    "TerritoryCode" : "PA",
+    "PhoneCountryCode" : "507",
+    "TerritoryShortName" : "Panama"
+  }, {
+    "TerritoryCode" : "PM",
+    "PhoneCountryCode" : "508",
+    "TerritoryShortName" : "Saint Pierre and Miquelon"
+  }, {
+    "TerritoryCode" : "HT",
+    "PhoneCountryCode" : "509",
+    "TerritoryShortName" : "Haiti"
+  }, {
+    "TerritoryCode" : "PE",
+    "PhoneCountryCode" : "51",
+    "TerritoryShortName" : "Peru"
+  }, {
+    "TerritoryCode" : "MX",
+    "PhoneCountryCode" : "52",
+    "TerritoryShortName" : "Mexico"
+  }, {
+    "TerritoryCode" : "CU",
+    "PhoneCountryCode" : "53",
+    "TerritoryShortName" : "Cuba"
+  }, {
+    "TerritoryCode" : "AR",
+    "PhoneCountryCode" : "54",
+    "TerritoryShortName" : "Argentina"
+  }, {
+    "TerritoryCode" : "BR",
+    "PhoneCountryCode" : "55",
+    "TerritoryShortName" : "Brazil"
+  }, {
+    "TerritoryCode" : "CL",
+    "PhoneCountryCode" : "56",
+    "TerritoryShortName" : "Chile"
+  }, {
+    "TerritoryCode" : "CO",
+    "PhoneCountryCode" : "57",
+    "TerritoryShortName" : "Colombia"
+  }, {
+    "TerritoryCode" : "VE",
+    "PhoneCountryCode" : "58",
+    "TerritoryShortName" : "Venezuela"
+  }, {
+    "TerritoryCode" : "GP",
+    "PhoneCountryCode" : "590",
+    "TerritoryShortName" : "Guadeloupe"
+  }, {
+    "TerritoryCode" : "BO",
+    "PhoneCountryCode" : "591",
+    "TerritoryShortName" : "Bolivia"
+  }, {
+    "TerritoryCode" : "GY",
+    "PhoneCountryCode" : "592",
+    "TerritoryShortName" : "Guyana"
+  }, {
+    "TerritoryCode" : "EC",
+    "PhoneCountryCode" : "593",
+    "TerritoryShortName" : "Ecuador"
+  }, {
+    "TerritoryCode" : "GF",
+    "PhoneCountryCode" : "594",
+    "TerritoryShortName" : "French Guiana"
+  }, {
+    "TerritoryCode" : "PY",
+    "PhoneCountryCode" : "595",
+    "TerritoryShortName" : "Paraguay"
+  }, {
+    "TerritoryCode" : "MQ",
+    "PhoneCountryCode" : "596",
+    "TerritoryShortName" : "Martinique"
+  }, {
+    "TerritoryCode" : "SR",
+    "PhoneCountryCode" : "597",
+    "TerritoryShortName" : "Suriname"
+  }, {
+    "TerritoryCode" : "UY",
+    "PhoneCountryCode" : "598",
+    "TerritoryShortName" : "Uruguay"
+  }, {
+    "TerritoryCode" : "AN",
+    "PhoneCountryCode" : "599",
+    "TerritoryShortName" : "Netherlands Antilles"
+  }, {
+    "TerritoryCode" : "MY",
+    "PhoneCountryCode" : "60",
+    "TerritoryShortName" : "Malaysia"
+  }, {
+    "TerritoryCode" : "AU",
+    "PhoneCountryCode" : "61",
+    "TerritoryShortName" : "Australia"
+  }, {
+    "TerritoryCode" : "CX",
+    "PhoneCountryCode" : "61",
+    "TerritoryShortName" : "Christmas Island"
+  }, {
+    "TerritoryCode" : "CC",
+    "PhoneCountryCode" : "61",
+    "TerritoryShortName" : "Cocos (Keeling) Islands"
+  }, {
+    "TerritoryCode" : "ID",
+    "PhoneCountryCode" : "62",
+    "TerritoryShortName" : "Indonesia"
+  }, {
+    "TerritoryCode" : "PH",
+    "PhoneCountryCode" : "63",
+    "TerritoryShortName" : "Philippines"
+  }, {
+    "TerritoryCode" : "NZ",
+    "PhoneCountryCode" : "64",
+    "TerritoryShortName" : "New Zealand"
+  }, {
+    "TerritoryCode" : "PN",
+    "PhoneCountryCode" : "64",
+    "TerritoryShortName" : "Pitcairn"
+  }, {
+    "TerritoryCode" : "SG",
+    "PhoneCountryCode" : "65",
+    "TerritoryShortName" : "Singapore"
+  }, {
+    "TerritoryCode" : "TH",
+    "PhoneCountryCode" : "66",
+    "TerritoryShortName" : "Thailand"
+  }, {
+    "TerritoryCode" : "TL",
+    "PhoneCountryCode" : "670",
+    "TerritoryShortName" : "Timor-Leste"
+  }, {
+    "TerritoryCode" : "NF",
+    "PhoneCountryCode" : "672",
+    "TerritoryShortName" : "Norfolk Island"
+  }, {
+    "TerritoryCode" : "AQ",
+    "PhoneCountryCode" : "672",
+    "TerritoryShortName" : "Antarctica"
+  }, {
+    "TerritoryCode" : "BN",
+    "PhoneCountryCode" : "673",
+    "TerritoryShortName" : "Brunei Darussalam"
+  }, {
+    "TerritoryCode" : "NR",
+    "PhoneCountryCode" : "674",
+    "TerritoryShortName" : "Nauru"
+  }, {
+    "TerritoryCode" : "PG",
+    "PhoneCountryCode" : "675",
+    "TerritoryShortName" : "Papua New Guinea"
+  }, {
+    "TerritoryCode" : "TO",
+    "PhoneCountryCode" : "676",
+    "TerritoryShortName" : "Tonga"
+  }, {
+    "TerritoryCode" : "SB",
+    "PhoneCountryCode" : "677",
+    "TerritoryShortName" : "Solomon Islands"
+  }, {
+    "TerritoryCode" : "VU",
+    "PhoneCountryCode" : "678",
+    "TerritoryShortName" : "Vanuatu"
+  }, {
+    "TerritoryCode" : "FJ",
+    "PhoneCountryCode" : "679",
+    "TerritoryShortName" : "Fiji"
+  }, {
+    "TerritoryCode" : "PW",
+    "PhoneCountryCode" : "680",
+    "TerritoryShortName" : "Palau"
+  }, {
+    "TerritoryCode" : "WF",
+    "PhoneCountryCode" : "681",
+    "TerritoryShortName" : "Wallis and Futuna"
+  }, {
+    "TerritoryCode" : "CK",
+    "PhoneCountryCode" : "682",
+    "TerritoryShortName" : "Cook Islands"
+  }, {
+    "TerritoryCode" : "NU",
+    "PhoneCountryCode" : "683",
+    "TerritoryShortName" : "Niue"
+  }, {
+    "TerritoryCode" : "WS",
+    "PhoneCountryCode" : "685",
+    "TerritoryShortName" : "Samoa"
+  }, {
+    "TerritoryCode" : "KI",
+    "PhoneCountryCode" : "686",
+    "TerritoryShortName" : "Kiribati"
+  }, {
+    "TerritoryCode" : "NC",
+    "PhoneCountryCode" : "687",
+    "TerritoryShortName" : "New Caledonia"
+  }, {
+    "TerritoryCode" : "TV",
+    "PhoneCountryCode" : "688",
+    "TerritoryShortName" : "Tuvalu"
+  }, {
+    "TerritoryCode" : "PF",
+    "PhoneCountryCode" : "689",
+    "TerritoryShortName" : "French Polynesia"
+  }, {
+    "TerritoryCode" : "TK",
+    "PhoneCountryCode" : "690",
+    "TerritoryShortName" : "Tokelau"
+  }, {
+    "TerritoryCode" : "FM",
+    "PhoneCountryCode" : "691",
+    "TerritoryShortName" : "Micronesia, Federated States of"
+  }, {
+    "TerritoryCode" : "MH",
+    "PhoneCountryCode" : "692",
+    "TerritoryShortName" : "Marshall Islands"
+  }, {
+    "TerritoryCode" : "RU",
+    "PhoneCountryCode" : "7",
+    "TerritoryShortName" : "Russian Federation"
+  }, {
+    "TerritoryCode" : "KZ",
+    "PhoneCountryCode" : "7",
+    "TerritoryShortName" : "Kazakhstan"
+  }, {
+    "TerritoryCode" : "JP",
+    "PhoneCountryCode" : "81",
+    "TerritoryShortName" : "Japan"
+  }, {
+    "TerritoryCode" : "KR",
+    "PhoneCountryCode" : "82",
+    "TerritoryShortName" : "Korea, Republic of"
+  }, {
+    "TerritoryCode" : "VN",
+    "PhoneCountryCode" : "84",
+    "TerritoryShortName" : "Viet Nam"
+  }, {
+    "TerritoryCode" : "KP",
+    "PhoneCountryCode" : "850",
+    "TerritoryShortName" : "Korea, Democratic People's Republic of"
+  }, {
+    "TerritoryCode" : "HK",
+    "PhoneCountryCode" : "852",
+    "TerritoryShortName" : "Hong Kong"
+  }, {
+    "TerritoryCode" : "MO",
+    "PhoneCountryCode" : "853",
+    "TerritoryShortName" : "Macao"
+  }, {
+    "TerritoryCode" : "KH",
+    "PhoneCountryCode" : "855",
+    "TerritoryShortName" : "Cambodia"
+  }, {
+    "TerritoryCode" : "LA",
+    "PhoneCountryCode" : "856",
+    "TerritoryShortName" : "Lao People's Democratic Republic"
+  }, {
+    "TerritoryCode" : "CN",
+    "PhoneCountryCode" : "86",
+    "TerritoryShortName" : "China"
+  }, {
+    "TerritoryCode" : "BD",
+    "PhoneCountryCode" : "880",
+    "TerritoryShortName" : "Bangladesh"
+  }, {
+    "TerritoryCode" : "TW",
+    "PhoneCountryCode" : "886",
+    "TerritoryShortName" : "Taiwan"
+  }, {
+    "TerritoryCode" : "TR",
+    "PhoneCountryCode" : "90",
+    "TerritoryShortName" : "Türkiye"
+  }, {
+    "TerritoryCode" : "IN",
+    "PhoneCountryCode" : "91",
+    "TerritoryShortName" : "India"
+  }, {
+    "TerritoryCode" : "PK",
+    "PhoneCountryCode" : "92",
+    "TerritoryShortName" : "Pakistan"
+  }, {
+    "TerritoryCode" : "AF",
+    "PhoneCountryCode" : "93",
+    "TerritoryShortName" : "Afghanistan"
+  }, {
+    "TerritoryCode" : "LK",
+    "PhoneCountryCode" : "94",
+    "TerritoryShortName" : "Sri Lanka"
+  }, {
+    "TerritoryCode" : "MM",
+    "PhoneCountryCode" : "95",
+    "TerritoryShortName" : "Myanmar"
+  }, {
+    "TerritoryCode" : "MV",
+    "PhoneCountryCode" : "960",
+    "TerritoryShortName" : "Maldives"
+  }, {
+    "TerritoryCode" : "LB",
+    "PhoneCountryCode" : "961",
+    "TerritoryShortName" : "Lebanon"
+  }, {
+    "TerritoryCode" : "JO",
+    "PhoneCountryCode" : "962",
+    "TerritoryShortName" : "Jordan"
+  }, {
+    "TerritoryCode" : "SY",
+    "PhoneCountryCode" : "963",
+    "TerritoryShortName" : "Syrian Arab Republic"
+  }, {
+    "TerritoryCode" : "IQ",
+    "PhoneCountryCode" : "964",
+    "TerritoryShortName" : "Iraq"
+  }, {
+    "TerritoryCode" : "KW",
+    "PhoneCountryCode" : "965",
+    "TerritoryShortName" : "Kuwait"
+  }, {
+    "TerritoryCode" : "SA",
+    "PhoneCountryCode" : "966",
+    "TerritoryShortName" : "Saudi Arabia"
+  }, {
+    "TerritoryCode" : "YE",
+    "PhoneCountryCode" : "967",
+    "TerritoryShortName" : "Yemen"
+  }, {
+    "TerritoryCode" : "OM",
+    "PhoneCountryCode" : "968",
+    "TerritoryShortName" : "Oman"
+  }, {
+    "TerritoryCode" : "PS",
+    "PhoneCountryCode" : "970",
+    "TerritoryShortName" : "Palestine, State of"
+  }, {
+    "TerritoryCode" : "AE",
+    "PhoneCountryCode" : "971",
+    "TerritoryShortName" : "United Arab Emirates"
+  }, {
+    "TerritoryCode" : "IL",
+    "PhoneCountryCode" : "972",
+    "TerritoryShortName" : "Israel"
+  }, {
+    "TerritoryCode" : "BH",
+    "PhoneCountryCode" : "973",
+    "TerritoryShortName" : "Bahrain"
+  }, {
+    "TerritoryCode" : "QA",
+    "PhoneCountryCode" : "974",
+    "TerritoryShortName" : "Qatar"
+  }, {
+    "TerritoryCode" : "BT",
+    "PhoneCountryCode" : "975",
+    "TerritoryShortName" : "Bhutan"
+  }, {
+    "TerritoryCode" : "MN",
+    "PhoneCountryCode" : "976",
+    "TerritoryShortName" : "Mongolia"
+  }, {
+    "TerritoryCode" : "NP",
+    "PhoneCountryCode" : "977",
+    "TerritoryShortName" : "Nepal"
+  }, {
+    "TerritoryCode" : "IR",
+    "PhoneCountryCode" : "98",
+    "TerritoryShortName" : "Iran, Islamic Republic of"
+  }, {
+    "TerritoryCode" : "TJ",
+    "PhoneCountryCode" : "992",
+    "TerritoryShortName" : "Tajikistan"
+  }, {
+    "TerritoryCode" : "TM",
+    "PhoneCountryCode" : "993",
+    "TerritoryShortName" : "Turkmenistan"
+  }, {
+    "TerritoryCode" : "AZ",
+    "PhoneCountryCode" : "994",
+    "TerritoryShortName" : "Azerbaijan"
+  }, {
+    "TerritoryCode" : "GE",
+    "PhoneCountryCode" : "995",
+    "TerritoryShortName" : "Georgia"
+  }, {
+    "TerritoryCode" : "KG",
+    "PhoneCountryCode" : "996",
+    "TerritoryShortName" : "Kyrgyzstan"
+  }, {
+    "TerritoryCode" : "UZ",
+    "PhoneCountryCode" : "998",
+    "TerritoryShortName" : "Uzbekistan"
+  }, {
+    "TerritoryCode" : null,
+    "PhoneCountryCode" : null,
+    "TerritoryShortName" : "Saint Barthelemy"
+  }, {
+    "TerritoryCode" : null,
+    "PhoneCountryCode" : null,
+    "TerritoryShortName" : "Saint Martin (French part)"
+  }, {
+    "TerritoryCode" : null,
+    "PhoneCountryCode" : null,
+    "TerritoryShortName" : "Heard Island and McDonald Islands"
+  }, {
+    "TerritoryCode" : null,
+    "PhoneCountryCode" : null,
+    "TerritoryShortName" : "Curacao"
+  }, {
+    "TerritoryCode" : null,
+    "PhoneCountryCode" : null,
+    "TerritoryShortName" : "Sint Maarten"
+  }, {
+    "TerritoryCode" : null,
+    "PhoneCountryCode" : null,
+    "TerritoryShortName" : "Caribbean Netherlands"
+  } ],
+  "count" : 251,
+  "hasMore" : false,
+  "limit" : 500,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEDictionaries/1/lov/phoneCountryCodes",
+    "name" : "phoneCountryCodes",
+    "kind" : "collection"
+  } ]
+}

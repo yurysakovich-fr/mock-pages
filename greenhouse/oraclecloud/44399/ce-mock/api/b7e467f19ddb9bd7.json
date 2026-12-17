@@ -1,0 +1,88 @@
+{
+  "items" : [ {
+    "LookupCode" : "1",
+    "Meaning" : "No Formal Education"
+  }, {
+    "LookupCode" : "2",
+    "Meaning" : "Elementary School Completed"
+  }, {
+    "LookupCode" : "3",
+    "Meaning" : "Some High School"
+  }, {
+    "LookupCode" : "4",
+    "Meaning" : "High School Graduate"
+  }, {
+    "LookupCode" : "5",
+    "Meaning" : "Terminal Occupation Program - Did Not Complete"
+  }, {
+    "LookupCode" : "6",
+    "Meaning" : "Terminal Occupation Program"
+  }, {
+    "LookupCode" : "7",
+    "Meaning" : "Some College"
+  }, {
+    "LookupCode" : "8",
+    "Meaning" : "One Year College"
+  }, {
+    "LookupCode" : "9",
+    "Meaning" : "Two Years College"
+  }, {
+    "LookupCode" : "10",
+    "Meaning" : "Associate Degree"
+  }, {
+    "LookupCode" : "11",
+    "Meaning" : "Three Years College"
+  }, {
+    "LookupCode" : "12",
+    "Meaning" : "Four Years College"
+  }, {
+    "LookupCode" : "13",
+    "Meaning" : "Bachelor's Degree"
+  }, {
+    "LookupCode" : "14",
+    "Meaning" : "Post Bachelor's"
+  }, {
+    "LookupCode" : "15",
+    "Meaning" : "First Professional"
+  }, {
+    "LookupCode" : "16",
+    "Meaning" : "Post-First Professional"
+  }, {
+    "LookupCode" : "17",
+    "Meaning" : "Master's Degree"
+  }, {
+    "LookupCode" : "18",
+    "Meaning" : "Post Master's"
+  }, {
+    "LookupCode" : "19",
+    "Meaning" : "Sixth-Year Degree"
+  }, {
+    "LookupCode" : "20",
+    "Meaning" : "Post-Sixth Year"
+  }, {
+    "LookupCode" : "21",
+    "Meaning" : "Doctorate Degree"
+  }, {
+    "LookupCode" : "22",
+    "Meaning" : "Post-Doctorate"
+  }, {
+    "LookupCode" : "A",
+    "Meaning" : "University, Advanced"
+  }, {
+    "LookupCode" : "T",
+    "Meaning" : "Trade School"
+  }, {
+    "LookupCode" : "U",
+    "Meaning" : "University"
+  } ],
+  "count" : 25,
+  "hasMore" : false,
+  "limit" : 500,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEDictionaries/1/lov/genericHcmLookups",
+    "name" : "genericHcmLookups",
+    "kind" : "collection"
+  } ]
+}

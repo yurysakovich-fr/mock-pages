@@ -1,0 +1,209 @@
+{
+  "items" : [ {
+    "PrimaryKey" : 300000360674949,
+    "FlowId" : 300000030280977,
+    "FlowCode" : "CNB_JOB_APP",
+    "FlowTypeCode" : "ORA_EXTERNAL",
+    "FlowVersionId" : 300000030281034,
+    "FlowName" : "CFED - Standard Application",
+    "FlowVersionName" : "CNB Job Application Flow 6",
+    "SingleClickApplyFlag" : false,
+    "LegalEnabledFlag" : true,
+    "EsignEnabledFlag" : true,
+    "OptinEnabledFlag" : true,
+    "QuickApplyEnabledFlag" : false,
+    "LegalDescriptionVersionId" : null,
+    "EsignDescriptionVersionId" : null,
+    "OptinDescriptionVersionId" : null,
+    "EventNumber" : null,
+    "LegalDescriptionStr" : "",
+    "EsignDescriptionStr" : "",
+    "OptinDescriptionStr" : "",
+    "RequisitionNumber" : null,
+    "ProfileVersion" : "V2",
+    "sections" : [ {
+      "SectionSequence" : 1,
+      "SectionName" : "Personal Info",
+      "pages" : [ {
+        "PageSequence" : 1,
+        "PageName" : "Page 1",
+        "blocks" : [ {
+          "PageBlockId" : 300000030281452,
+          "BlockCode" : "ORA_PROFILE_IMPORT",
+          "BlockSequence" : 1,
+          "HideInMobileFlag" : false,
+          "MetadataService" : "recruitingCEProfileImportConfigs",
+          "ReadWriteService" : "recruitingCECandidateProfileImports",
+          "BlockName" : "Profile Import",
+          "BlockTitle" : "Import your profile",
+          "BlockInstructions" : "You can import your information.\n<script type='text/javascript' src='https://click.appcast.io/pixels/oraclecloud-18201.js?ent=6'></script>\n<img src='//pixel.mathtag.com/event/img?mt_id=1593780&mt_adid=254184&mt_exem=&mt_excl=&v1=&v2=&v3=&s1=&s2=&s3=' width='1' height='1' />",
+          "BlockProperties" : null
+        }, {
+          "PageBlockId" : 300000030281453,
+          "BlockCode" : "ORA_NAME_CONTACT_INFO",
+          "BlockSequence" : 2,
+          "HideInMobileFlag" : false,
+          "MetadataService" : "recruitingCEContactInformationMetadata?finder=findByFlowVersionId;FlowVersionId=<FLOW_VERSION_ID>",
+          "ReadWriteService" : "recruitingCECandidates",
+          "BlockName" : "Contact Information",
+          "BlockTitle" : "Contact Information",
+          "BlockInstructions" : "Please enter your full legal name and other contact information. If applicable, when entering your phone number, please search for and select the United States for the country code. Enter the phone number without dashes or parenthesis.",
+          "BlockProperties" : null
+        }, {
+          "PageBlockId" : 300000030281454,
+          "BlockCode" : "ORA_ADDRESS",
+          "BlockSequence" : 3,
+          "HideInMobileFlag" : false,
+          "MetadataService" : "recruitingCEAddressFormats/<COUNTRY_CODE>",
+          "ReadWriteService" : "recruitingCECandidates",
+          "BlockName" : "Address",
+          "BlockTitle" : "Address",
+          "BlockInstructions" : "Please enter your home address.",
+          "BlockProperties" : null
+        } ]
+      } ]
+    }, {
+      "SectionSequence" : 2,
+      "SectionName" : "Education and Experience",
+      "pages" : [ {
+        "PageSequence" : 1,
+        "PageName" : "Page 1",
+        "blocks" : [ {
+          "PageBlockId" : 300000030281455,
+          "BlockCode" : "ORA_TIMELINE",
+          "BlockSequence" : 1,
+          "HideInMobileFlag" : false,
+          "MetadataService" : "recruitingCECandidateProfileBlocksMetadata?finder=findBySectionId;SectionId=<SECTION_ID>,FlowVersionId=<FLOW_VERSION_ID>||recruitingCECandidateProfileBlocksMetadata?finder=findBySectionId;SectionId=<SECTION_ID>,FlowVersionId=<FLOW_VERSION_ID>",
+          "ReadWriteService" : "recruitingCECandidatePreviousExpItems,recruitingCECandidateEducationItems",
+          "BlockName" : "Timeline",
+          "BlockTitle" : "Work and Education History",
+          "BlockInstructions" : "Please enter details about your last 10 (ten) years of work experience and highest level of education obtained.",
+          "BlockProperties" : "SectionId=300000030352030,300000030352027||ContentTypeId=129,106||PreferredFlag=true,true||IsRequired=false,false"
+        }, {
+          "PageBlockId" : 300000030281456,
+          "BlockCode" : "ORA_LICENSE_CERTIFICATES",
+          "BlockSequence" : 2,
+          "HideInMobileFlag" : false,
+          "MetadataService" : "recruitingCECandidateProfileBlocksMetadata?finder=findBySectionId;SectionId=<SECTION_ID>,FlowVersionId=<FLOW_VERSION_ID>",
+          "ReadWriteService" : "recruitingCECandidateCertificationItems",
+          "BlockName" : "Licenses and Certificates",
+          "BlockTitle" : "Licenses and Certificates",
+          "BlockInstructions" : "Please provide details about your licenses and certificates.",
+          "BlockProperties" : "SectionId=300000030352028||ContentTypeId=103||PreferredFlag=true||IsRequired=false"
+        } ]
+      } ]
+    }, {
+      "SectionSequence" : 3,
+      "SectionName" : "Job Application Questions",
+      "pages" : [ {
+        "PageSequence" : 1,
+        "PageName" : "Page 1",
+        "blocks" : [ {
+          "PageBlockId" : 300000030281457,
+          "BlockCode" : "ORA_DQ_QUESTIONS",
+          "BlockSequence" : 1,
+          "HideInMobileFlag" : false,
+          "MetadataService" : "recruitingCEQuestions?finder=RowFinder;RequisitionNumber=<REQ_NUM>&expand=answers&limit=500",
+          "ReadWriteService" : "recruitingCEJobApplications/<SUBMISSION_ID>/child/questionnaireResponses",
+          "BlockName" : "Job Application Questions",
+          "BlockTitle" : "Application Questions",
+          "BlockInstructions" : "Please answer the following questions.",
+          "BlockProperties" : null
+        }, {
+          "PageBlockId" : 300000030281458,
+          "BlockCode" : "ORA_DOCUMENTS",
+          "BlockSequence" : 2,
+          "HideInMobileFlag" : false,
+          "MetadataService" : null,
+          "ReadWriteService" : "recruitingCECandidates/<CANDIDATE_NUMBER>/child/attachments",
+          "BlockName" : "Supporting Documents",
+          "BlockTitle" : "Supporting Documents and URLs",
+          "BlockInstructions" : "Please add any additional documents or URLs.",
+          "BlockProperties" : "IRC_CANDIDATE_RESUME_REQUIRED=false||IRC_CANDIDATE_COVERLETTER_REQUIRED=false||IRC_CANDIDATE_SOCIAL_REQUIRED=false"
+        }, {
+          "PageBlockId" : 300000030281459,
+          "BlockCode" : "ORA_WORK_PREFERENCE",
+          "BlockSequence" : 3,
+          "HideInMobileFlag" : false,
+          "MetadataService" : "recruitingCECandidateProfileBlocksMetadata?finder=findBySectionId;SectionId=<SECTION_ID>,FlowVersionId=<FLOW_VERSION_ID>",
+          "ReadWriteService" : "recruitingCECandidateWorkPreferences",
+          "BlockName" : "Work Preferences",
+          "BlockTitle" : "Work Preferences",
+          "BlockInstructions" : "Please enter your work preferences.",
+          "BlockProperties" : "SectionId=300000030352029||ContentTypeId=117||PreferredFlag=true"
+        } ]
+      } ]
+    }, {
+      "SectionSequence" : 4,
+      "SectionName" : "More About You",
+      "pages" : [ {
+        "PageSequence" : 1,
+        "PageName" : "Page 1",
+        "blocks" : [ {
+          "PageBlockId" : 300000030281461,
+          "BlockCode" : "ORA_DIVERSITY",
+          "BlockSequence" : 1,
+          "HideInMobileFlag" : false,
+          "MetadataService" : "recruitingCERegulatoryConfigs?finder=findAttrByRequistionNumber;RequisitionNumber=<REQ_NUM>,AFBlockCode=ORA_DIVERSITY&onlyData=true",
+          "ReadWriteService" : "recruitingCEJobApplications/<SUBMISSION_ID>/child/regulatoryResponses",
+          "BlockName" : "Diversity",
+          "BlockTitle" : "Diversity Information",
+          "BlockInstructions" : null,
+          "BlockProperties" : null
+        }, {
+          "PageBlockId" : 300000030281460,
+          "BlockCode" : "ORA_VETERAN",
+          "BlockSequence" : 2,
+          "HideInMobileFlag" : false,
+          "MetadataService" : "recruitingCERegulatoryConfigs?finder=findAttrByRequistionNumber;RequisitionNumber=<REQ_NUM>,AFBlockCode=ORA_VETERAN&onlyData=true",
+          "ReadWriteService" : "recruitingCEJobApplications/<SUBMISSION_ID>/child/regulatoryResponses",
+          "BlockName" : "Veteran",
+          "BlockTitle" : "Veteran Information",
+          "BlockInstructions" : null,
+          "BlockProperties" : null
+        }, {
+          "PageBlockId" : 300000030281462,
+          "BlockCode" : "ORA_DISABILITY",
+          "BlockSequence" : 3,
+          "HideInMobileFlag" : false,
+          "MetadataService" : "recruitingCESecuredRegulatoryConfigs?finder=findAttrByRequistionNumber;RequisitionNumber=<REQ_NUM>,AFBlockCode=ORA_DISABILITY&onlyData=true",
+          "ReadWriteService" : "recruitingCEJobApplications/<SUBMISSION_ID>/child/regulatoryResponses",
+          "BlockName" : "Disability",
+          "BlockTitle" : "Disability Information",
+          "BlockInstructions" : null,
+          "BlockProperties" : null
+        } ]
+      } ]
+    }, {
+      "SectionSequence" : 5,
+      "SectionName" : "Summary",
+      "pages" : [ {
+        "PageSequence" : 1,
+        "PageName" : "Page 1",
+        "blocks" : [ {
+          "PageBlockId" : 300000030281463,
+          "BlockCode" : "ORA_SUMMARY",
+          "BlockSequence" : 1,
+          "HideInMobileFlag" : false,
+          "MetadataService" : null,
+          "ReadWriteService" : null,
+          "BlockName" : "Review",
+          "BlockTitle" : "Review and Submit",
+          "BlockInstructions" : "Review and submit your job application.",
+          "BlockProperties" : null
+        } ]
+      } ]
+    } ],
+    "requisitionFlexFields" : [ ]
+  } ],
+  "count" : 1,
+  "hasMore" : false,
+  "limit" : 25,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEApplyFlows",
+    "name" : "recruitingCEApplyFlows",
+    "kind" : "collection"
+  } ]
+}

@@ -1,0 +1,763 @@
+{
+  "items" : [ {
+    "TerritoryCode" : "AF",
+    "TerritoryShortName" : "Afghanistan"
+  }, {
+    "TerritoryCode" : "AX",
+    "TerritoryShortName" : "Aland Islands"
+  }, {
+    "TerritoryCode" : "AL",
+    "TerritoryShortName" : "Albania"
+  }, {
+    "TerritoryCode" : "DZ",
+    "TerritoryShortName" : "Algeria"
+  }, {
+    "TerritoryCode" : "AS",
+    "TerritoryShortName" : "American Samoa"
+  }, {
+    "TerritoryCode" : "AD",
+    "TerritoryShortName" : "Andorra"
+  }, {
+    "TerritoryCode" : "AO",
+    "TerritoryShortName" : "Angola"
+  }, {
+    "TerritoryCode" : "AI",
+    "TerritoryShortName" : "Anguilla"
+  }, {
+    "TerritoryCode" : "AQ",
+    "TerritoryShortName" : "Antarctica"
+  }, {
+    "TerritoryCode" : "AG",
+    "TerritoryShortName" : "Antigua and Barbuda"
+  }, {
+    "TerritoryCode" : "AR",
+    "TerritoryShortName" : "Argentina"
+  }, {
+    "TerritoryCode" : "AM",
+    "TerritoryShortName" : "Armenia"
+  }, {
+    "TerritoryCode" : "AW",
+    "TerritoryShortName" : "Aruba"
+  }, {
+    "TerritoryCode" : "AU",
+    "TerritoryShortName" : "Australia"
+  }, {
+    "TerritoryCode" : "AT",
+    "TerritoryShortName" : "Austria"
+  }, {
+    "TerritoryCode" : "AZ",
+    "TerritoryShortName" : "Azerbaijan"
+  }, {
+    "TerritoryCode" : "BS",
+    "TerritoryShortName" : "Bahamas"
+  }, {
+    "TerritoryCode" : "BH",
+    "TerritoryShortName" : "Bahrain"
+  }, {
+    "TerritoryCode" : "BD",
+    "TerritoryShortName" : "Bangladesh"
+  }, {
+    "TerritoryCode" : "BB",
+    "TerritoryShortName" : "Barbados"
+  }, {
+    "TerritoryCode" : "BY",
+    "TerritoryShortName" : "Belarus"
+  }, {
+    "TerritoryCode" : "BE",
+    "TerritoryShortName" : "Belgium"
+  }, {
+    "TerritoryCode" : "BZ",
+    "TerritoryShortName" : "Belize"
+  }, {
+    "TerritoryCode" : "BJ",
+    "TerritoryShortName" : "Benin"
+  }, {
+    "TerritoryCode" : "BM",
+    "TerritoryShortName" : "Bermuda"
+  }, {
+    "TerritoryCode" : "BT",
+    "TerritoryShortName" : "Bhutan"
+  }, {
+    "TerritoryCode" : "BO",
+    "TerritoryShortName" : "Bolivia"
+  }, {
+    "TerritoryCode" : "BA",
+    "TerritoryShortName" : "Bosnia and Herzegovina"
+  }, {
+    "TerritoryCode" : "BW",
+    "TerritoryShortName" : "Botswana"
+  }, {
+    "TerritoryCode" : "BV",
+    "TerritoryShortName" : "Bouvet Island"
+  }, {
+    "TerritoryCode" : "BR",
+    "TerritoryShortName" : "Brazil"
+  }, {
+    "TerritoryCode" : "IO",
+    "TerritoryShortName" : "British Indian Ocean Territory"
+  }, {
+    "TerritoryCode" : "BN",
+    "TerritoryShortName" : "Brunei Darussalam"
+  }, {
+    "TerritoryCode" : "BG",
+    "TerritoryShortName" : "Bulgaria"
+  }, {
+    "TerritoryCode" : "BF",
+    "TerritoryShortName" : "Burkina Faso"
+  }, {
+    "TerritoryCode" : "BI",
+    "TerritoryShortName" : "Burundi"
+  }, {
+    "TerritoryCode" : "CV",
+    "TerritoryShortName" : "Cabo Verde"
+  }, {
+    "TerritoryCode" : "KH",
+    "TerritoryShortName" : "Cambodia"
+  }, {
+    "TerritoryCode" : "CM",
+    "TerritoryShortName" : "Cameroon"
+  }, {
+    "TerritoryCode" : "CA",
+    "TerritoryShortName" : "Canada"
+  }, {
+    "TerritoryCode" : "BQ",
+    "TerritoryShortName" : "Caribbean Netherlands"
+  }, {
+    "TerritoryCode" : "KY",
+    "TerritoryShortName" : "Cayman Islands"
+  }, {
+    "TerritoryCode" : "CF",
+    "TerritoryShortName" : "Central African Republic"
+  }, {
+    "TerritoryCode" : "TD",
+    "TerritoryShortName" : "Chad"
+  }, {
+    "TerritoryCode" : "CL",
+    "TerritoryShortName" : "Chile"
+  }, {
+    "TerritoryCode" : "CN",
+    "TerritoryShortName" : "China"
+  }, {
+    "TerritoryCode" : "CX",
+    "TerritoryShortName" : "Christmas Island"
+  }, {
+    "TerritoryCode" : "CC",
+    "TerritoryShortName" : "Cocos (Keeling) Islands"
+  }, {
+    "TerritoryCode" : "CO",
+    "TerritoryShortName" : "Colombia"
+  }, {
+    "TerritoryCode" : "KM",
+    "TerritoryShortName" : "Comoros"
+  }, {
+    "TerritoryCode" : "CG",
+    "TerritoryShortName" : "Congo-Brazzaville"
+  }, {
+    "TerritoryCode" : "CK",
+    "TerritoryShortName" : "Cook Islands"
+  }, {
+    "TerritoryCode" : "CR",
+    "TerritoryShortName" : "Costa Rica"
+  }, {
+    "TerritoryCode" : "CI",
+    "TerritoryShortName" : "Cote d'Ivoire"
+  }, {
+    "TerritoryCode" : "HR",
+    "TerritoryShortName" : "Croatia"
+  }, {
+    "TerritoryCode" : "CU",
+    "TerritoryShortName" : "Cuba"
+  }, {
+    "TerritoryCode" : "CW",
+    "TerritoryShortName" : "Curacao"
+  }, {
+    "TerritoryCode" : "CY",
+    "TerritoryShortName" : "Cyprus"
+  }, {
+    "TerritoryCode" : "CZ",
+    "TerritoryShortName" : "Czech Republic"
+  }, {
+    "TerritoryCode" : "DK",
+    "TerritoryShortName" : "Denmark"
+  }, {
+    "TerritoryCode" : "DJ",
+    "TerritoryShortName" : "Djibouti"
+  }, {
+    "TerritoryCode" : "DM",
+    "TerritoryShortName" : "Dominica"
+  }, {
+    "TerritoryCode" : "DO",
+    "TerritoryShortName" : "Dominican Republic"
+  }, {
+    "TerritoryCode" : "CD",
+    "TerritoryShortName" : "DR Congo-Kinshasa"
+  }, {
+    "TerritoryCode" : "EC",
+    "TerritoryShortName" : "Ecuador"
+  }, {
+    "TerritoryCode" : "EG",
+    "TerritoryShortName" : "Egypt"
+  }, {
+    "TerritoryCode" : "SV",
+    "TerritoryShortName" : "El Salvador"
+  }, {
+    "TerritoryCode" : "GQ",
+    "TerritoryShortName" : "Equatorial Guinea"
+  }, {
+    "TerritoryCode" : "ER",
+    "TerritoryShortName" : "Eritrea"
+  }, {
+    "TerritoryCode" : "EE",
+    "TerritoryShortName" : "Estonia"
+  }, {
+    "TerritoryCode" : "SZ",
+    "TerritoryShortName" : "Eswatini"
+  }, {
+    "TerritoryCode" : "ET",
+    "TerritoryShortName" : "Ethiopia"
+  }, {
+    "TerritoryCode" : "FK",
+    "TerritoryShortName" : "Falkland Islands (Malvinas)"
+  }, {
+    "TerritoryCode" : "FO",
+    "TerritoryShortName" : "Faroe Islands"
+  }, {
+    "TerritoryCode" : "FJ",
+    "TerritoryShortName" : "Fiji"
+  }, {
+    "TerritoryCode" : "FI",
+    "TerritoryShortName" : "Finland"
+  }, {
+    "TerritoryCode" : "FR",
+    "TerritoryShortName" : "France"
+  }, {
+    "TerritoryCode" : "GF",
+    "TerritoryShortName" : "French Guiana"
+  }, {
+    "TerritoryCode" : "PF",
+    "TerritoryShortName" : "French Polynesia"
+  }, {
+    "TerritoryCode" : "TF",
+    "TerritoryShortName" : "French Southern Territories"
+  }, {
+    "TerritoryCode" : "GA",
+    "TerritoryShortName" : "Gabon"
+  }, {
+    "TerritoryCode" : "GM",
+    "TerritoryShortName" : "Gambia"
+  }, {
+    "TerritoryCode" : "GE",
+    "TerritoryShortName" : "Georgia"
+  }, {
+    "TerritoryCode" : "DE",
+    "TerritoryShortName" : "Germany"
+  }, {
+    "TerritoryCode" : "GH",
+    "TerritoryShortName" : "Ghana"
+  }, {
+    "TerritoryCode" : "GI",
+    "TerritoryShortName" : "Gibraltar"
+  }, {
+    "TerritoryCode" : "GR",
+    "TerritoryShortName" : "Greece"
+  }, {
+    "TerritoryCode" : "GL",
+    "TerritoryShortName" : "Greenland"
+  }, {
+    "TerritoryCode" : "GD",
+    "TerritoryShortName" : "Grenada"
+  }, {
+    "TerritoryCode" : "GP",
+    "TerritoryShortName" : "Guadeloupe"
+  }, {
+    "TerritoryCode" : "GU",
+    "TerritoryShortName" : "Guam"
+  }, {
+    "TerritoryCode" : "GT",
+    "TerritoryShortName" : "Guatemala"
+  }, {
+    "TerritoryCode" : "GG",
+    "TerritoryShortName" : "Guernsey"
+  }, {
+    "TerritoryCode" : "GN",
+    "TerritoryShortName" : "Guinea"
+  }, {
+    "TerritoryCode" : "GW",
+    "TerritoryShortName" : "Guinea-Bissau"
+  }, {
+    "TerritoryCode" : "GY",
+    "TerritoryShortName" : "Guyana"
+  }, {
+    "TerritoryCode" : "HT",
+    "TerritoryShortName" : "Haiti"
+  }, {
+    "TerritoryCode" : "HM",
+    "TerritoryShortName" : "Heard Island and McDonald Islands"
+  }, {
+    "TerritoryCode" : "VA",
+    "TerritoryShortName" : "Holy See (Vatican City State)"
+  }, {
+    "TerritoryCode" : "HN",
+    "TerritoryShortName" : "Honduras"
+  }, {
+    "TerritoryCode" : "HK",
+    "TerritoryShortName" : "Hong Kong"
+  }, {
+    "TerritoryCode" : "HU",
+    "TerritoryShortName" : "Hungary"
+  }, {
+    "TerritoryCode" : "IS",
+    "TerritoryShortName" : "Iceland"
+  }, {
+    "TerritoryCode" : "IN",
+    "TerritoryShortName" : "India"
+  }, {
+    "TerritoryCode" : "ID",
+    "TerritoryShortName" : "Indonesia"
+  }, {
+    "TerritoryCode" : "IR",
+    "TerritoryShortName" : "Iran, Islamic Republic of"
+  }, {
+    "TerritoryCode" : "IQ",
+    "TerritoryShortName" : "Iraq"
+  }, {
+    "TerritoryCode" : "IE",
+    "TerritoryShortName" : "Ireland"
+  }, {
+    "TerritoryCode" : "IM",
+    "TerritoryShortName" : "Isle of Man"
+  }, {
+    "TerritoryCode" : "IL",
+    "TerritoryShortName" : "Israel"
+  }, {
+    "TerritoryCode" : "IT",
+    "TerritoryShortName" : "Italy"
+  }, {
+    "TerritoryCode" : "JM",
+    "TerritoryShortName" : "Jamaica"
+  }, {
+    "TerritoryCode" : "JP",
+    "TerritoryShortName" : "Japan"
+  }, {
+    "TerritoryCode" : "JE",
+    "TerritoryShortName" : "Jersey"
+  }, {
+    "TerritoryCode" : "JO",
+    "TerritoryShortName" : "Jordan"
+  }, {
+    "TerritoryCode" : "KZ",
+    "TerritoryShortName" : "Kazakhstan"
+  }, {
+    "TerritoryCode" : "KE",
+    "TerritoryShortName" : "Kenya"
+  }, {
+    "TerritoryCode" : "KI",
+    "TerritoryShortName" : "Kiribati"
+  }, {
+    "TerritoryCode" : "KP",
+    "TerritoryShortName" : "Korea, Democratic People's Republic of"
+  }, {
+    "TerritoryCode" : "KR",
+    "TerritoryShortName" : "Korea, Republic of"
+  }, {
+    "TerritoryCode" : "XK",
+    "TerritoryShortName" : "Kosovo"
+  }, {
+    "TerritoryCode" : "KW",
+    "TerritoryShortName" : "Kuwait"
+  }, {
+    "TerritoryCode" : "KG",
+    "TerritoryShortName" : "Kyrgyzstan"
+  }, {
+    "TerritoryCode" : "LA",
+    "TerritoryShortName" : "Lao People's Democratic Republic"
+  }, {
+    "TerritoryCode" : "LV",
+    "TerritoryShortName" : "Latvia"
+  }, {
+    "TerritoryCode" : "LB",
+    "TerritoryShortName" : "Lebanon"
+  }, {
+    "TerritoryCode" : "LS",
+    "TerritoryShortName" : "Lesotho"
+  }, {
+    "TerritoryCode" : "LR",
+    "TerritoryShortName" : "Liberia"
+  }, {
+    "TerritoryCode" : "LY",
+    "TerritoryShortName" : "Libya"
+  }, {
+    "TerritoryCode" : "LI",
+    "TerritoryShortName" : "Liechtenstein"
+  }, {
+    "TerritoryCode" : "LT",
+    "TerritoryShortName" : "Lithuania"
+  }, {
+    "TerritoryCode" : "LU",
+    "TerritoryShortName" : "Luxembourg"
+  }, {
+    "TerritoryCode" : "MO",
+    "TerritoryShortName" : "Macao"
+  }, {
+    "TerritoryCode" : "MG",
+    "TerritoryShortName" : "Madagascar"
+  }, {
+    "TerritoryCode" : "MW",
+    "TerritoryShortName" : "Malawi"
+  }, {
+    "TerritoryCode" : "MY",
+    "TerritoryShortName" : "Malaysia"
+  }, {
+    "TerritoryCode" : "MV",
+    "TerritoryShortName" : "Maldives"
+  }, {
+    "TerritoryCode" : "ML",
+    "TerritoryShortName" : "Mali"
+  }, {
+    "TerritoryCode" : "MT",
+    "TerritoryShortName" : "Malta"
+  }, {
+    "TerritoryCode" : "MH",
+    "TerritoryShortName" : "Marshall Islands"
+  }, {
+    "TerritoryCode" : "MQ",
+    "TerritoryShortName" : "Martinique"
+  }, {
+    "TerritoryCode" : "MR",
+    "TerritoryShortName" : "Mauritania"
+  }, {
+    "TerritoryCode" : "MU",
+    "TerritoryShortName" : "Mauritius"
+  }, {
+    "TerritoryCode" : "YT",
+    "TerritoryShortName" : "Mayotte"
+  }, {
+    "TerritoryCode" : "MX",
+    "TerritoryShortName" : "Mexico"
+  }, {
+    "TerritoryCode" : "FM",
+    "TerritoryShortName" : "Micronesia, Federated States of"
+  }, {
+    "TerritoryCode" : "MD",
+    "TerritoryShortName" : "Moldova"
+  }, {
+    "TerritoryCode" : "MC",
+    "TerritoryShortName" : "Monaco"
+  }, {
+    "TerritoryCode" : "MN",
+    "TerritoryShortName" : "Mongolia"
+  }, {
+    "TerritoryCode" : "ME",
+    "TerritoryShortName" : "Montenegro"
+  }, {
+    "TerritoryCode" : "MS",
+    "TerritoryShortName" : "Montserrat"
+  }, {
+    "TerritoryCode" : "MA",
+    "TerritoryShortName" : "Morocco"
+  }, {
+    "TerritoryCode" : "MZ",
+    "TerritoryShortName" : "Mozambique"
+  }, {
+    "TerritoryCode" : "MM",
+    "TerritoryShortName" : "Myanmar"
+  }, {
+    "TerritoryCode" : "NA",
+    "TerritoryShortName" : "Namibia"
+  }, {
+    "TerritoryCode" : "NR",
+    "TerritoryShortName" : "Nauru"
+  }, {
+    "TerritoryCode" : "NP",
+    "TerritoryShortName" : "Nepal"
+  }, {
+    "TerritoryCode" : "NL",
+    "TerritoryShortName" : "Netherlands"
+  }, {
+    "TerritoryCode" : "NC",
+    "TerritoryShortName" : "New Caledonia"
+  }, {
+    "TerritoryCode" : "NZ",
+    "TerritoryShortName" : "New Zealand"
+  }, {
+    "TerritoryCode" : "NI",
+    "TerritoryShortName" : "Nicaragua"
+  }, {
+    "TerritoryCode" : "NE",
+    "TerritoryShortName" : "Niger"
+  }, {
+    "TerritoryCode" : "NG",
+    "TerritoryShortName" : "Nigeria"
+  }, {
+    "TerritoryCode" : "NU",
+    "TerritoryShortName" : "Niue"
+  }, {
+    "TerritoryCode" : "NF",
+    "TerritoryShortName" : "Norfolk Island"
+  }, {
+    "TerritoryCode" : "MK",
+    "TerritoryShortName" : "North Macedonia"
+  }, {
+    "TerritoryCode" : "MP",
+    "TerritoryShortName" : "Northern Mariana Islands"
+  }, {
+    "TerritoryCode" : "NO",
+    "TerritoryShortName" : "Norway"
+  }, {
+    "TerritoryCode" : "OM",
+    "TerritoryShortName" : "Oman"
+  }, {
+    "TerritoryCode" : "PK",
+    "TerritoryShortName" : "Pakistan"
+  }, {
+    "TerritoryCode" : "PW",
+    "TerritoryShortName" : "Palau"
+  }, {
+    "TerritoryCode" : "PS",
+    "TerritoryShortName" : "Palestine, State of"
+  }, {
+    "TerritoryCode" : "PA",
+    "TerritoryShortName" : "Panama"
+  }, {
+    "TerritoryCode" : "PG",
+    "TerritoryShortName" : "Papua New Guinea"
+  }, {
+    "TerritoryCode" : "PY",
+    "TerritoryShortName" : "Paraguay"
+  }, {
+    "TerritoryCode" : "PE",
+    "TerritoryShortName" : "Peru"
+  }, {
+    "TerritoryCode" : "PH",
+    "TerritoryShortName" : "Philippines"
+  }, {
+    "TerritoryCode" : "PN",
+    "TerritoryShortName" : "Pitcairn"
+  }, {
+    "TerritoryCode" : "PL",
+    "TerritoryShortName" : "Poland"
+  }, {
+    "TerritoryCode" : "PT",
+    "TerritoryShortName" : "Portugal"
+  }, {
+    "TerritoryCode" : "PR",
+    "TerritoryShortName" : "Puerto Rico"
+  }, {
+    "TerritoryCode" : "QA",
+    "TerritoryShortName" : "Qatar"
+  }, {
+    "TerritoryCode" : "RE",
+    "TerritoryShortName" : "Reunion"
+  }, {
+    "TerritoryCode" : "RO",
+    "TerritoryShortName" : "Romania"
+  }, {
+    "TerritoryCode" : "RU",
+    "TerritoryShortName" : "Russian Federation"
+  }, {
+    "TerritoryCode" : "RW",
+    "TerritoryShortName" : "Rwanda"
+  }, {
+    "TerritoryCode" : "BL",
+    "TerritoryShortName" : "Saint Barthelemy"
+  }, {
+    "TerritoryCode" : "SH",
+    "TerritoryShortName" : "Saint Helena, Ascension and Tristan da Cunha"
+  }, {
+    "TerritoryCode" : "KN",
+    "TerritoryShortName" : "Saint Kitts and Nevis"
+  }, {
+    "TerritoryCode" : "LC",
+    "TerritoryShortName" : "Saint Lucia"
+  }, {
+    "TerritoryCode" : "MF",
+    "TerritoryShortName" : "Saint Martin (French part)"
+  }, {
+    "TerritoryCode" : "PM",
+    "TerritoryShortName" : "Saint Pierre and Miquelon"
+  }, {
+    "TerritoryCode" : "VC",
+    "TerritoryShortName" : "Saint Vincent and the Grenadines"
+  }, {
+    "TerritoryCode" : "WS",
+    "TerritoryShortName" : "Samoa"
+  }, {
+    "TerritoryCode" : "SM",
+    "TerritoryShortName" : "San Marino"
+  }, {
+    "TerritoryCode" : "ST",
+    "TerritoryShortName" : "Sao Tome and Principe"
+  }, {
+    "TerritoryCode" : "SA",
+    "TerritoryShortName" : "Saudi Arabia"
+  }, {
+    "TerritoryCode" : "SN",
+    "TerritoryShortName" : "Senegal"
+  }, {
+    "TerritoryCode" : "RS",
+    "TerritoryShortName" : "Serbia"
+  }, {
+    "TerritoryCode" : "SC",
+    "TerritoryShortName" : "Seychelles"
+  }, {
+    "TerritoryCode" : "SL",
+    "TerritoryShortName" : "Sierra Leone"
+  }, {
+    "TerritoryCode" : "SG",
+    "TerritoryShortName" : "Singapore"
+  }, {
+    "TerritoryCode" : "SX",
+    "TerritoryShortName" : "Sint Maarten"
+  }, {
+    "TerritoryCode" : "SK",
+    "TerritoryShortName" : "Slovakia"
+  }, {
+    "TerritoryCode" : "SI",
+    "TerritoryShortName" : "Slovenia"
+  }, {
+    "TerritoryCode" : "SB",
+    "TerritoryShortName" : "Solomon Islands"
+  }, {
+    "TerritoryCode" : "SO",
+    "TerritoryShortName" : "Somalia"
+  }, {
+    "TerritoryCode" : "ZA",
+    "TerritoryShortName" : "South Africa"
+  }, {
+    "TerritoryCode" : "GS",
+    "TerritoryShortName" : "South Georgia and the South Sandwich Islands"
+  }, {
+    "TerritoryCode" : "SS",
+    "TerritoryShortName" : "South Sudan"
+  }, {
+    "TerritoryCode" : "ES",
+    "TerritoryShortName" : "Spain"
+  }, {
+    "TerritoryCode" : "LK",
+    "TerritoryShortName" : "Sri Lanka"
+  }, {
+    "TerritoryCode" : "SD",
+    "TerritoryShortName" : "Sudan"
+  }, {
+    "TerritoryCode" : "SR",
+    "TerritoryShortName" : "Suriname"
+  }, {
+    "TerritoryCode" : "SJ",
+    "TerritoryShortName" : "Svalbard and Jan Mayen"
+  }, {
+    "TerritoryCode" : "SE",
+    "TerritoryShortName" : "Sweden"
+  }, {
+    "TerritoryCode" : "CH",
+    "TerritoryShortName" : "Switzerland"
+  }, {
+    "TerritoryCode" : "SY",
+    "TerritoryShortName" : "Syrian Arab Republic"
+  }, {
+    "TerritoryCode" : "TW",
+    "TerritoryShortName" : "Taiwan"
+  }, {
+    "TerritoryCode" : "TJ",
+    "TerritoryShortName" : "Tajikistan"
+  }, {
+    "TerritoryCode" : "TZ",
+    "TerritoryShortName" : "Tanzania, United Republic of"
+  }, {
+    "TerritoryCode" : "TH",
+    "TerritoryShortName" : "Thailand"
+  }, {
+    "TerritoryCode" : "TL",
+    "TerritoryShortName" : "Timor-Leste"
+  }, {
+    "TerritoryCode" : "TG",
+    "TerritoryShortName" : "Togo"
+  }, {
+    "TerritoryCode" : "TK",
+    "TerritoryShortName" : "Tokelau"
+  }, {
+    "TerritoryCode" : "TO",
+    "TerritoryShortName" : "Tonga"
+  }, {
+    "TerritoryCode" : "TT",
+    "TerritoryShortName" : "Trinidad and Tobago"
+  }, {
+    "TerritoryCode" : "TN",
+    "TerritoryShortName" : "Tunisia"
+  }, {
+    "TerritoryCode" : "TM",
+    "TerritoryShortName" : "Turkmenistan"
+  }, {
+    "TerritoryCode" : "TC",
+    "TerritoryShortName" : "Turks and Caicos Islands"
+  }, {
+    "TerritoryCode" : "TV",
+    "TerritoryShortName" : "Tuvalu"
+  }, {
+    "TerritoryCode" : "TR",
+    "TerritoryShortName" : "Türkiye"
+  }, {
+    "TerritoryCode" : "UG",
+    "TerritoryShortName" : "Uganda"
+  }, {
+    "TerritoryCode" : "UA",
+    "TerritoryShortName" : "Ukraine"
+  }, {
+    "TerritoryCode" : "AE",
+    "TerritoryShortName" : "United Arab Emirates"
+  }, {
+    "TerritoryCode" : "GB",
+    "TerritoryShortName" : "United Kingdom"
+  }, {
+    "TerritoryCode" : "US",
+    "TerritoryShortName" : "United States"
+  }, {
+    "TerritoryCode" : "UM",
+    "TerritoryShortName" : "United States Minor Outlying Islands"
+  }, {
+    "TerritoryCode" : "UY",
+    "TerritoryShortName" : "Uruguay"
+  }, {
+    "TerritoryCode" : "UZ",
+    "TerritoryShortName" : "Uzbekistan"
+  }, {
+    "TerritoryCode" : "VU",
+    "TerritoryShortName" : "Vanuatu"
+  }, {
+    "TerritoryCode" : "VE",
+    "TerritoryShortName" : "Venezuela"
+  }, {
+    "TerritoryCode" : "VN",
+    "TerritoryShortName" : "Viet Nam"
+  }, {
+    "TerritoryCode" : "VG",
+    "TerritoryShortName" : "Virgin Islands, British"
+  }, {
+    "TerritoryCode" : "VI",
+    "TerritoryShortName" : "Virgin Islands, U.S."
+  }, {
+    "TerritoryCode" : "WF",
+    "TerritoryShortName" : "Wallis and Futuna"
+  }, {
+    "TerritoryCode" : "EH",
+    "TerritoryShortName" : "Western Sahara"
+  }, {
+    "TerritoryCode" : "YE",
+    "TerritoryShortName" : "Yemen"
+  }, {
+    "TerritoryCode" : "ZM",
+    "TerritoryShortName" : "Zambia"
+  }, {
+    "TerritoryCode" : "ZW",
+    "TerritoryShortName" : "Zimbabwe"
+  } ],
+  "count" : 250,
+  "hasMore" : false,
+  "limit" : 500,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEDictionaries/1/lov/countries",
+    "name" : "countries",
+    "kind" : "collection"
+  } ]
+}

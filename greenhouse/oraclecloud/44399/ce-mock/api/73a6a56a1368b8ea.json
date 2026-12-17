@@ -1,0 +1,1513 @@
+{
+  "items" : [ {
+    "GeographyName" : "Afghanistan",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464744,
+    "TimezoneCode" : null,
+    "CountryCode" : "AF"
+  }, {
+    "GeographyName" : "Aland Islands",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464783,
+    "TimezoneCode" : null,
+    "CountryCode" : "AX"
+  }, {
+    "GeographyName" : "Albania",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464753,
+    "TimezoneCode" : null,
+    "CountryCode" : "AL"
+  }, {
+    "GeographyName" : "Algeria",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464924,
+    "TimezoneCode" : null,
+    "CountryCode" : "DZ"
+  }, {
+    "GeographyName" : "American Samoa",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464771,
+    "TimezoneCode" : null,
+    "CountryCode" : "AS"
+  }, {
+    "GeographyName" : "Andorra",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464738,
+    "TimezoneCode" : null,
+    "CountryCode" : "AD"
+  }, {
+    "GeographyName" : "Angola",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464762,
+    "TimezoneCode" : null,
+    "CountryCode" : "AO"
+  }, {
+    "GeographyName" : "Anguilla",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464750,
+    "TimezoneCode" : null,
+    "CountryCode" : "AI"
+  }, {
+    "GeographyName" : "Antarctica",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464765,
+    "TimezoneCode" : null,
+    "CountryCode" : "AQ"
+  }, {
+    "GeographyName" : "Antigua and Barbuda",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464747,
+    "TimezoneCode" : null,
+    "CountryCode" : "AG"
+  }, {
+    "GeographyName" : "Argentina",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464768,
+    "TimezoneCode" : null,
+    "CountryCode" : "AR"
+  }, {
+    "GeographyName" : "Armenia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464756,
+    "TimezoneCode" : null,
+    "CountryCode" : "AM"
+  }, {
+    "GeographyName" : "Aruba",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464780,
+    "TimezoneCode" : null,
+    "CountryCode" : "AW"
+  }, {
+    "GeographyName" : "Australia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464777,
+    "TimezoneCode" : null,
+    "CountryCode" : "AU"
+  }, {
+    "GeographyName" : "Austria",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464774,
+    "TimezoneCode" : null,
+    "CountryCode" : "AT"
+  }, {
+    "GeographyName" : "Azerbaijan",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464786,
+    "TimezoneCode" : null,
+    "CountryCode" : "AZ"
+  }, {
+    "GeographyName" : "Bahamas",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464834,
+    "TimezoneCode" : null,
+    "CountryCode" : "BS"
+  }, {
+    "GeographyName" : "Bahrain",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464807,
+    "TimezoneCode" : null,
+    "CountryCode" : "BH"
+  }, {
+    "GeographyName" : "Bangladesh",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464795,
+    "TimezoneCode" : null,
+    "CountryCode" : "BD"
+  }, {
+    "GeographyName" : "Barbados",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464792,
+    "TimezoneCode" : null,
+    "CountryCode" : "BB"
+  }, {
+    "GeographyName" : "Belarus",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464846,
+    "TimezoneCode" : null,
+    "CountryCode" : "BY"
+  }, {
+    "GeographyName" : "Belgium",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464798,
+    "TimezoneCode" : null,
+    "CountryCode" : "BE"
+  }, {
+    "GeographyName" : "Belize",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464849,
+    "TimezoneCode" : null,
+    "CountryCode" : "BZ"
+  }, {
+    "GeographyName" : "Benin",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464813,
+    "TimezoneCode" : null,
+    "CountryCode" : "BJ"
+  }, {
+    "GeographyName" : "Bermuda",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464819,
+    "TimezoneCode" : null,
+    "CountryCode" : "BM"
+  }, {
+    "GeographyName" : "Bhutan",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464837,
+    "TimezoneCode" : null,
+    "CountryCode" : "BT"
+  }, {
+    "GeographyName" : "Bolivia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464825,
+    "TimezoneCode" : null,
+    "CountryCode" : "BO"
+  }, {
+    "GeographyName" : "Bosnia and Herzegovina",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464789,
+    "TimezoneCode" : null,
+    "CountryCode" : "BA"
+  }, {
+    "GeographyName" : "Botswana",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464843,
+    "TimezoneCode" : null,
+    "CountryCode" : "BW"
+  }, {
+    "GeographyName" : "Bouvet Island",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464840,
+    "TimezoneCode" : null,
+    "CountryCode" : "BV"
+  }, {
+    "GeographyName" : "Brazil",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464831,
+    "TimezoneCode" : null,
+    "CountryCode" : "BR"
+  }, {
+    "GeographyName" : "British Indian Ocean Territory",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471056,
+    "TimezoneCode" : null,
+    "CountryCode" : "IO"
+  }, {
+    "GeographyName" : "Brunei Darussalam",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464822,
+    "TimezoneCode" : null,
+    "CountryCode" : "BN"
+  }, {
+    "GeographyName" : "Bulgaria",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464804,
+    "TimezoneCode" : null,
+    "CountryCode" : "BG"
+  }, {
+    "GeographyName" : "Burkina Faso",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464801,
+    "TimezoneCode" : null,
+    "CountryCode" : "BF"
+  }, {
+    "GeographyName" : "Burundi",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464810,
+    "TimezoneCode" : null,
+    "CountryCode" : "BI"
+  }, {
+    "GeographyName" : "Cabo Verde",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464894,
+    "TimezoneCode" : null,
+    "CountryCode" : "CV"
+  }, {
+    "GeographyName" : "Cambodia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471089,
+    "TimezoneCode" : null,
+    "CountryCode" : "KH"
+  }, {
+    "GeographyName" : "Cameroon",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464879,
+    "TimezoneCode" : null,
+    "CountryCode" : "CM"
+  }, {
+    "GeographyName" : "Canada",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464852,
+    "TimezoneCode" : null,
+    "CountryCode" : "CA"
+  }, {
+    "GeographyName" : "Caribbean Netherlands",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464828,
+    "TimezoneCode" : null,
+    "CountryCode" : "BQ"
+  }, {
+    "GeographyName" : "Cayman Islands",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471110,
+    "TimezoneCode" : null,
+    "CountryCode" : "KY"
+  }, {
+    "GeographyName" : "Central African Republic",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464861,
+    "TimezoneCode" : null,
+    "CountryCode" : "CF"
+  }, {
+    "GeographyName" : "Chad",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471380,
+    "TimezoneCode" : null,
+    "CountryCode" : "TD"
+  }, {
+    "GeographyName" : "Chile",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464876,
+    "TimezoneCode" : null,
+    "CountryCode" : "CL"
+  }, {
+    "GeographyName" : "China",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464882,
+    "TimezoneCode" : null,
+    "CountryCode" : "CN"
+  }, {
+    "GeographyName" : "Christmas Island",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464900,
+    "TimezoneCode" : null,
+    "CountryCode" : "CX"
+  }, {
+    "GeographyName" : "Cocos (Keeling) Islands",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464855,
+    "TimezoneCode" : null,
+    "CountryCode" : "CC"
+  }, {
+    "GeographyName" : "Colombia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464885,
+    "TimezoneCode" : null,
+    "CountryCode" : "CO"
+  }, {
+    "GeographyName" : "Comoros",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471095,
+    "TimezoneCode" : null,
+    "CountryCode" : "KM"
+  }, {
+    "GeographyName" : "Congo-Brazzaville",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464864,
+    "TimezoneCode" : null,
+    "CountryCode" : "CG"
+  }, {
+    "GeographyName" : "Cook Islands",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464873,
+    "TimezoneCode" : null,
+    "CountryCode" : "CK"
+  }, {
+    "GeographyName" : "Costa Rica",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464888,
+    "TimezoneCode" : null,
+    "CountryCode" : "CR"
+  }, {
+    "GeographyName" : "Cote d'Ivoire",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464870,
+    "TimezoneCode" : null,
+    "CountryCode" : "CI"
+  }, {
+    "GeographyName" : "Croatia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471032,
+    "TimezoneCode" : null,
+    "CountryCode" : "HR"
+  }, {
+    "GeographyName" : "Cuba",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464891,
+    "TimezoneCode" : null,
+    "CountryCode" : "CU"
+  }, {
+    "GeographyName" : "Curacao",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464897,
+    "TimezoneCode" : null,
+    "CountryCode" : "CW"
+  }, {
+    "GeographyName" : "Cyprus",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464903,
+    "TimezoneCode" : null,
+    "CountryCode" : "CY"
+  }, {
+    "GeographyName" : "Czech Republic",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464906,
+    "TimezoneCode" : null,
+    "CountryCode" : "CZ"
+  }, {
+    "GeographyName" : "Denmark",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464915,
+    "TimezoneCode" : null,
+    "CountryCode" : "DK"
+  }, {
+    "GeographyName" : "Djibouti",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464912,
+    "TimezoneCode" : null,
+    "CountryCode" : "DJ"
+  }, {
+    "GeographyName" : "Dominica",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464918,
+    "TimezoneCode" : null,
+    "CountryCode" : "DM"
+  }, {
+    "GeographyName" : "Dominican Republic",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464921,
+    "TimezoneCode" : null,
+    "CountryCode" : "DO"
+  }, {
+    "GeographyName" : "DR Congo-Kinshasa",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464858,
+    "TimezoneCode" : null,
+    "CountryCode" : "CD"
+  }, {
+    "GeographyName" : "Ecuador",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464927,
+    "TimezoneCode" : null,
+    "CountryCode" : "EC"
+  }, {
+    "GeographyName" : "Egypt",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464933,
+    "TimezoneCode" : null,
+    "CountryCode" : "EG"
+  }, {
+    "GeographyName" : "El Salvador",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471365,
+    "TimezoneCode" : null,
+    "CountryCode" : "SV"
+  }, {
+    "GeographyName" : "Equatorial Guinea",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471002,
+    "TimezoneCode" : null,
+    "CountryCode" : "GQ"
+  }, {
+    "GeographyName" : "Eritrea",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464939,
+    "TimezoneCode" : null,
+    "CountryCode" : "ER"
+  }, {
+    "GeographyName" : "Estonia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464930,
+    "TimezoneCode" : null,
+    "CountryCode" : "EE"
+  }, {
+    "GeographyName" : "Eswatini",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471374,
+    "TimezoneCode" : null,
+    "CountryCode" : "SZ"
+  }, {
+    "GeographyName" : "Ethiopia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464945,
+    "TimezoneCode" : null,
+    "CountryCode" : "ET"
+  }, {
+    "GeographyName" : "Falkland Islands (Malvinas)",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464954,
+    "TimezoneCode" : null,
+    "CountryCode" : "FK"
+  }, {
+    "GeographyName" : "Faroe Islands",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464960,
+    "TimezoneCode" : null,
+    "CountryCode" : "FO"
+  }, {
+    "GeographyName" : "Fiji",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464951,
+    "TimezoneCode" : null,
+    "CountryCode" : "FJ"
+  }, {
+    "GeographyName" : "Finland",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464948,
+    "TimezoneCode" : null,
+    "CountryCode" : "FI"
+  }, {
+    "GeographyName" : "France",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464963,
+    "TimezoneCode" : null,
+    "CountryCode" : "FR"
+  }, {
+    "GeographyName" : "French Guiana",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464978,
+    "TimezoneCode" : null,
+    "CountryCode" : "GF"
+  }, {
+    "GeographyName" : "French Polynesia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471263,
+    "TimezoneCode" : null,
+    "CountryCode" : "PF"
+  }, {
+    "GeographyName" : "French Southern Territories",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471383,
+    "TimezoneCode" : null,
+    "CountryCode" : "TF"
+  }, {
+    "GeographyName" : "Gabon",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464966,
+    "TimezoneCode" : null,
+    "CountryCode" : "GA"
+  }, {
+    "GeographyName" : "Gambia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464993,
+    "TimezoneCode" : null,
+    "CountryCode" : "GM"
+  }, {
+    "GeographyName" : "Georgia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464975,
+    "TimezoneCode" : null,
+    "CountryCode" : "GE"
+  }, {
+    "GeographyName" : "Germany",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464909,
+    "TimezoneCode" : null,
+    "CountryCode" : "DE"
+  }, {
+    "GeographyName" : "Ghana",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464984,
+    "TimezoneCode" : null,
+    "CountryCode" : "GH"
+  }, {
+    "GeographyName" : "Gibraltar",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464987,
+    "TimezoneCode" : null,
+    "CountryCode" : "GI"
+  }, {
+    "GeographyName" : "Greece",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471005,
+    "TimezoneCode" : null,
+    "CountryCode" : "GR"
+  }, {
+    "GeographyName" : "Greenland",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464990,
+    "TimezoneCode" : null,
+    "CountryCode" : "GL"
+  }, {
+    "GeographyName" : "Grenada",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464972,
+    "TimezoneCode" : null,
+    "CountryCode" : "GD"
+  }, {
+    "GeographyName" : "Guadeloupe",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464999,
+    "TimezoneCode" : null,
+    "CountryCode" : "GP"
+  }, {
+    "GeographyName" : "Guam",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471014,
+    "TimezoneCode" : null,
+    "CountryCode" : "GU"
+  }, {
+    "GeographyName" : "Guatemala",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471011,
+    "TimezoneCode" : null,
+    "CountryCode" : "GT"
+  }, {
+    "GeographyName" : "Guernsey",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464981,
+    "TimezoneCode" : null,
+    "CountryCode" : "GG"
+  }, {
+    "GeographyName" : "Guinea",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464996,
+    "TimezoneCode" : null,
+    "CountryCode" : "GN"
+  }, {
+    "GeographyName" : "Guinea-Bissau",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471017,
+    "TimezoneCode" : null,
+    "CountryCode" : "GW"
+  }, {
+    "GeographyName" : "Guyana",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471020,
+    "TimezoneCode" : null,
+    "CountryCode" : "GY"
+  }, {
+    "GeographyName" : "Haiti",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471035,
+    "TimezoneCode" : null,
+    "CountryCode" : "HT"
+  }, {
+    "GeographyName" : "Heard Island and McDonald Islands",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471026,
+    "TimezoneCode" : null,
+    "CountryCode" : "HM"
+  }, {
+    "GeographyName" : "Holy See (Vatican City State)",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471443,
+    "TimezoneCode" : null,
+    "CountryCode" : "VA"
+  }, {
+    "GeographyName" : "Honduras",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471029,
+    "TimezoneCode" : null,
+    "CountryCode" : "HN"
+  }, {
+    "GeographyName" : "Hong Kong",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471023,
+    "TimezoneCode" : null,
+    "CountryCode" : "HK"
+  }, {
+    "GeographyName" : "Hungary",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471038,
+    "TimezoneCode" : null,
+    "CountryCode" : "HU"
+  }, {
+    "GeographyName" : "Iceland",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471065,
+    "TimezoneCode" : null,
+    "CountryCode" : "IS"
+  }, {
+    "GeographyName" : "India",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471053,
+    "TimezoneCode" : null,
+    "CountryCode" : "IN"
+  }, {
+    "GeographyName" : "Indonesia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471041,
+    "TimezoneCode" : null,
+    "CountryCode" : "ID"
+  }, {
+    "GeographyName" : "Iran, Islamic Republic of",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471062,
+    "TimezoneCode" : null,
+    "CountryCode" : "IR"
+  }, {
+    "GeographyName" : "Iraq",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471059,
+    "TimezoneCode" : null,
+    "CountryCode" : "IQ"
+  }, {
+    "GeographyName" : "Ireland",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471044,
+    "TimezoneCode" : null,
+    "CountryCode" : "IE"
+  }, {
+    "GeographyName" : "Isle of Man",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471050,
+    "TimezoneCode" : null,
+    "CountryCode" : "IM"
+  }, {
+    "GeographyName" : "Israel",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471047,
+    "TimezoneCode" : null,
+    "CountryCode" : "IL"
+  }, {
+    "GeographyName" : "Italy",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471068,
+    "TimezoneCode" : null,
+    "CountryCode" : "IT"
+  }, {
+    "GeographyName" : "Jamaica",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471074,
+    "TimezoneCode" : null,
+    "CountryCode" : "JM"
+  }, {
+    "GeographyName" : "Japan",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471080,
+    "TimezoneCode" : null,
+    "CountryCode" : "JP"
+  }, {
+    "GeographyName" : "Jersey",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471071,
+    "TimezoneCode" : null,
+    "CountryCode" : "JE"
+  }, {
+    "GeographyName" : "Jordan",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471077,
+    "TimezoneCode" : null,
+    "CountryCode" : "JO"
+  }, {
+    "GeographyName" : "Kazakhstan",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471113,
+    "TimezoneCode" : null,
+    "CountryCode" : "KZ"
+  }, {
+    "GeographyName" : "Kenya",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471083,
+    "TimezoneCode" : null,
+    "CountryCode" : "KE"
+  }, {
+    "GeographyName" : "Kiribati",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471092,
+    "TimezoneCode" : null,
+    "CountryCode" : "KI"
+  }, {
+    "GeographyName" : "Korea, Democratic People's Republic of",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471101,
+    "TimezoneCode" : null,
+    "CountryCode" : "KP"
+  }, {
+    "GeographyName" : "Korea, Republic of",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471104,
+    "TimezoneCode" : null,
+    "CountryCode" : "KR"
+  }, {
+    "GeographyName" : "Kosovo",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471470,
+    "TimezoneCode" : null,
+    "CountryCode" : "XK"
+  }, {
+    "GeographyName" : "Kuwait",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471107,
+    "TimezoneCode" : null,
+    "CountryCode" : "KW"
+  }, {
+    "GeographyName" : "Kyrgyzstan",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471086,
+    "TimezoneCode" : null,
+    "CountryCode" : "KG"
+  }, {
+    "GeographyName" : "Lao People's Democratic Republic",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471116,
+    "TimezoneCode" : null,
+    "CountryCode" : "LA"
+  }, {
+    "GeographyName" : "Latvia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471143,
+    "TimezoneCode" : null,
+    "CountryCode" : "LV"
+  }, {
+    "GeographyName" : "Lebanon",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471119,
+    "TimezoneCode" : null,
+    "CountryCode" : "LB"
+  }, {
+    "GeographyName" : "Lesotho",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471134,
+    "TimezoneCode" : null,
+    "CountryCode" : "LS"
+  }, {
+    "GeographyName" : "Liberia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471131,
+    "TimezoneCode" : null,
+    "CountryCode" : "LR"
+  }, {
+    "GeographyName" : "Libya",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471146,
+    "TimezoneCode" : null,
+    "CountryCode" : "LY"
+  }, {
+    "GeographyName" : "Liechtenstein",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471125,
+    "TimezoneCode" : null,
+    "CountryCode" : "LI"
+  }, {
+    "GeographyName" : "Lithuania",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471137,
+    "TimezoneCode" : null,
+    "CountryCode" : "LT"
+  }, {
+    "GeographyName" : "Luxembourg",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471140,
+    "TimezoneCode" : null,
+    "CountryCode" : "LU"
+  }, {
+    "GeographyName" : "Macao",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471182,
+    "TimezoneCode" : null,
+    "CountryCode" : "MO"
+  }, {
+    "GeographyName" : "Madagascar",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471164,
+    "TimezoneCode" : null,
+    "CountryCode" : "MG"
+  }, {
+    "GeographyName" : "Malawi",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471206,
+    "TimezoneCode" : null,
+    "CountryCode" : "MW"
+  }, {
+    "GeographyName" : "Malaysia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471212,
+    "TimezoneCode" : null,
+    "CountryCode" : "MY"
+  }, {
+    "GeographyName" : "Maldives",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471203,
+    "TimezoneCode" : null,
+    "CountryCode" : "MV"
+  }, {
+    "GeographyName" : "Mali",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471173,
+    "TimezoneCode" : null,
+    "CountryCode" : "ML"
+  }, {
+    "GeographyName" : "Malta",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471197,
+    "TimezoneCode" : null,
+    "CountryCode" : "MT"
+  }, {
+    "GeographyName" : "Marshall Islands",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471167,
+    "TimezoneCode" : null,
+    "CountryCode" : "MH"
+  }, {
+    "GeographyName" : "Martinique",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471188,
+    "TimezoneCode" : null,
+    "CountryCode" : "MQ"
+  }, {
+    "GeographyName" : "Mauritania",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471191,
+    "TimezoneCode" : null,
+    "CountryCode" : "MR"
+  }, {
+    "GeographyName" : "Mauritius",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471200,
+    "TimezoneCode" : null,
+    "CountryCode" : "MU"
+  }, {
+    "GeographyName" : "Mayotte",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471476,
+    "TimezoneCode" : null,
+    "CountryCode" : "YT"
+  }, {
+    "GeographyName" : "Mexico",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471209,
+    "TimezoneCode" : null,
+    "CountryCode" : "MX"
+  }, {
+    "GeographyName" : "Micronesia, Federated States of",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464957,
+    "TimezoneCode" : null,
+    "CountryCode" : "FM"
+  }, {
+    "GeographyName" : "Moldova",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471155,
+    "TimezoneCode" : null,
+    "CountryCode" : "MD"
+  }, {
+    "GeographyName" : "Monaco",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471152,
+    "TimezoneCode" : null,
+    "CountryCode" : "MC"
+  }, {
+    "GeographyName" : "Mongolia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471179,
+    "TimezoneCode" : null,
+    "CountryCode" : "MN"
+  }, {
+    "GeographyName" : "Montenegro",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471158,
+    "TimezoneCode" : null,
+    "CountryCode" : "ME"
+  }, {
+    "GeographyName" : "Montserrat",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471194,
+    "TimezoneCode" : null,
+    "CountryCode" : "MS"
+  }, {
+    "GeographyName" : "Morocco",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471149,
+    "TimezoneCode" : null,
+    "CountryCode" : "MA"
+  }, {
+    "GeographyName" : "Mozambique",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471215,
+    "TimezoneCode" : null,
+    "CountryCode" : "MZ"
+  }, {
+    "GeographyName" : "Myanmar",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471176,
+    "TimezoneCode" : null,
+    "CountryCode" : "MM"
+  }, {
+    "GeographyName" : "Namibia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471218,
+    "TimezoneCode" : null,
+    "CountryCode" : "NA"
+  }, {
+    "GeographyName" : "Nauru",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471245,
+    "TimezoneCode" : null,
+    "CountryCode" : "NR"
+  }, {
+    "GeographyName" : "Nepal",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471242,
+    "TimezoneCode" : null,
+    "CountryCode" : "NP"
+  }, {
+    "GeographyName" : "Netherlands",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471236,
+    "TimezoneCode" : null,
+    "CountryCode" : "NL"
+  }, {
+    "GeographyName" : "Netherlands Antilles",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464759,
+    "TimezoneCode" : null,
+    "CountryCode" : "AN"
+  }, {
+    "GeographyName" : "New Caledonia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471221,
+    "TimezoneCode" : null,
+    "CountryCode" : "NC"
+  }, {
+    "GeographyName" : "New Zealand",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471251,
+    "TimezoneCode" : null,
+    "CountryCode" : "NZ"
+  }, {
+    "GeographyName" : "Nicaragua",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471233,
+    "TimezoneCode" : null,
+    "CountryCode" : "NI"
+  }, {
+    "GeographyName" : "Niger",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471224,
+    "TimezoneCode" : null,
+    "CountryCode" : "NE"
+  }, {
+    "GeographyName" : "Nigeria",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471230,
+    "TimezoneCode" : null,
+    "CountryCode" : "NG"
+  }, {
+    "GeographyName" : "Niue",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471248,
+    "TimezoneCode" : null,
+    "CountryCode" : "NU"
+  }, {
+    "GeographyName" : "Norfolk Island",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471227,
+    "TimezoneCode" : null,
+    "CountryCode" : "NF"
+  }, {
+    "GeographyName" : "North Macedonia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471170,
+    "TimezoneCode" : null,
+    "CountryCode" : "MK"
+  }, {
+    "GeographyName" : "Northern Mariana Islands",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471185,
+    "TimezoneCode" : null,
+    "CountryCode" : "MP"
+  }, {
+    "GeographyName" : "Norway",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471239,
+    "TimezoneCode" : null,
+    "CountryCode" : "NO"
+  }, {
+    "GeographyName" : "Oman",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471254,
+    "TimezoneCode" : null,
+    "CountryCode" : "OM"
+  }, {
+    "GeographyName" : "Pakistan",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471272,
+    "TimezoneCode" : null,
+    "CountryCode" : "PK"
+  }, {
+    "GeographyName" : "Palau",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471293,
+    "TimezoneCode" : null,
+    "CountryCode" : "PW"
+  }, {
+    "GeographyName" : "Palestine, State of",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471287,
+    "TimezoneCode" : null,
+    "CountryCode" : "PS"
+  }, {
+    "GeographyName" : "Panama",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471257,
+    "TimezoneCode" : null,
+    "CountryCode" : "PA"
+  }, {
+    "GeographyName" : "Papua New Guinea",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471266,
+    "TimezoneCode" : null,
+    "CountryCode" : "PG"
+  }, {
+    "GeographyName" : "Paraguay",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471296,
+    "TimezoneCode" : null,
+    "CountryCode" : "PY"
+  }, {
+    "GeographyName" : "Peru",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471260,
+    "TimezoneCode" : null,
+    "CountryCode" : "PE"
+  }, {
+    "GeographyName" : "Philippines",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471269,
+    "TimezoneCode" : null,
+    "CountryCode" : "PH"
+  }, {
+    "GeographyName" : "Pitcairn",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471281,
+    "TimezoneCode" : null,
+    "CountryCode" : "PN"
+  }, {
+    "GeographyName" : "Poland",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471275,
+    "TimezoneCode" : null,
+    "CountryCode" : "PL"
+  }, {
+    "GeographyName" : "Portugal",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471290,
+    "TimezoneCode" : null,
+    "CountryCode" : "PT"
+  }, {
+    "GeographyName" : "Puerto Rico",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471284,
+    "TimezoneCode" : null,
+    "CountryCode" : "PR"
+  }, {
+    "GeographyName" : "Qatar",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471299,
+    "TimezoneCode" : null,
+    "CountryCode" : "QA"
+  }, {
+    "GeographyName" : "Reunion",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471302,
+    "TimezoneCode" : null,
+    "CountryCode" : "RE"
+  }, {
+    "GeographyName" : "Romania",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471305,
+    "TimezoneCode" : null,
+    "CountryCode" : "RO"
+  }, {
+    "GeographyName" : "Russian Federation",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471311,
+    "TimezoneCode" : null,
+    "CountryCode" : "RU"
+  }, {
+    "GeographyName" : "Rwanda",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471314,
+    "TimezoneCode" : null,
+    "CountryCode" : "RW"
+  }, {
+    "GeographyName" : "Saint Barthelemy",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464816,
+    "TimezoneCode" : null,
+    "CountryCode" : "BL"
+  }, {
+    "GeographyName" : "Saint Helena, Ascension and Tristan da Cunha",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471335,
+    "TimezoneCode" : null,
+    "CountryCode" : "SH"
+  }, {
+    "GeographyName" : "Saint Kitts and Nevis",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471098,
+    "TimezoneCode" : null,
+    "CountryCode" : "KN"
+  }, {
+    "GeographyName" : "Saint Lucia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471122,
+    "TimezoneCode" : null,
+    "CountryCode" : "LC"
+  }, {
+    "GeographyName" : "Saint Martin (French part)",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471161,
+    "TimezoneCode" : null,
+    "CountryCode" : "MF"
+  }, {
+    "GeographyName" : "Saint Pierre and Miquelon",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471278,
+    "TimezoneCode" : null,
+    "CountryCode" : "PM"
+  }, {
+    "GeographyName" : "Saint Vincent and the Grenadines",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471446,
+    "TimezoneCode" : null,
+    "CountryCode" : "VC"
+  }, {
+    "GeographyName" : "Samoa",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471467,
+    "TimezoneCode" : null,
+    "CountryCode" : "WS"
+  }, {
+    "GeographyName" : "San Marino",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471350,
+    "TimezoneCode" : null,
+    "CountryCode" : "SM"
+  }, {
+    "GeographyName" : "Sao Tome and Principe",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471362,
+    "TimezoneCode" : null,
+    "CountryCode" : "ST"
+  }, {
+    "GeographyName" : "Saudi Arabia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471317,
+    "TimezoneCode" : null,
+    "CountryCode" : "SA"
+  }, {
+    "GeographyName" : "Senegal",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471353,
+    "TimezoneCode" : null,
+    "CountryCode" : "SN"
+  }, {
+    "GeographyName" : "Serbia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471308,
+    "TimezoneCode" : null,
+    "CountryCode" : "RS"
+  }, {
+    "GeographyName" : "Seychelles",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471323,
+    "TimezoneCode" : null,
+    "CountryCode" : "SC"
+  }, {
+    "GeographyName" : "Sierra Leone",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471347,
+    "TimezoneCode" : null,
+    "CountryCode" : "SL"
+  }, {
+    "GeographyName" : "Singapore",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471332,
+    "TimezoneCode" : null,
+    "CountryCode" : "SG"
+  }, {
+    "GeographyName" : "Sint Maarten",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471368,
+    "TimezoneCode" : null,
+    "CountryCode" : "SX"
+  }, {
+    "GeographyName" : "Slovakia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471344,
+    "TimezoneCode" : null,
+    "CountryCode" : "SK"
+  }, {
+    "GeographyName" : "Slovenia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471338,
+    "TimezoneCode" : null,
+    "CountryCode" : "SI"
+  }, {
+    "GeographyName" : "Solomon Islands",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471320,
+    "TimezoneCode" : null,
+    "CountryCode" : "SB"
+  }, {
+    "GeographyName" : "Somalia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471356,
+    "TimezoneCode" : null,
+    "CountryCode" : "SO"
+  }, {
+    "GeographyName" : "South Africa",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471479,
+    "TimezoneCode" : null,
+    "CountryCode" : "ZA"
+  }, {
+    "GeographyName" : "South Georgia and the South Sandwich Islands",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471008,
+    "TimezoneCode" : null,
+    "CountryCode" : "GS"
+  }, {
+    "GeographyName" : "Spain",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464942,
+    "TimezoneCode" : null,
+    "CountryCode" : "ES"
+  }, {
+    "GeographyName" : "Sri Lanka",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471128,
+    "TimezoneCode" : null,
+    "CountryCode" : "LK"
+  }, {
+    "GeographyName" : "Sudan",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471326,
+    "TimezoneCode" : null,
+    "CountryCode" : "SD"
+  }, {
+    "GeographyName" : "Suriname",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471359,
+    "TimezoneCode" : null,
+    "CountryCode" : "SR"
+  }, {
+    "GeographyName" : "Svalbard and Jan Mayen",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471341,
+    "TimezoneCode" : null,
+    "CountryCode" : "SJ"
+  }, {
+    "GeographyName" : "Sweden",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471329,
+    "TimezoneCode" : null,
+    "CountryCode" : "SE"
+  }, {
+    "GeographyName" : "Switzerland",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464867,
+    "TimezoneCode" : null,
+    "CountryCode" : "CH"
+  }, {
+    "GeographyName" : "Syrian Arab Republic",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471371,
+    "TimezoneCode" : null,
+    "CountryCode" : "SY"
+  }, {
+    "GeographyName" : "Taiwan",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471419,
+    "TimezoneCode" : null,
+    "CountryCode" : "TW"
+  }, {
+    "GeographyName" : "Tajikistan",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471392,
+    "TimezoneCode" : null,
+    "CountryCode" : "TJ"
+  }, {
+    "GeographyName" : "Tanzania, United Republic of",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471422,
+    "TimezoneCode" : null,
+    "CountryCode" : "TZ"
+  }, {
+    "GeographyName" : "Thailand",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471389,
+    "TimezoneCode" : null,
+    "CountryCode" : "TH"
+  }, {
+    "GeographyName" : "Timor-Leste",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471398,
+    "TimezoneCode" : null,
+    "CountryCode" : "TL"
+  }, {
+    "GeographyName" : "Togo",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471386,
+    "TimezoneCode" : null,
+    "CountryCode" : "TG"
+  }, {
+    "GeographyName" : "Tokelau",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471395,
+    "TimezoneCode" : null,
+    "CountryCode" : "TK"
+  }, {
+    "GeographyName" : "Tonga",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471407,
+    "TimezoneCode" : null,
+    "CountryCode" : "TO"
+  }, {
+    "GeographyName" : "Trinidad and Tobago",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471413,
+    "TimezoneCode" : null,
+    "CountryCode" : "TT"
+  }, {
+    "GeographyName" : "Tunisia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471404,
+    "TimezoneCode" : null,
+    "CountryCode" : "TN"
+  }, {
+    "GeographyName" : "Turkmenistan",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471401,
+    "TimezoneCode" : null,
+    "CountryCode" : "TM"
+  }, {
+    "GeographyName" : "Turks and Caicos Islands",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471377,
+    "TimezoneCode" : null,
+    "CountryCode" : "TC"
+  }, {
+    "GeographyName" : "Tuvalu",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471416,
+    "TimezoneCode" : null,
+    "CountryCode" : "TV"
+  }, {
+    "GeographyName" : "Türkiye",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471410,
+    "TimezoneCode" : null,
+    "CountryCode" : "TR"
+  }, {
+    "GeographyName" : "Uganda",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471428,
+    "TimezoneCode" : null,
+    "CountryCode" : "UG"
+  }, {
+    "GeographyName" : "Ukraine",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471425,
+    "TimezoneCode" : null,
+    "CountryCode" : "UA"
+  }, {
+    "GeographyName" : "United Arab Emirates",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464741,
+    "TimezoneCode" : null,
+    "CountryCode" : "AE"
+  }, {
+    "GeographyName" : "United Kingdom",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464969,
+    "TimezoneCode" : null,
+    "CountryCode" : "GB"
+  }, {
+    "GeographyName" : "United States",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471434,
+    "TimezoneCode" : null,
+    "CountryCode" : "US"
+  }, {
+    "GeographyName" : "United States Minor Outlying Islands",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471431,
+    "TimezoneCode" : null,
+    "CountryCode" : "UM"
+  }, {
+    "GeographyName" : "Uruguay",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471437,
+    "TimezoneCode" : null,
+    "CountryCode" : "UY"
+  }, {
+    "GeographyName" : "Uzbekistan",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471440,
+    "TimezoneCode" : null,
+    "CountryCode" : "UZ"
+  }, {
+    "GeographyName" : "Vanuatu",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471461,
+    "TimezoneCode" : null,
+    "CountryCode" : "VU"
+  }, {
+    "GeographyName" : "Venezuela",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471449,
+    "TimezoneCode" : null,
+    "CountryCode" : "VE"
+  }, {
+    "GeographyName" : "Viet Nam",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471458,
+    "TimezoneCode" : null,
+    "CountryCode" : "VN"
+  }, {
+    "GeographyName" : "Virgin Islands, British",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471452,
+    "TimezoneCode" : null,
+    "CountryCode" : "VG"
+  }, {
+    "GeographyName" : "Virgin Islands, U.S.",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471455,
+    "TimezoneCode" : null,
+    "CountryCode" : "VI"
+  }, {
+    "GeographyName" : "Wallis and Futuna",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471464,
+    "TimezoneCode" : null,
+    "CountryCode" : "WF"
+  }, {
+    "GeographyName" : "Western Sahara",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000464936,
+    "TimezoneCode" : null,
+    "CountryCode" : "EH"
+  }, {
+    "GeographyName" : "Yemen",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471473,
+    "TimezoneCode" : null,
+    "CountryCode" : "YE"
+  }, {
+    "GeographyName" : "Zambia",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471482,
+    "TimezoneCode" : null,
+    "CountryCode" : "ZM"
+  }, {
+    "GeographyName" : "Zimbabwe",
+    "GeographyType" : "COUNTRY",
+    "GeographyId" : 300000000471485,
+    "TimezoneCode" : null,
+    "CountryCode" : "ZW"
+  } ],
+  "count" : 250,
+  "hasMore" : false,
+  "limit" : 500,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEDictionaries/1/lov/profileCountries",
+    "name" : "profileCountries",
+    "kind" : "collection"
+  } ]
+}

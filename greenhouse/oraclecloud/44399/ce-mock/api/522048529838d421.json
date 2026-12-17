@@ -1,0 +1,88 @@
+{
+  "TerritoryCode" : "US",
+  "addressFormatDetails" : [ {
+    "TerritoryCode" : "US",
+    "Prompt" : "Address Line 1",
+    "AttributeName" : "AddressLine1",
+    "GeographyType" : null,
+    "GeographyLevel" : null,
+    "GeographyTypeInternal" : null,
+    "Maxlength" : "240",
+    "LovColumn" : null,
+    "Uidisplaytype" : "TextBox",
+    "DisplaySequence" : 11,
+    "RequiredFlag" : true
+  }, {
+    "TerritoryCode" : "US",
+    "Prompt" : "Address Line 2",
+    "AttributeName" : "AddressLine2",
+    "GeographyType" : null,
+    "GeographyLevel" : null,
+    "GeographyTypeInternal" : null,
+    "Maxlength" : "240",
+    "LovColumn" : null,
+    "Uidisplaytype" : "TextBox",
+    "DisplaySequence" : 21,
+    "RequiredFlag" : false
+  }, {
+    "TerritoryCode" : "US",
+    "Prompt" : "ZIP Code",
+    "AttributeName" : "PostalCode",
+    "GeographyType" : "POSTAL_CODE",
+    "GeographyLevel" : 5,
+    "GeographyTypeInternal" : "POSTAL_CODE",
+    "Maxlength" : "30",
+    "LovColumn" : "GeoElement5",
+    "Uidisplaytype" : "SingleChoiceList",
+    "DisplaySequence" : 41,
+    "RequiredFlag" : true
+  }, {
+    "TerritoryCode" : "US",
+    "Prompt" : "City",
+    "AttributeName" : "City",
+    "GeographyType" : "CITY",
+    "GeographyLevel" : 4,
+    "GeographyTypeInternal" : "CITY",
+    "Maxlength" : "60",
+    "LovColumn" : "GeoElement4",
+    "Uidisplaytype" : "SingleChoiceList",
+    "DisplaySequence" : 42,
+    "RequiredFlag" : true
+  }, {
+    "TerritoryCode" : "US",
+    "Prompt" : "State",
+    "AttributeName" : "Region2",
+    "GeographyType" : "STATE",
+    "GeographyLevel" : 2,
+    "GeographyTypeInternal" : "STATE",
+    "Maxlength" : "120",
+    "LovColumn" : "GeoElement2",
+    "Uidisplaytype" : "SingleChoiceList",
+    "DisplaySequence" : 43,
+    "RequiredFlag" : true
+  }, {
+    "TerritoryCode" : "US",
+    "Prompt" : "County",
+    "AttributeName" : "Region1",
+    "GeographyType" : "COUNTY",
+    "GeographyLevel" : 3,
+    "GeographyTypeInternal" : "COUNTY",
+    "Maxlength" : "120",
+    "LovColumn" : "GeoElement3",
+    "Uidisplaytype" : "SingleChoiceList",
+    "DisplaySequence" : 61,
+    "RequiredFlag" : true
+  }, {
+    "TerritoryCode" : "US",
+    "Prompt" : "Country",
+    "AttributeName" : "Country",
+    "GeographyType" : null,
+    "GeographyLevel" : 1,
+    "GeographyTypeInternal" : "COUNTRY",
+    "Maxlength" : "60",
+    "LovColumn" : null,
+    "Uidisplaytype" : "TextBox",
+    "DisplaySequence" : 71,
+    "RequiredFlag" : true
+  } ]
+}

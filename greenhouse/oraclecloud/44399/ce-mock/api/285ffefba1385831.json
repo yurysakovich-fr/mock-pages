@@ -1,0 +1,133 @@
+{
+  "items" : [ {
+    "LegislationCode" : "WW",
+    "AttributeName" : "LastName",
+    "RequiredFlag" : true,
+    "DisplaySequence" : 10,
+    "Length" : "150",
+    "Dictionary" : null,
+    "Prompt" : "Last Name",
+    "AttributeType" : "Name",
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEContactInformationMetadata/0002000000084C6173744E616D650000000AACED000577040000000A",
+      "name" : "recruitingCEContactInformationMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEContactInformationMetadata/0002000000084C6173744E616D650000000AACED000577040000000A",
+      "name" : "recruitingCEContactInformationMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "LegislationCode" : "WW",
+    "AttributeName" : "FirstName",
+    "RequiredFlag" : false,
+    "DisplaySequence" : 20,
+    "Length" : "150",
+    "Dictionary" : null,
+    "Prompt" : "First Name",
+    "AttributeType" : "Name",
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEContactInformationMetadata/00020000000946697273744E616D650000000AACED0005770400000014",
+      "name" : "recruitingCEContactInformationMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEContactInformationMetadata/00020000000946697273744E616D650000000AACED0005770400000014",
+      "name" : "recruitingCEContactInformationMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "LegislationCode" : "WW",
+    "AttributeName" : "Title",
+    "RequiredFlag" : false,
+    "DisplaySequence" : 30,
+    "Length" : "30",
+    "Dictionary" : "TITLE",
+    "Prompt" : "Title",
+    "AttributeType" : "Name",
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEContactInformationMetadata/0002000000055469746C650000000AACED000577040000001E",
+      "name" : "recruitingCEContactInformationMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEContactInformationMetadata/0002000000055469746C650000000AACED000577040000001E",
+      "name" : "recruitingCEContactInformationMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "LegislationCode" : "WW",
+    "AttributeName" : "MiddleNames",
+    "RequiredFlag" : false,
+    "DisplaySequence" : 40,
+    "Length" : "80",
+    "Dictionary" : null,
+    "Prompt" : "Middle Name",
+    "AttributeType" : "Name",
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEContactInformationMetadata/00020000000B4D6964646C654E616D65730000000AACED0005770400000028",
+      "name" : "recruitingCEContactInformationMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEContactInformationMetadata/00020000000B4D6964646C654E616D65730000000AACED0005770400000028",
+      "name" : "recruitingCEContactInformationMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "LegislationCode" : "",
+    "AttributeName" : "Email",
+    "RequiredFlag" : true,
+    "DisplaySequence" : 50,
+    "Length" : "240",
+    "Dictionary" : null,
+    "Prompt" : "Email Address",
+    "AttributeType" : "Email",
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEContactInformationMetadata/000200000005456D61696C0000000AACED0005770400000032",
+      "name" : "recruitingCEContactInformationMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEContactInformationMetadata/000200000005456D61696C0000000AACED0005770400000032",
+      "name" : "recruitingCEContactInformationMetadata",
+      "kind" : "item"
+    } ]
+  }, {
+    "LegislationCode" : "",
+    "AttributeName" : "Phone",
+    "RequiredFlag" : false,
+    "DisplaySequence" : 60,
+    "Length" : "120",
+    "Dictionary" : null,
+    "Prompt" : "Phone Number",
+    "AttributeType" : "Phone",
+    "links" : [ {
+      "rel" : "self",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEContactInformationMetadata/00020000000550686F6E650000000AACED000577040000003C",
+      "name" : "recruitingCEContactInformationMetadata",
+      "kind" : "item"
+    }, {
+      "rel" : "canonical",
+      "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEContactInformationMetadata/00020000000550686F6E650000000AACED000577040000003C",
+      "name" : "recruitingCEContactInformationMetadata",
+      "kind" : "item"
+    } ]
+  } ],
+  "count" : 6,
+  "hasMore" : false,
+  "limit" : 25,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEContactInformationMetadata",
+    "name" : "recruitingCEContactInformationMetadata",
+    "kind" : "collection"
+  } ]
+}

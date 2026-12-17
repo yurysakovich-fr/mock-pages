@@ -1,0 +1,1128 @@
+{
+  "items" : [ {
+    "CurrencyCode" : "AFN",
+    "Symbol" : "؋",
+    "Name" : "Afghani",
+    "Description" : "Afghani"
+  }, {
+    "CurrencyCode" : "DZD",
+    "Symbol" : "د.ج.‏",
+    "Name" : "Algerian Dinar",
+    "Description" : "Algerian Dinar"
+  }, {
+    "CurrencyCode" : "ADP",
+    "Symbol" : null,
+    "Name" : "Andorran Peseta",
+    "Description" : "Andorran Peseta"
+  }, {
+    "CurrencyCode" : "XAD",
+    "Symbol" : null,
+    "Name" : "Arab Accounting Dinar",
+    "Description" : "Arab Accounting Dinar"
+  }, {
+    "CurrencyCode" : "ARS",
+    "Symbol" : "$",
+    "Name" : "Argentine Peso",
+    "Description" : "Argentine Peso"
+  }, {
+    "CurrencyCode" : "AMD",
+    "Symbol" : "դր.",
+    "Name" : "Armenian Dram",
+    "Description" : "Armenian Dram"
+  }, {
+    "CurrencyCode" : "AWG",
+    "Symbol" : "ƒ",
+    "Name" : "Aruban Guilder",
+    "Description" : "Aruban Guilder"
+  }, {
+    "CurrencyCode" : "AUD",
+    "Symbol" : "$",
+    "Name" : "Australian Dollar",
+    "Description" : "Australian Dollar"
+  }, {
+    "CurrencyCode" : "AZN",
+    "Symbol" : "ман",
+    "Name" : "Azerbaijanian Manat",
+    "Description" : "Azerbaijanian Manat"
+  }, {
+    "CurrencyCode" : "BSD",
+    "Symbol" : "$",
+    "Name" : "Bahamian Dollar",
+    "Description" : "Bahamian Dollar"
+  }, {
+    "CurrencyCode" : "BHD",
+    "Symbol" : "د.ب.‏",
+    "Name" : "Bahraini Dinar",
+    "Description" : "Bahraini Dinar"
+  }, {
+    "CurrencyCode" : "THB",
+    "Symbol" : "฿",
+    "Name" : "Baht",
+    "Description" : "Baht"
+  }, {
+    "CurrencyCode" : "PAB",
+    "Symbol" : "B/.",
+    "Name" : "Balboa",
+    "Description" : "Balboa"
+  }, {
+    "CurrencyCode" : "BBD",
+    "Symbol" : "$",
+    "Name" : "Barbados Dollar",
+    "Description" : "Barbados Dollar"
+  }, {
+    "CurrencyCode" : "BYN",
+    "Symbol" : "Br",
+    "Name" : "Belarusian Ruble",
+    "Description" : "The currency of Belarus"
+  }, {
+    "CurrencyCode" : "BEF",
+    "Symbol" : "₣",
+    "Name" : "Belgian Franc",
+    "Description" : "Belgian Franc"
+  }, {
+    "CurrencyCode" : "BZD",
+    "Symbol" : "BZ$",
+    "Name" : "Belize Dollar",
+    "Description" : "Belize Dollar"
+  }, {
+    "CurrencyCode" : "BMD",
+    "Symbol" : "$",
+    "Name" : "Bermudian Dollar",
+    "Description" : "Bermudian Dollar"
+  }, {
+    "CurrencyCode" : "VES",
+    "Symbol" : "Bs",
+    "Name" : "Bolivar Soberano",
+    "Description" : "Bolivar Soberano"
+  }, {
+    "CurrencyCode" : "BOB",
+    "Symbol" : "$b",
+    "Name" : "Boliviano",
+    "Description" : "Boliviano"
+  }, {
+    "CurrencyCode" : "XBA",
+    "Symbol" : null,
+    "Name" : "Bond Markets Unit European Composite Unit (EURCO)",
+    "Description" : "The Bond Markets Currency for European Composite Unit (EURCO)"
+  }, {
+    "CurrencyCode" : "XBB",
+    "Symbol" : null,
+    "Name" : "Bond Markets Unit European Monetary Unit (E.M.U.-6)",
+    "Description" : "E.M.U.-6 is sometimes known as the European Currency Unit. Do not confuse with the settlement unit of the European Monetary Cooperation Fund (EMCF) which has the same name."
+  }, {
+    "CurrencyCode" : "XBD",
+    "Symbol" : null,
+    "Name" : "Bond Markets Unit European Unit of Account 17 (E.U.A.-17)",
+    "Description" : "The Bond Markets Currency for European Unit of Account 17 (E.U.A.-17)"
+  }, {
+    "CurrencyCode" : "XB5",
+    "Symbol" : null,
+    "Name" : "Bond Markets Unit European Unit of Account 17 (Obsolete)",
+    "Description" : "Bond Markets Unit European Unit of Account 17 (E.U.A.-17) (Obsolete)"
+  }, {
+    "CurrencyCode" : "XBC",
+    "Symbol" : null,
+    "Name" : "Bond Markets Unit European Unit of Account 9 (E.U.A.-9)",
+    "Description" : "The Bond Markets Currency for European Unit of Account 9 (E.U.A.-9)"
+  }, {
+    "CurrencyCode" : "BRL",
+    "Symbol" : "R$",
+    "Name" : "Brazilian Real",
+    "Description" : "Brazilian Real"
+  }, {
+    "CurrencyCode" : "BND",
+    "Symbol" : "$",
+    "Name" : "Brunei Dollar",
+    "Description" : "Brunei Dollar"
+  }, {
+    "CurrencyCode" : "BGN",
+    "Symbol" : "лв",
+    "Name" : "Bulgarian Lev",
+    "Description" : "Bulgarian Lev"
+  }, {
+    "CurrencyCode" : "BGL",
+    "Symbol" : "лв",
+    "Name" : "Bulgarian Lev (Obsolete)",
+    "Description" : "Lev"
+  }, {
+    "CurrencyCode" : "BIF",
+    "Symbol" : "FBu",
+    "Name" : "Burundi Franc",
+    "Description" : "Burundi Franc"
+  }, {
+    "CurrencyCode" : "XOF",
+    "Symbol" : "CFA",
+    "Name" : "CFA Franc BCEAO",
+    "Description" : "Banque Centrale des Etats de l'Afrique de l'Ouest"
+  }, {
+    "CurrencyCode" : "XAF",
+    "Symbol" : null,
+    "Name" : "CFA Franc BEAC",
+    "Description" : "Banque des Etats de l'Afrique Centrale"
+  }, {
+    "CurrencyCode" : "XPF",
+    "Symbol" : "F",
+    "Name" : "CFP Franc",
+    "Description" : "CFP Franc"
+  }, {
+    "CurrencyCode" : "CAD",
+    "Symbol" : "$",
+    "Name" : "Canadian Dollar",
+    "Description" : "Canadian Dollars"
+  }, {
+    "CurrencyCode" : "CVE",
+    "Symbol" : null,
+    "Name" : "Cape Verde Escudo",
+    "Description" : "Cape Verde Escudo"
+  }, {
+    "CurrencyCode" : "XCG",
+    "Symbol" : "Cg",
+    "Name" : "Caribbean Guilder",
+    "Description" : "Caribbean Guilder"
+  }, {
+    "CurrencyCode" : "KYD",
+    "Symbol" : "$",
+    "Name" : "Cayman Islands Dollar",
+    "Description" : "Cayman Islands Dollar"
+  }, {
+    "CurrencyCode" : "CLP",
+    "Symbol" : "$",
+    "Name" : "Chilean Peso",
+    "Description" : "Chilean Peso"
+  }, {
+    "CurrencyCode" : "COP",
+    "Symbol" : "$",
+    "Name" : "Colombian Peso",
+    "Description" : "Colombian Peso"
+  }, {
+    "CurrencyCode" : "KMF",
+    "Symbol" : null,
+    "Name" : "Comoro Franc",
+    "Description" : "Comoro Franc"
+  }, {
+    "CurrencyCode" : "BAM",
+    "Symbol" : "KM",
+    "Name" : "Convertible Marks",
+    "Description" : "Convertible Marks"
+  }, {
+    "CurrencyCode" : "NIO",
+    "Symbol" : "C$",
+    "Name" : "Cordoba Oro",
+    "Description" : "Cordoba Oro"
+  }, {
+    "CurrencyCode" : "CRC",
+    "Symbol" : "₡",
+    "Name" : "Costa Rican Colon",
+    "Description" : "Costa Rican Colon"
+  }, {
+    "CurrencyCode" : "HRD",
+    "Symbol" : null,
+    "Name" : "Croatian Dinar",
+    "Description" : "Croatian Dinar"
+  }, {
+    "CurrencyCode" : "HRK",
+    "Symbol" : "kn",
+    "Name" : "Croatian Kuna",
+    "Description" : "Croatian Kuna"
+  }, {
+    "CurrencyCode" : "CUP",
+    "Symbol" : "₱",
+    "Name" : "Cuban Peso",
+    "Description" : "Cuban Peso"
+  }, {
+    "CurrencyCode" : "CYP",
+    "Symbol" : "£",
+    "Name" : "Cyprus Pound",
+    "Description" : "Cyprus Pound"
+  }, {
+    "CurrencyCode" : "CZK",
+    "Symbol" : "Kč",
+    "Name" : "Czech Koruna",
+    "Description" : "Czech Koruna"
+  }, {
+    "CurrencyCode" : "GMD",
+    "Symbol" : "D",
+    "Name" : "Dalasi",
+    "Description" : "Dalasi"
+  }, {
+    "CurrencyCode" : "DKK",
+    "Symbol" : "kr",
+    "Name" : "Danish Krone",
+    "Description" : "Danish Krone"
+  }, {
+    "CurrencyCode" : "MKD",
+    "Symbol" : "ден",
+    "Name" : "Denar",
+    "Description" : "Denar"
+  }, {
+    "CurrencyCode" : "DEM",
+    "Symbol" : null,
+    "Name" : "Deutsche Mark",
+    "Description" : "Deutsche Mark"
+  }, {
+    "CurrencyCode" : "DJF",
+    "Symbol" : "Fdj",
+    "Name" : "Djibouti Franc",
+    "Description" : "Djibouti Franc"
+  }, {
+    "CurrencyCode" : "STN",
+    "Symbol" : "Db",
+    "Name" : "Dobra",
+    "Description" : "Dobra"
+  }, {
+    "CurrencyCode" : "DOP",
+    "Symbol" : "RD$",
+    "Name" : "Dominican Peso",
+    "Description" : "Dominican Peso"
+  }, {
+    "CurrencyCode" : "VND",
+    "Symbol" : "₫",
+    "Name" : "Dong",
+    "Description" : "Dong"
+  }, {
+    "CurrencyCode" : "GRD",
+    "Symbol" : "₯",
+    "Name" : "Drachma",
+    "Description" : "Drachma"
+  }, {
+    "CurrencyCode" : "XCD",
+    "Symbol" : "$",
+    "Name" : "East Caribbean Dollar",
+    "Description" : "East Caribbean Dollar"
+  }, {
+    "CurrencyCode" : "EGP",
+    "Symbol" : "£",
+    "Name" : "Egyptian Pound",
+    "Description" : "Egyptian Pound"
+  }, {
+    "CurrencyCode" : "SVC",
+    "Symbol" : "$",
+    "Name" : "El Salvador Colon",
+    "Description" : "El Salvador Colon"
+  }, {
+    "CurrencyCode" : "ETB",
+    "Symbol" : "Br",
+    "Name" : "Ethiopian Birr",
+    "Description" : "Ethiopian Birr"
+  }, {
+    "CurrencyCode" : "EUR",
+    "Symbol" : "€",
+    "Name" : "Euro",
+    "Description" : "Pan-European Currency"
+  }, {
+    "CurrencyCode" : "XEU",
+    "Symbol" : "₠",
+    "Name" : "European Currency Unit (E.C.U.)",
+    "Description" : "European Monetary Cooperation Fund (E.M.C.F.)"
+  }, {
+    "CurrencyCode" : "FKP",
+    "Symbol" : "£",
+    "Name" : "Falkland Islands Pound",
+    "Description" : "Falkland Islands Pound"
+  }, {
+    "CurrencyCode" : "FJD",
+    "Symbol" : "$",
+    "Name" : "Fiji Dollar",
+    "Description" : "Fiji Dollar"
+  }, {
+    "CurrencyCode" : "ZAL",
+    "Symbol" : null,
+    "Name" : "Financial Rand",
+    "Description" : "Financial Rand"
+  }, {
+    "CurrencyCode" : "HUF",
+    "Symbol" : "Ft",
+    "Name" : "Forint",
+    "Description" : "Forint"
+  }, {
+    "CurrencyCode" : "CDF",
+    "Symbol" : "F",
+    "Name" : "Franc Congolais",
+    "Description" : "Franc Congolais"
+  }, {
+    "CurrencyCode" : "FRF",
+    "Symbol" : "₣",
+    "Name" : "French Franc",
+    "Description" : "French Franc"
+  }, {
+    "CurrencyCode" : "GEK",
+    "Symbol" : null,
+    "Name" : "Georgian Coupon",
+    "Description" : "Georgian Coupon"
+  }, {
+    "CurrencyCode" : "GHS",
+    "Symbol" : null,
+    "Name" : "Ghana Cedi",
+    "Description" : "Ghana Cedi"
+  }, {
+    "CurrencyCode" : "GHC",
+    "Symbol" : "¢",
+    "Name" : "Ghana Cedi (old)",
+    "Description" : "Ghana Cedi (old)"
+  }, {
+    "CurrencyCode" : "GIP",
+    "Symbol" : "£",
+    "Name" : "Gibraltar Pound",
+    "Description" : "Gibraltar Pound"
+  }, {
+    "CurrencyCode" : "XAU",
+    "Symbol" : null,
+    "Name" : "Gold",
+    "Description" : "Gold"
+  }, {
+    "CurrencyCode" : "HTG",
+    "Symbol" : "G",
+    "Name" : "Gourde",
+    "Description" : "Gourde"
+  }, {
+    "CurrencyCode" : "PYG",
+    "Symbol" : "Gs",
+    "Name" : "Guarani",
+    "Description" : "Guarani"
+  }, {
+    "CurrencyCode" : "GNF",
+    "Symbol" : "FG",
+    "Name" : "Guinea Franc",
+    "Description" : "Guinea Franc"
+  }, {
+    "CurrencyCode" : "GWP",
+    "Symbol" : null,
+    "Name" : "Guinea-Bissau Peso",
+    "Description" : "Guinea-Bissau Peso"
+  }, {
+    "CurrencyCode" : "GYD",
+    "Symbol" : "$",
+    "Name" : "Guyana Dollar",
+    "Description" : "Guyana Dollar"
+  }, {
+    "CurrencyCode" : "HKD",
+    "Symbol" : "HK$",
+    "Name" : "Hong Kong Dollar",
+    "Description" : "Hong Kong Dollar"
+  }, {
+    "CurrencyCode" : "UAH",
+    "Symbol" : "₴",
+    "Name" : "Hryvnia",
+    "Description" : "Hryvnia"
+  }, {
+    "CurrencyCode" : "ISK",
+    "Symbol" : "kr",
+    "Name" : "Iceland Krona",
+    "Description" : "Iceland Krona"
+  }, {
+    "CurrencyCode" : "INR",
+    "Symbol" : "₨",
+    "Name" : "Indian Rupee",
+    "Description" : "Indian Rupee"
+  }, {
+    "CurrencyCode" : "IRR",
+    "Symbol" : "﷼",
+    "Name" : "Iranian Rial",
+    "Description" : "Iranian Rial"
+  }, {
+    "CurrencyCode" : "IQD",
+    "Symbol" : "د.ع.‏",
+    "Name" : "Iraqi Dinar",
+    "Description" : "Iraqi Dinar"
+  }, {
+    "CurrencyCode" : "IEP",
+    "Symbol" : "£",
+    "Name" : "Irish Pound",
+    "Description" : "Irish Pound"
+  }, {
+    "CurrencyCode" : "ITL",
+    "Symbol" : "₤",
+    "Name" : "Italian Lira",
+    "Description" : "Italian Lira"
+  }, {
+    "CurrencyCode" : "JMD",
+    "Symbol" : "J$",
+    "Name" : "Jamaican Dollar",
+    "Description" : "Jamaican Dollar"
+  }, {
+    "CurrencyCode" : "JOD",
+    "Symbol" : "د.ا.‏",
+    "Name" : "Jordanian Dinar",
+    "Description" : "Jordanian Dinar"
+  }, {
+    "CurrencyCode" : "UAK",
+    "Symbol" : null,
+    "Name" : "Karbovanet",
+    "Description" : "Karbovanet"
+  }, {
+    "CurrencyCode" : "MWK",
+    "Symbol" : "MK",
+    "Name" : "Kawacha",
+    "Description" : "Kawacha"
+  }, {
+    "CurrencyCode" : "KES",
+    "Symbol" : "S",
+    "Name" : "Kenyan Shilling",
+    "Description" : "Kenyan Shilling"
+  }, {
+    "CurrencyCode" : "PGK",
+    "Symbol" : "K",
+    "Name" : "Kina",
+    "Description" : "Kina"
+  }, {
+    "CurrencyCode" : "LAK",
+    "Symbol" : "₭",
+    "Name" : "Kip",
+    "Description" : "Kip"
+  }, {
+    "CurrencyCode" : "EEK",
+    "Symbol" : "kr",
+    "Name" : "Kroon",
+    "Description" : "Kroon"
+  }, {
+    "CurrencyCode" : "KWD",
+    "Symbol" : "د.ك.‏",
+    "Name" : "Kuwaiti Dinar",
+    "Description" : "Kuwaiti Dinar"
+  }, {
+    "CurrencyCode" : "AOA",
+    "Symbol" : "Kz",
+    "Name" : "Kwanza",
+    "Description" : "Kwanza"
+  }, {
+    "CurrencyCode" : "MMK",
+    "Symbol" : "K",
+    "Name" : "Kyat",
+    "Description" : "Kyat"
+  }, {
+    "CurrencyCode" : "GEL",
+    "Symbol" : "Lari",
+    "Name" : "Lari",
+    "Description" : "Lari"
+  }, {
+    "CurrencyCode" : "LVL",
+    "Symbol" : "Ls",
+    "Name" : "Latvian Lats",
+    "Description" : "Latvian Lats"
+  }, {
+    "CurrencyCode" : "LVR",
+    "Symbol" : null,
+    "Name" : "Latvian Ruble",
+    "Description" : "Latvian Ruble"
+  }, {
+    "CurrencyCode" : "LBP",
+    "Symbol" : "£",
+    "Name" : "Lebanese Pound",
+    "Description" : "Lebanese Pound"
+  }, {
+    "CurrencyCode" : "ALL",
+    "Symbol" : "Lek",
+    "Name" : "Lek",
+    "Description" : "Lek"
+  }, {
+    "CurrencyCode" : "HNL",
+    "Symbol" : "L",
+    "Name" : "Lempira",
+    "Description" : "Lempira"
+  }, {
+    "CurrencyCode" : "SLL",
+    "Symbol" : "Le",
+    "Name" : "Leone",
+    "Description" : "Leone"
+  }, {
+    "CurrencyCode" : "LRD",
+    "Symbol" : "$",
+    "Name" : "Liberian Dollar",
+    "Description" : "Liberian Dollar"
+  }, {
+    "CurrencyCode" : "LYD",
+    "Symbol" : "د.ل.‏",
+    "Name" : "Libyan Dinar",
+    "Description" : "Libyan Dinar"
+  }, {
+    "CurrencyCode" : "SZL",
+    "Symbol" : null,
+    "Name" : "Lilangeni",
+    "Description" : "Lilangeni"
+  }, {
+    "CurrencyCode" : "LSL",
+    "Symbol" : null,
+    "Name" : "Loti",
+    "Description" : "Loti"
+  }, {
+    "CurrencyCode" : "LUF",
+    "Symbol" : "₣",
+    "Name" : "Luxembourg Franc",
+    "Description" : "Luxembourg Franc"
+  }, {
+    "CurrencyCode" : "MGA",
+    "Symbol" : null,
+    "Name" : "Malagasy Ariary",
+    "Description" : "Malagasy Ariary"
+  }, {
+    "CurrencyCode" : "MYR",
+    "Symbol" : "RM",
+    "Name" : "Malaysian Ringgit",
+    "Description" : "Malaysian Ringgit"
+  }, {
+    "CurrencyCode" : "MTL",
+    "Symbol" : "Lm",
+    "Name" : "Maltese Lira",
+    "Description" : "Maltese Lira"
+  }, {
+    "CurrencyCode" : "TMT",
+    "Symbol" : "m",
+    "Name" : "Manat",
+    "Description" : "Manat"
+  }, {
+    "CurrencyCode" : "FIM",
+    "Symbol" : null,
+    "Name" : "Markka",
+    "Description" : "Markka"
+  }, {
+    "CurrencyCode" : "MUR",
+    "Symbol" : "₨",
+    "Name" : "Mauritius Rupee",
+    "Description" : "Mauritius Rupee"
+  }, {
+    "CurrencyCode" : "MZN",
+    "Symbol" : "MT",
+    "Name" : "Metical",
+    "Description" : "Metical"
+  }, {
+    "CurrencyCode" : "MXN",
+    "Symbol" : "$",
+    "Name" : "Mexican Peso",
+    "Description" : "Mexican Peso"
+  }, {
+    "CurrencyCode" : "MXV",
+    "Symbol" : null,
+    "Name" : "Mexican Unidad de Inversion (UDI)",
+    "Description" : "Mexican Unidad de Inversion (UDI)"
+  }, {
+    "CurrencyCode" : "MDL",
+    "Symbol" : null,
+    "Name" : "Moldovan Leu",
+    "Description" : "Moldovan Leu"
+  }, {
+    "CurrencyCode" : "MAD",
+    "Symbol" : "د.م.‏",
+    "Name" : "Moroccan Dirham",
+    "Description" : "Moroccan Dirham"
+  }, {
+    "CurrencyCode" : "BOV",
+    "Symbol" : null,
+    "Name" : "Mvdol",
+    "Description" : "Mvdol"
+  }, {
+    "CurrencyCode" : "NGN",
+    "Symbol" : "₦",
+    "Name" : "Naira",
+    "Description" : "Naira"
+  }, {
+    "CurrencyCode" : "ERN",
+    "Symbol" : "Nfk",
+    "Name" : "Nakfa",
+    "Description" : "Nakfa"
+  }, {
+    "CurrencyCode" : "NAD",
+    "Symbol" : "$",
+    "Name" : "Namibia Dollar",
+    "Description" : "Namibia Dollar"
+  }, {
+    "CurrencyCode" : "NPR",
+    "Symbol" : "₨",
+    "Name" : "Nepalese Rupee",
+    "Description" : "Nepalese Rupee"
+  }, {
+    "CurrencyCode" : "ANG",
+    "Symbol" : "ƒ",
+    "Name" : "Netherlands Antillian Guilder",
+    "Description" : "Netherlands Antillian Guilder"
+  }, {
+    "CurrencyCode" : "NLG",
+    "Symbol" : "ƒ",
+    "Name" : "Netherlands Guilder",
+    "Description" : "Netherlands Guilder"
+  }, {
+    "CurrencyCode" : "ILS",
+    "Symbol" : "₪",
+    "Name" : "New Israeli Sheqel",
+    "Description" : "New Israeli Sheqel"
+  }, {
+    "CurrencyCode" : "AON",
+    "Symbol" : null,
+    "Name" : "New Kwanza",
+    "Description" : "New Kwanza"
+  }, {
+    "CurrencyCode" : "SLE",
+    "Symbol" : "Le",
+    "Name" : "New Leone",
+    "Description" : "New Leone"
+  }, {
+    "CurrencyCode" : "RON",
+    "Symbol" : "lei",
+    "Name" : "New Romanian Leu",
+    "Description" : "New Romanian Leu"
+  }, {
+    "CurrencyCode" : "TWD",
+    "Symbol" : "NT$",
+    "Name" : "New Taiwan Dollar",
+    "Description" : "New Taiwan Dollar"
+  }, {
+    "CurrencyCode" : "TRY",
+    "Symbol" : "YTL",
+    "Name" : "New Turkish Lira",
+    "Description" : "New Turkish Lira"
+  }, {
+    "CurrencyCode" : "ZRN",
+    "Symbol" : null,
+    "Name" : "New Zaire",
+    "Description" : "New Zaire"
+  }, {
+    "CurrencyCode" : "NZD",
+    "Symbol" : "$",
+    "Name" : "New Zealand Dollar",
+    "Description" : "New Zealand Dollar"
+  }, {
+    "CurrencyCode" : "BTN",
+    "Symbol" : "Nu.",
+    "Name" : "Ngultrum",
+    "Description" : "Ngultrum"
+  }, {
+    "CurrencyCode" : "XXX",
+    "Symbol" : null,
+    "Name" : "No currency",
+    "Description" : "Code assigned for transactions where no currency is involved"
+  }, {
+    "CurrencyCode" : "KPW",
+    "Symbol" : "₩",
+    "Name" : "North Korean Won",
+    "Description" : "North Korean Won"
+  }, {
+    "CurrencyCode" : "NOK",
+    "Symbol" : "kr",
+    "Name" : "Norwegian Krone",
+    "Description" : "Norwegian Krone"
+  }, {
+    "CurrencyCode" : "PEN",
+    "Symbol" : "S/.",
+    "Name" : "Nuevo Sol",
+    "Description" : "Nuevo Sol"
+  }, {
+    "CurrencyCode" : "MRU",
+    "Symbol" : "UM",
+    "Name" : "Ouguiya",
+    "Description" : "Ouguiya"
+  }, {
+    "CurrencyCode" : "TOP",
+    "Symbol" : "T$",
+    "Name" : "Pa'anga",
+    "Description" : "Pa'anga"
+  }, {
+    "CurrencyCode" : "PKR",
+    "Symbol" : "₨",
+    "Name" : "Pakistan Rupee",
+    "Description" : "Pakistan Rupee"
+  }, {
+    "CurrencyCode" : "XPD",
+    "Symbol" : null,
+    "Name" : "Palladium",
+    "Description" : "Palladium"
+  }, {
+    "CurrencyCode" : "MOP",
+    "Symbol" : "P",
+    "Name" : "Pataca",
+    "Description" : "Pataca"
+  }, {
+    "CurrencyCode" : "UYU",
+    "Symbol" : "$U",
+    "Name" : "Peso Uruguayo",
+    "Description" : "Peso Uruguayo"
+  }, {
+    "CurrencyCode" : "PHP",
+    "Symbol" : "Php",
+    "Name" : "Philippine Peso",
+    "Description" : "Philippine Peso"
+  }, {
+    "CurrencyCode" : "XPT",
+    "Symbol" : null,
+    "Name" : "Platinum",
+    "Description" : "Platinum"
+  }, {
+    "CurrencyCode" : "PTE",
+    "Symbol" : null,
+    "Name" : "Portuguese Escudo",
+    "Description" : "Portuguese Escudo"
+  }, {
+    "CurrencyCode" : "GBP",
+    "Symbol" : "£",
+    "Name" : "Pound Sterling",
+    "Description" : "Pound Sterling"
+  }, {
+    "CurrencyCode" : "BWP",
+    "Symbol" : "P",
+    "Name" : "Pula",
+    "Description" : "Pula"
+  }, {
+    "CurrencyCode" : "QAR",
+    "Symbol" : "﷼",
+    "Name" : "Qatari Rial",
+    "Description" : "Qatari Rial"
+  }, {
+    "CurrencyCode" : "GTQ",
+    "Symbol" : "Q",
+    "Name" : "Quetzal",
+    "Description" : "Quetzal"
+  }, {
+    "CurrencyCode" : "ZAR",
+    "Symbol" : "R",
+    "Name" : "Rand",
+    "Description" : "Rand"
+  }, {
+    "CurrencyCode" : "OMR",
+    "Symbol" : "﷼",
+    "Name" : "Rial Omani",
+    "Description" : "Rial Omani"
+  }, {
+    "CurrencyCode" : "KHR",
+    "Symbol" : "៛",
+    "Name" : "Riel",
+    "Description" : "Riel"
+  }, {
+    "CurrencyCode" : "MVR",
+    "Symbol" : "ރ.",
+    "Name" : "Rufiyaa",
+    "Description" : "Rufiyaa"
+  }, {
+    "CurrencyCode" : "IDR",
+    "Symbol" : "Rp",
+    "Name" : "Rupiah",
+    "Description" : "Rupiah"
+  }, {
+    "CurrencyCode" : "RUB",
+    "Symbol" : "руб",
+    "Name" : "Russian Ruble",
+    "Description" : "Russian Ruble"
+  }, {
+    "CurrencyCode" : "RUR",
+    "Symbol" : "р.",
+    "Name" : "Russian Ruble (old)",
+    "Description" : "Russian Ruble (old)"
+  }, {
+    "CurrencyCode" : "RWF",
+    "Symbol" : "RF",
+    "Name" : "Rwanda Franc",
+    "Description" : "Rwanda Franc"
+  }, {
+    "CurrencyCode" : "XDR",
+    "Symbol" : null,
+    "Name" : "SDR",
+    "Description" : "International Monetary Fund (I.M.F.)"
+  }, {
+    "CurrencyCode" : "SHP",
+    "Symbol" : "£",
+    "Name" : "Saint Helena Pound",
+    "Description" : "Saint Helena Pound"
+  }, {
+    "CurrencyCode" : "SAR",
+    "Symbol" : "ر.س.‏",
+    "Name" : "Saudi Riyal",
+    "Description" : "Saudi Riyal"
+  }, {
+    "CurrencyCode" : "ATS",
+    "Symbol" : null,
+    "Name" : "Schilling",
+    "Description" : "Schilling"
+  }, {
+    "CurrencyCode" : "RSD",
+    "Symbol" : "Дин.",
+    "Name" : "Serbian Dinar",
+    "Description" : "Serbian Dinar"
+  }, {
+    "CurrencyCode" : "SCR",
+    "Symbol" : "₨",
+    "Name" : "Seychelles Rupee",
+    "Description" : "Seychelles Rupee"
+  }, {
+    "CurrencyCode" : "XAG",
+    "Symbol" : null,
+    "Name" : "Silver",
+    "Description" : "Silver"
+  }, {
+    "CurrencyCode" : "SGD",
+    "Symbol" : "$",
+    "Name" : "Singapore Dollar",
+    "Description" : "Singapore Dollar"
+  }, {
+    "CurrencyCode" : "SKK",
+    "Symbol" : "SIT",
+    "Name" : "Slovak Koruna",
+    "Description" : "Slovak Koruna"
+  }, {
+    "CurrencyCode" : "SBD",
+    "Symbol" : "$",
+    "Name" : "Solomon Islands Dollar",
+    "Description" : "Solomon Islands Dollar"
+  }, {
+    "CurrencyCode" : "KGS",
+    "Symbol" : "лв",
+    "Name" : "Som",
+    "Description" : "Som"
+  }, {
+    "CurrencyCode" : "SOS",
+    "Symbol" : "S",
+    "Name" : "Somali Shilling",
+    "Description" : "Somali Shilling"
+  }, {
+    "CurrencyCode" : "TJS",
+    "Symbol" : null,
+    "Name" : "Somoni",
+    "Description" : "Somoni"
+  }, {
+    "CurrencyCode" : "SSP",
+    "Symbol" : null,
+    "Name" : "South Sudanese Pound",
+    "Description" : "South Sudanese Pound"
+  }, {
+    "CurrencyCode" : "ESP",
+    "Symbol" : "₧",
+    "Name" : "Spanish Peseta",
+    "Description" : "Spanish Peseta"
+  }, {
+    "CurrencyCode" : "XFO",
+    "Symbol" : null,
+    "Name" : "Special settlement currencies - Gold-Franc",
+    "Description" : "Special settlement currencies - Gold-Franc"
+  }, {
+    "CurrencyCode" : "LKR",
+    "Symbol" : "₨",
+    "Name" : "Sri Lanka Rupee",
+    "Description" : "Sri Lanka Rupee"
+  }, {
+    "CurrencyCode" : "STAT",
+    "Symbol" : null,
+    "Name" : "Statistical",
+    "Description" : "Statistical"
+  }, {
+    "CurrencyCode" : "ECS",
+    "Symbol" : null,
+    "Name" : "Sucre",
+    "Description" : "Sucre"
+  }, {
+    "CurrencyCode" : "SDG",
+    "Symbol" : null,
+    "Name" : "Sudanese Pound",
+    "Description" : "Sudanese Pound"
+  }, {
+    "CurrencyCode" : "SRD",
+    "Symbol" : "$",
+    "Name" : "Suriname Dollar",
+    "Description" : "Suriname Dollar"
+  }, {
+    "CurrencyCode" : "SEK",
+    "Symbol" : "kr",
+    "Name" : "Swedish Krona",
+    "Description" : "Swedish Krona"
+  }, {
+    "CurrencyCode" : "CHF",
+    "Symbol" : "CHF",
+    "Name" : "Swiss Franc",
+    "Description" : "Swiss Franc"
+  }, {
+    "CurrencyCode" : "SYP",
+    "Symbol" : "£",
+    "Name" : "Syrian Pound",
+    "Description" : "Syrian Pound"
+  }, {
+    "CurrencyCode" : "TJR",
+    "Symbol" : null,
+    "Name" : "Tajik Ruble",
+    "Description" : "Tajik Ruble"
+  }, {
+    "CurrencyCode" : "BDT",
+    "Symbol" : null,
+    "Name" : "Taka",
+    "Description" : "Taka"
+  }, {
+    "CurrencyCode" : "WST",
+    "Symbol" : "WS$",
+    "Name" : "Tala",
+    "Description" : "Tala"
+  }, {
+    "CurrencyCode" : "TZS",
+    "Symbol" : null,
+    "Name" : "Tanzanian Shilling",
+    "Description" : "Tanzanian Shilling"
+  }, {
+    "CurrencyCode" : "KZT",
+    "Symbol" : "₸",
+    "Name" : "Tenge",
+    "Description" : "Tenge"
+  }, {
+    "CurrencyCode" : "XTS",
+    "Symbol" : null,
+    "Name" : "Testing",
+    "Description" : "Code specifically reserved for testing purposes"
+  }, {
+    "CurrencyCode" : "TPE",
+    "Symbol" : null,
+    "Name" : "Timor Escudo",
+    "Description" : "Timor Escudo"
+  }, {
+    "CurrencyCode" : "SIT",
+    "Symbol" : "SIT",
+    "Name" : "Tolar",
+    "Description" : "Tolar"
+  }, {
+    "CurrencyCode" : "TTD",
+    "Symbol" : "TT$",
+    "Name" : "Trinidad and Tobago Dollar",
+    "Description" : "Trinidad and Tobago Dollar"
+  }, {
+    "CurrencyCode" : "MNT",
+    "Symbol" : "₮",
+    "Name" : "Tugrik",
+    "Description" : "Tugrik"
+  }, {
+    "CurrencyCode" : "TND",
+    "Symbol" : "د.ت.‏",
+    "Name" : "Tunisian Dinar",
+    "Description" : "Tunisian Dinar"
+  }, {
+    "CurrencyCode" : "AED",
+    "Symbol" : "د.إ.‏",
+    "Name" : "UAE Dirham",
+    "Description" : "UAE Dirham"
+  }, {
+    "CurrencyCode" : "XFU",
+    "Symbol" : null,
+    "Name" : "UIC Franc (special settlement currency)",
+    "Description" : "UIC Franc (special settlement currency)"
+  }, {
+    "CurrencyCode" : "USD",
+    "Symbol" : "$",
+    "Name" : "US Dollar",
+    "Description" : "US Dollar"
+  }, {
+    "CurrencyCode" : "USN",
+    "Symbol" : null,
+    "Name" : "US Dollar (next day)",
+    "Description" : "US Dollar (next day)"
+  }, {
+    "CurrencyCode" : "USS",
+    "Symbol" : null,
+    "Name" : "US Dollar (same day)",
+    "Description" : "US Dollar (same day)"
+  }, {
+    "CurrencyCode" : "UGX",
+    "Symbol" : "USh",
+    "Name" : "Uganda Shilling",
+    "Description" : "Uganda Shilling"
+  }, {
+    "CurrencyCode" : "UYW",
+    "Symbol" : null,
+    "Name" : "Unidad Previsional",
+    "Description" : "Unidad Previsional"
+  }, {
+    "CurrencyCode" : "CLF",
+    "Symbol" : null,
+    "Name" : "Unidad de Fomento",
+    "Description" : "Unidad de Fomento"
+  }, {
+    "CurrencyCode" : "ECV",
+    "Symbol" : null,
+    "Name" : "Unidad de Valor Constante (UVC)",
+    "Description" : "Unidad de Valor Constante (UVC)"
+  }, {
+    "CurrencyCode" : "COU",
+    "Symbol" : null,
+    "Name" : "Unidad de Valor Real",
+    "Description" : "Unidad de Valor Real"
+  }, {
+    "CurrencyCode" : "UYI",
+    "Symbol" : null,
+    "Name" : "Uruguay Peso en Unidades Indexadas",
+    "Description" : "Uruguay Peso en Unidades Indexadas"
+  }, {
+    "CurrencyCode" : "UZS",
+    "Symbol" : "лв",
+    "Name" : "Uzbekistan Sum",
+    "Description" : "Uzbekistan Sum"
+  }, {
+    "CurrencyCode" : "VUV",
+    "Symbol" : "Vt",
+    "Name" : "Vatu",
+    "Description" : "Vatu"
+  }, {
+    "CurrencyCode" : "CHE",
+    "Symbol" : null,
+    "Name" : "WIR Euro",
+    "Description" : "WIR Euro"
+  }, {
+    "CurrencyCode" : "CHW",
+    "Symbol" : null,
+    "Name" : "WIR Franc",
+    "Description" : "WIR Franc"
+  }, {
+    "CurrencyCode" : "KRW",
+    "Symbol" : "₩",
+    "Name" : "Won",
+    "Description" : "Won"
+  }, {
+    "CurrencyCode" : "YER",
+    "Symbol" : "﷼",
+    "Name" : "Yemeni Rial",
+    "Description" : "Yemeni Rial"
+  }, {
+    "CurrencyCode" : "JPY",
+    "Symbol" : "¥",
+    "Name" : "Yen",
+    "Description" : "Japanese yen"
+  }, {
+    "CurrencyCode" : "CNY",
+    "Symbol" : "￥",
+    "Name" : "Yuan Renminbi",
+    "Description" : "Yuan Renminbi"
+  }, {
+    "CurrencyCode" : "YUM",
+    "Symbol" : null,
+    "Name" : "Yugoslavian Dinar",
+    "Description" : "Yugoslavian Dinar"
+  }, {
+    "CurrencyCode" : "YUN",
+    "Symbol" : null,
+    "Name" : "Yugoslavian Dinar (Obsolete)",
+    "Description" : "Yugoslavian Dinar (Obsolete)"
+  }, {
+    "CurrencyCode" : "ZMW",
+    "Symbol" : "ZK",
+    "Name" : "Zambian Kwacha",
+    "Description" : "Zambian Kwacha"
+  }, {
+    "CurrencyCode" : "ZWL",
+    "Symbol" : "Z$",
+    "Name" : "Zimbabwe Dollar",
+    "Description" : "Zimbabwe Dollar"
+  }, {
+    "CurrencyCode" : "ZIG",
+    "Symbol" : "Z$",
+    "Name" : "Zimbabwe Gold",
+    "Description" : "Zimbabwe Gold"
+  }, {
+    "CurrencyCode" : "PLN",
+    "Symbol" : "zł",
+    "Name" : "Zloty",
+    "Description" : "Zloty"
+  }, {
+    "CurrencyCode" : "PLZ",
+    "Symbol" : null,
+    "Name" : "Zloty (Obsolete)",
+    "Description" : "Zloty (Obsolete)"
+  } ],
+  "count" : 223,
+  "hasMore" : false,
+  "limit" : 500,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEDictionaries/1/lov/profileCurrencies",
+    "name" : "profileCurrencies",
+    "kind" : "collection"
+  } ]
+}

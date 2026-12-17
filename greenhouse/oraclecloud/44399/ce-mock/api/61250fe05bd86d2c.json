@@ -1,0 +1,68 @@
+{
+  "items" : [ {
+    "ContentItemId" : 300000030255538,
+    "Name" : "Associate's Degree",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030255532,
+    "Name" : "Bachelor's Degree",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030255542,
+    "Name" : "Doctorate's Degree",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030255528,
+    "Name" : "High School Diploma/GED",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030255526,
+    "Name" : "Higher Degree",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030255530,
+    "Name" : "Juris Doctorate ",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030255540,
+    "Name" : "Less than High School Diploma/GED",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030255544,
+    "Name" : "Master's Degree",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030255534,
+    "Name" : "Non-Degree Program",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030255524,
+    "Name" : "Other",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  }, {
+    "ContentItemId" : 300000030255536,
+    "Name" : "Technical/Vocational School",
+    "ContentItemCode" : null,
+    "LibraryFlag" : true
+  } ],
+  "count" : 11,
+  "hasMore" : false,
+  "limit" : 500,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEDictionaries/1/lov/profileContentItems",
+    "name" : "profileContentItems",
+    "kind" : "collection"
+  } ]
+}

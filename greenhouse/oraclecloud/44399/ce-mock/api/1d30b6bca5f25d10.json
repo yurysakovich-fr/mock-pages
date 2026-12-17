@@ -1,0 +1,805 @@
+{
+  "items" : [ {
+    "LookupCode" : "FR_3",
+    "Meaning" : "2 years training after Baccalaureate"
+  }, {
+    "LookupCode" : "FR_2",
+    "Meaning" : "3 years training after Baccalaureate -degree, engineer"
+  }, {
+    "LookupCode" : "A",
+    "Meaning" : "A-Not Indicated"
+  }, {
+    "LookupCode" : "262",
+    "Meaning" : "Agricultural preparatory degree"
+  }, {
+    "LookupCode" : "FR_5",
+    "Meaning" : "Apprenticeship training"
+  }, {
+    "LookupCode" : "CA_20",
+    "Meaning" : "Associate degree"
+  }, {
+    "LookupCode" : "82",
+    "Meaning" : "Authorized special training school"
+  }, {
+    "LookupCode" : "B",
+    "Meaning" : "B-Less Than HS Graduate"
+  }, {
+    "LookupCode" : "504",
+    "Meaning" : "BA Arabic language"
+  }, {
+    "LookupCode" : "516",
+    "Meaning" : "BA Sharia and Islamic studies"
+  }, {
+    "LookupCode" : "510",
+    "Meaning" : "BA archaeology"
+  }, {
+    "LookupCode" : "514",
+    "Meaning" : "BA education"
+  }, {
+    "LookupCode" : "506",
+    "Meaning" : "BA foreign languages"
+  }, {
+    "LookupCode" : "522",
+    "Meaning" : "BA geography"
+  }, {
+    "LookupCode" : "502",
+    "Meaning" : "BA history and similar subject"
+  }, {
+    "LookupCode" : "526",
+    "Meaning" : "BA human sciences"
+  }, {
+    "LookupCode" : "520",
+    "Meaning" : "BA law"
+  }, {
+    "LookupCode" : "512",
+    "Meaning" : "BA libraries"
+  }, {
+    "LookupCode" : "508",
+    "Meaning" : "BA philosophy and psychology"
+  }, {
+    "LookupCode" : "524",
+    "Meaning" : "BA social science and law"
+  }, {
+    "LookupCode" : "518",
+    "Meaning" : "BA sociology"
+  }, {
+    "LookupCode" : "580",
+    "Meaning" : "BSc acting and directing"
+  }, {
+    "LookupCode" : "550",
+    "Meaning" : "BSc agriculture"
+  }, {
+    "LookupCode" : "554",
+    "Meaning" : "BSc architecture"
+  }, {
+    "LookupCode" : "548",
+    "Meaning" : "BSc botany"
+  }, {
+    "LookupCode" : "542",
+    "Meaning" : "BSc chemistry"
+  }, {
+    "LookupCode" : "552",
+    "Meaning" : "BSc civil engineering"
+  }, {
+    "LookupCode" : "528",
+    "Meaning" : "BSc commerce and business administration"
+  }, {
+    "LookupCode" : "582",
+    "Meaning" : "BSc computer sciences"
+  }, {
+    "LookupCode" : "570",
+    "Meaning" : "BSc dentistry"
+  }, {
+    "LookupCode" : "530",
+    "Meaning" : "BSc economics"
+  }, {
+    "LookupCode" : "558",
+    "Meaning" : "BSc electrical engineering"
+  }, {
+    "LookupCode" : "584",
+    "Meaning" : "BSc electronics engineering"
+  }, {
+    "LookupCode" : "562",
+    "Meaning" : "BSc engineering - surveying"
+  }, {
+    "LookupCode" : "586",
+    "Meaning" : "BSc engineering sciences"
+  }, {
+    "LookupCode" : "546",
+    "Meaning" : "BSc geology and minerals"
+  }, {
+    "LookupCode" : "534",
+    "Meaning" : "BSc home economics"
+  }, {
+    "LookupCode" : "564",
+    "Meaning" : "BSc interior design"
+  }, {
+    "LookupCode" : "536",
+    "Meaning" : "BSc journalism"
+  }, {
+    "LookupCode" : "538",
+    "Meaning" : "BSc mathematics"
+  }, {
+    "LookupCode" : "556",
+    "Meaning" : "BSc mechanical engineering"
+  }, {
+    "LookupCode" : "568",
+    "Meaning" : "BSc medicine"
+  }, {
+    "LookupCode" : "578",
+    "Meaning" : "BSc music"
+  }, {
+    "LookupCode" : "588",
+    "Meaning" : "BSc natural sciences - undefined"
+  }, {
+    "LookupCode" : "560",
+    "Meaning" : "BSc petroleum engineering"
+  }, {
+    "LookupCode" : "574",
+    "Meaning" : "BSc pharmaceutical sciences"
+  }, {
+    "LookupCode" : "540",
+    "Meaning" : "BSc physics"
+  }, {
+    "LookupCode" : "566",
+    "Meaning" : "BSc physiotherapy"
+  }, {
+    "LookupCode" : "532",
+    "Meaning" : "BSc political sciences"
+  }, {
+    "LookupCode" : "576",
+    "Meaning" : "BSc sculpture and painting"
+  }, {
+    "LookupCode" : "544",
+    "Meaning" : "BSc zoology"
+  }, {
+    "LookupCode" : "FR_4",
+    "Meaning" : "Baccalaureate and equivalent"
+  }, {
+    "LookupCode" : "CA_30",
+    "Meaning" : "Bachelor's degree"
+  }, {
+    "LookupCode" : "C",
+    "Meaning" : "C-HS Graduate or Equivalent"
+  }, {
+    "LookupCode" : "CA_70",
+    "Meaning" : "CEGEP"
+  }, {
+    "LookupCode" : "CA_60",
+    "Meaning" : "College diploma or certificate"
+  }, {
+    "LookupCode" : "256",
+    "Meaning" : "Commercial preparatory degree"
+  }, {
+    "LookupCode" : "358",
+    "Meaning" : "Commercial secondary degree"
+  }, {
+    "LookupCode" : "12",
+    "Meaning" : "Completion of a doctorate course"
+  }, {
+    "LookupCode" : "18",
+    "Meaning" : "Completion of a graduate student class course"
+  }, {
+    "LookupCode" : "15",
+    "Meaning" : "Completion of a master's degree course"
+  }, {
+    "LookupCode" : "62",
+    "Meaning" : "Completion of a regular high school course"
+  }, {
+    "LookupCode" : "42",
+    "Meaning" : "Completion of a secondary specialized school course"
+  }, {
+    "LookupCode" : "48",
+    "Meaning" : "Completion of a skilled workers training school course"
+  }, {
+    "LookupCode" : "32",
+    "Meaning" : "Completion of a specialized college course"
+  }, {
+    "LookupCode" : "22",
+    "Meaning" : "Completion of a university course"
+  }, {
+    "LookupCode" : "45",
+    "Meaning" : "Completion of a vocational school course"
+  }, {
+    "LookupCode" : "D",
+    "Meaning" : "D-Some College"
+  }, {
+    "LookupCode" : "SA_5",
+    "Meaning" : "Diploma"
+  }, {
+    "LookupCode" : "CA_50",
+    "Meaning" : "Doctoral degree"
+  }, {
+    "LookupCode" : "E",
+    "Meaning" : "E-Technical School"
+  }, {
+    "LookupCode" : "464",
+    "Meaning" : "Educational orientation institute"
+  }, {
+    "LookupCode" : "CH_EE",
+    "Meaning" : "Enterprise education"
+  }, {
+    "LookupCode" : "F",
+    "Meaning" : "F-2-Year College Degree"
+  }, {
+    "LookupCode" : "3",
+    "Meaning" : "Fifth year fundamental grade completed"
+  }, {
+    "LookupCode" : "2",
+    "Meaning" : "Fifth year fundamental grade not completed"
+  }, {
+    "LookupCode" : "105",
+    "Meaning" : "Fifth-year primary school"
+  }, {
+    "LookupCode" : "202",
+    "Meaning" : "First-year intermediate school"
+  }, {
+    "LookupCode" : "101",
+    "Meaning" : "First-year primary school"
+  }, {
+    "LookupCode" : "302",
+    "Meaning" : "First-year secondary school"
+  }, {
+    "LookupCode" : "104",
+    "Meaning" : "Fourth-year primary school"
+  }, {
+    "LookupCode" : "5",
+    "Meaning" : "Fundamental grade completed"
+  }, {
+    "LookupCode" : "G",
+    "Meaning" : "G-Bachelor's Level Degree"
+  }, {
+    "LookupCode" : "350",
+    "Meaning" : "General Certificate of Education"
+  }, {
+    "LookupCode" : "250",
+    "Meaning" : "General preparatory certificate"
+  }, {
+    "LookupCode" : "152",
+    "Meaning" : "General primary school"
+  }, {
+    "LookupCode" : "10",
+    "Meaning" : "Graduate education"
+  }, {
+    "LookupCode" : "17",
+    "Meaning" : "Graduation from graduate student class"
+  }, {
+    "LookupCode" : "81",
+    "Meaning" : "Graduation from primary school"
+  }, {
+    "LookupCode" : "28",
+    "Meaning" : "Graduation from regular class at university"
+  }, {
+    "LookupCode" : "61",
+    "Meaning" : "Graduation from regular high school"
+  }, {
+    "LookupCode" : "71",
+    "Meaning" : "Graduation from secondary school"
+  }, {
+    "LookupCode" : "41",
+    "Meaning" : "Graduation from secondary specialized school"
+  }, {
+    "LookupCode" : "47",
+    "Meaning" : "Graduation from skilled workers training school"
+  }, {
+    "LookupCode" : "31",
+    "Meaning" : "Graduation from specialized college"
+  }, {
+    "LookupCode" : "21",
+    "Meaning" : "Graduation from university"
+  }, {
+    "LookupCode" : "44",
+    "Meaning" : "Graduation from vocational school"
+  }, {
+    "LookupCode" : "11",
+    "Meaning" : "Graduation in a doctorate"
+  }, {
+    "LookupCode" : "14",
+    "Meaning" : "Graduation in a master's degree"
+  }, {
+    "LookupCode" : "H",
+    "Meaning" : "H-Some Graduate School"
+  }, {
+    "LookupCode" : "MX_3",
+    "Meaning" : "High School"
+  }, {
+    "LookupCode" : "CA_10",
+    "Meaning" : "High school graduate"
+  }, {
+    "LookupCode" : "JP_30",
+    "Meaning" : "High school three years"
+  }, {
+    "LookupCode" : "600",
+    "Meaning" : "Higher education"
+  }, {
+    "LookupCode" : "CH_HEB",
+    "Meaning" : "Higher education bachelor degree"
+  }, {
+    "LookupCode" : "699",
+    "Meaning" : "Higher education diploma - undefined"
+  }, {
+    "LookupCode" : "632",
+    "Meaning" : "Higher education diploma acting and directing"
+  }, {
+    "LookupCode" : "612",
+    "Meaning" : "Higher education diploma agriculture"
+  }, {
+    "LookupCode" : "610",
+    "Meaning" : "Higher education diploma arts"
+  }, {
+    "LookupCode" : "604",
+    "Meaning" : "Higher education diploma arts and sociology"
+  }, {
+    "LookupCode" : "622",
+    "Meaning" : "Higher education diploma commerce and business administration"
+  }, {
+    "LookupCode" : "630",
+    "Meaning" : "Higher education diploma computer science"
+  }, {
+    "LookupCode" : "616",
+    "Meaning" : "Higher education diploma dental medicine"
+  }, {
+    "LookupCode" : "624",
+    "Meaning" : "Higher education diploma economics"
+  }, {
+    "LookupCode" : "602",
+    "Meaning" : "Higher education diploma education"
+  }, {
+    "LookupCode" : "642",
+    "Meaning" : "Higher education diploma electronics engineering"
+  }, {
+    "LookupCode" : "608",
+    "Meaning" : "Higher education diploma engineering"
+  }, {
+    "LookupCode" : "638",
+    "Meaning" : "Higher education diploma in aviation"
+  }, {
+    "LookupCode" : "636",
+    "Meaning" : "Higher education diploma in marine sciences"
+  }, {
+    "LookupCode" : "640",
+    "Meaning" : "Higher education diploma in police sciences"
+  }, {
+    "LookupCode" : "628",
+    "Meaning" : "Higher education diploma law"
+  }, {
+    "LookupCode" : "614",
+    "Meaning" : "Higher education diploma medicine"
+  }, {
+    "LookupCode" : "634",
+    "Meaning" : "Higher education diploma military sciences"
+  }, {
+    "LookupCode" : "606",
+    "Meaning" : "Higher education diploma natural sciences"
+  }, {
+    "LookupCode" : "621",
+    "Meaning" : "Higher education diploma pharmaceutical sciences"
+  }, {
+    "LookupCode" : "620",
+    "Meaning" : "Higher education diploma physiotherapy"
+  }, {
+    "LookupCode" : "626",
+    "Meaning" : "Higher education diploma political sciences"
+  }, {
+    "LookupCode" : "618",
+    "Meaning" : "Higher education diploma veterinary medicine"
+  }, {
+    "LookupCode" : "CH_HVE",
+    "Meaning" : "Higher vocational education"
+  }, {
+    "LookupCode" : "I",
+    "Meaning" : "I-Master's Level Degree"
+  }, {
+    "LookupCode" : "96",
+    "Meaning" : "Illiterate"
+  }, {
+    "LookupCode" : "13",
+    "Meaning" : "Incompletion of a doctorate course"
+  }, {
+    "LookupCode" : "19",
+    "Meaning" : "Incompletion of a graduate student class course"
+  }, {
+    "LookupCode" : "16",
+    "Meaning" : "Incompletion of a master's degree course"
+  }, {
+    "LookupCode" : "83",
+    "Meaning" : "Incompletion of a primary school course"
+  }, {
+    "LookupCode" : "63",
+    "Meaning" : "Incompletion of a regular high school course"
+  }, {
+    "LookupCode" : "73",
+    "Meaning" : "Incompletion of a secondary school course"
+  }, {
+    "LookupCode" : "43",
+    "Meaning" : "Incompletion of a secondary specialized school course"
+  }, {
+    "LookupCode" : "49",
+    "Meaning" : "Incompletion of a skilled workers training school course"
+  }, {
+    "LookupCode" : "33",
+    "Meaning" : "Incompletion of a specialized college course"
+  }, {
+    "LookupCode" : "23",
+    "Meaning" : "Incompletion of a university course"
+  }, {
+    "LookupCode" : "46",
+    "Meaning" : "Incompletion of a vocational school course"
+  }, {
+    "LookupCode" : "258",
+    "Meaning" : "Industrial preparatory school"
+  }, {
+    "LookupCode" : "360",
+    "Meaning" : "Industrial secondary degree"
+  }, {
+    "LookupCode" : "SA_3",
+    "Meaning" : "Intermediary education"
+  }, {
+    "LookupCode" : "400",
+    "Meaning" : "Intermediate institute degree"
+  }, {
+    "LookupCode" : "468",
+    "Meaning" : "Intermediate institute diploma in aviation sciences"
+  }, {
+    "LookupCode" : "474",
+    "Meaning" : "Intermediate institute diploma in higher technology"
+  }, {
+    "LookupCode" : "466",
+    "Meaning" : "Intermediate institute diploma in marine sciences"
+  }, {
+    "LookupCode" : "472",
+    "Meaning" : "Intermediate institute diploma in military sciences"
+  }, {
+    "LookupCode" : "470",
+    "Meaning" : "Intermediate institute diploma in police sciences"
+  }, {
+    "LookupCode" : "J",
+    "Meaning" : "J-Academic Doctorate"
+  }, {
+    "LookupCode" : "JP_20",
+    "Meaning" : "Junior college"
+  }, {
+    "LookupCode" : "K",
+    "Meaning" : "K-Professional Doctorate"
+  }, {
+    "LookupCode" : "L",
+    "Meaning" : "L-Post-Doctorate"
+  }, {
+    "LookupCode" : "300",
+    "Meaning" : "Less than General Certificate of Education"
+  }, {
+    "LookupCode" : "200",
+    "Meaning" : "Less than preparatory school degree"
+  }, {
+    "LookupCode" : "100",
+    "Meaning" : "Less than primary school degree"
+  }, {
+    "LookupCode" : "734",
+    "Meaning" : "MA acting and directing"
+  }, {
+    "LookupCode" : "710",
+    "Meaning" : "MA arts"
+  }, {
+    "LookupCode" : "704",
+    "Meaning" : "MA arts and sociology"
+  }, {
+    "LookupCode" : "702",
+    "Meaning" : "MA education"
+  }, {
+    "LookupCode" : "730",
+    "Meaning" : "MA law"
+  }, {
+    "LookupCode" : "712",
+    "Meaning" : "MSc agriculture"
+  }, {
+    "LookupCode" : "740",
+    "Meaning" : "MSc aviation"
+  }, {
+    "LookupCode" : "724",
+    "Meaning" : "MSc commerce and business administration"
+  }, {
+    "LookupCode" : "732",
+    "Meaning" : "MSc computer science"
+  }, {
+    "LookupCode" : "716",
+    "Meaning" : "MSc dental medicine"
+  }, {
+    "LookupCode" : "726",
+    "Meaning" : "MSc economics"
+  }, {
+    "LookupCode" : "744",
+    "Meaning" : "MSc electronics engineering"
+  }, {
+    "LookupCode" : "708",
+    "Meaning" : "MSc engineering"
+  }, {
+    "LookupCode" : "738",
+    "Meaning" : "MSc marine sciences"
+  }, {
+    "LookupCode" : "714",
+    "Meaning" : "MSc medicine"
+  }, {
+    "LookupCode" : "736",
+    "Meaning" : "MSc military sciences"
+  }, {
+    "LookupCode" : "706",
+    "Meaning" : "MSc natural sciences"
+  }, {
+    "LookupCode" : "799",
+    "Meaning" : "MSc or MA - undefined"
+  }, {
+    "LookupCode" : "720",
+    "Meaning" : "MSc pharmaceutical sciences"
+  }, {
+    "LookupCode" : "722",
+    "Meaning" : "MSc physiotherapy"
+  }, {
+    "LookupCode" : "742",
+    "Meaning" : "MSc police sciences"
+  }, {
+    "LookupCode" : "728",
+    "Meaning" : "MSc political sciences"
+  }, {
+    "LookupCode" : "718",
+    "Meaning" : "MSc veterinary medicine"
+  }, {
+    "LookupCode" : "CH_MSO",
+    "Meaning" : "Mandatory school only"
+  }, {
+    "LookupCode" : "CA_40",
+    "Meaning" : "Master's degree"
+  }, {
+    "LookupCode" : "7",
+    "Meaning" : "Medium grade completed"
+  }, {
+    "LookupCode" : "6",
+    "Meaning" : "Medium grade not completed"
+  }, {
+    "LookupCode" : "264",
+    "Meaning" : "Military preparatory school"
+  }, {
+    "LookupCode" : "156",
+    "Meaning" : "Military primary school"
+  }, {
+    "LookupCode" : "366",
+    "Meaning" : "Military secondary degree"
+  }, {
+    "LookupCode" : "FR_7",
+    "Meaning" : "No training above statutory schooling"
+  }, {
+    "LookupCode" : "460",
+    "Meaning" : "Nursing and midwifery institute"
+  }, {
+    "LookupCode" : "90",
+    "Meaning" : "Other"
+  }, {
+    "LookupCode" : "CA_80",
+    "Meaning" : "Other education level"
+  }, {
+    "LookupCode" : "899",
+    "Meaning" : "PhD - undefined"
+  }, {
+    "LookupCode" : "834",
+    "Meaning" : "PhD acting and directing"
+  }, {
+    "LookupCode" : "812",
+    "Meaning" : "PhD agriculture"
+  }, {
+    "LookupCode" : "810",
+    "Meaning" : "PhD arts"
+  }, {
+    "LookupCode" : "804",
+    "Meaning" : "PhD arts and sociology"
+  }, {
+    "LookupCode" : "840",
+    "Meaning" : "PhD aviation"
+  }, {
+    "LookupCode" : "824",
+    "Meaning" : "PhD commerce and business administration"
+  }, {
+    "LookupCode" : "832",
+    "Meaning" : "PhD computer science"
+  }, {
+    "LookupCode" : "11_DC",
+    "Meaning" : "PhD degree completed"
+  }, {
+    "LookupCode" : "816",
+    "Meaning" : "PhD dental medicine"
+  }, {
+    "LookupCode" : "826",
+    "Meaning" : "PhD economics"
+  }, {
+    "LookupCode" : "802",
+    "Meaning" : "PhD education"
+  }, {
+    "LookupCode" : "844",
+    "Meaning" : "PhD electronics engineering"
+  }, {
+    "LookupCode" : "808",
+    "Meaning" : "PhD engineering"
+  }, {
+    "LookupCode" : "830",
+    "Meaning" : "PhD law"
+  }, {
+    "LookupCode" : "814",
+    "Meaning" : "PhD medicine"
+  }, {
+    "LookupCode" : "836",
+    "Meaning" : "PhD military sciences"
+  }, {
+    "LookupCode" : "806",
+    "Meaning" : "PhD natural sciences"
+  }, {
+    "LookupCode" : "820",
+    "Meaning" : "PhD pharmaceutical sciences"
+  }, {
+    "LookupCode" : "822",
+    "Meaning" : "PhD physiotherapy"
+  }, {
+    "LookupCode" : "842",
+    "Meaning" : "PhD police sciences"
+  }, {
+    "LookupCode" : "828",
+    "Meaning" : "PhD political sciences"
+  }, {
+    "LookupCode" : "818",
+    "Meaning" : "PhD veterinary medicine"
+  }, {
+    "LookupCode" : "458",
+    "Meaning" : "Post, telegraph, or telephony institutes"
+  }, {
+    "LookupCode" : "SA_7",
+    "Meaning" : "Postgraduate"
+  }, {
+    "LookupCode" : "SA_2",
+    "Meaning" : "Preliminary education"
+  }, {
+    "LookupCode" : "252",
+    "Meaning" : "Preparatory school degree"
+  }, {
+    "LookupCode" : "299",
+    "Meaning" : "Preparatory school degree - undefined"
+  }, {
+    "LookupCode" : "MX_1",
+    "Meaning" : "Primary"
+  }, {
+    "LookupCode" : "199",
+    "Meaning" : "Primary school - undefined"
+  }, {
+    "LookupCode" : "150",
+    "Meaning" : "Primary school certificate"
+  }, {
+    "LookupCode" : "80",
+    "Meaning" : "Primary school education"
+  }, {
+    "LookupCode" : "98",
+    "Meaning" : "Reads and writes"
+  }, {
+    "LookupCode" : "60",
+    "Meaning" : "Regular high school education"
+  }, {
+    "LookupCode" : "254",
+    "Meaning" : "Religious preparatory school"
+  }, {
+    "LookupCode" : "154",
+    "Meaning" : "Religious primary school"
+  }, {
+    "LookupCode" : "204",
+    "Meaning" : "Second-year intermediate school"
+  }, {
+    "LookupCode" : "102",
+    "Meaning" : "Second-year primary school"
+  }, {
+    "LookupCode" : "304",
+    "Meaning" : "Second-year secondary school"
+  }, {
+    "LookupCode" : "MX_2",
+    "Meaning" : "Secondary"
+  }, {
+    "LookupCode" : "399",
+    "Meaning" : "Secondary degree - undefined"
+  }, {
+    "LookupCode" : "SA_4",
+    "Meaning" : "Secondary education"
+  }, {
+    "LookupCode" : "362",
+    "Meaning" : "Secondary school - agriculture"
+  }, {
+    "LookupCode" : "354",
+    "Meaning" : "Secondary school - arts section"
+  }, {
+    "LookupCode" : "356",
+    "Meaning" : "Secondary school - religion"
+  }, {
+    "LookupCode" : "352",
+    "Meaning" : "Secondary school - science section"
+  }, {
+    "LookupCode" : "70",
+    "Meaning" : "Secondary school education"
+  }, {
+    "LookupCode" : "40",
+    "Meaning" : "Secondary vocational education"
+  }, {
+    "LookupCode" : "454",
+    "Meaning" : "Secretarial and commerce institute"
+  }, {
+    "LookupCode" : "FR_6",
+    "Meaning" : "Short-term training -up to one year"
+  }, {
+    "LookupCode" : "4",
+    "Meaning" : "Sixth to ninth year fundamental grade not completed"
+  }, {
+    "LookupCode" : "106",
+    "Meaning" : "Sixth-year primary school"
+  }, {
+    "LookupCode" : "456",
+    "Meaning" : "Social service institute"
+  }, {
+    "LookupCode" : "JP_81",
+    "Meaning" : "Special training school"
+  }, {
+    "LookupCode" : "30",
+    "Meaning" : "Specialized college education"
+  }, {
+    "LookupCode" : "CH_TC",
+    "Meaning" : "Teacher certificate"
+  }, {
+    "LookupCode" : "452",
+    "Meaning" : "Teachers institute"
+  }, {
+    "LookupCode" : "JP_25",
+    "Meaning" : "Technical college five years"
+  }, {
+    "LookupCode" : "499",
+    "Meaning" : "Technical diploma"
+  }, {
+    "LookupCode" : "462",
+    "Meaning" : "Technical or industrial institute"
+  }, {
+    "LookupCode" : "206",
+    "Meaning" : "Third-year intermediate school"
+  }, {
+    "LookupCode" : "103",
+    "Meaning" : "Third-year primary school"
+  }, {
+    "LookupCode" : "306",
+    "Meaning" : "Third-year secondary school"
+  }, {
+    "LookupCode" : "JP_10",
+    "Meaning" : "University"
+  }, {
+    "LookupCode" : "CH_UB",
+    "Meaning" : "University bachelor degree"
+  }, {
+    "LookupCode" : "09_SC",
+    "Meaning" : "University completed"
+  }, {
+    "LookupCode" : "500",
+    "Meaning" : "University degree"
+  }, {
+    "LookupCode" : "599",
+    "Meaning" : "University degree - undefined"
+  }, {
+    "LookupCode" : "20",
+    "Meaning" : "University education"
+  }, {
+    "LookupCode" : "CH_UEC",
+    "Meaning" : "University entrance certificate"
+  }, {
+    "LookupCode" : "8",
+    "Meaning" : "University not completed"
+  }, {
+    "LookupCode" : "CH_VEC",
+    "Meaning" : "Vocational education completed"
+  } ],
+  "count" : 264,
+  "hasMore" : false,
+  "limit" : 500,
+  "offset" : 0,
+  "links" : [ {
+    "rel" : "self",
+    "href" : "https://ibtcjb.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEDictionaries/1/lov/genericHcmLookups",
+    "name" : "genericHcmLookups",
+    "kind" : "collection"
+  } ]
+}
